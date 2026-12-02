@@ -1,0 +1,2799 @@
+-----------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\MD Taufiq\Downloads\AIFin_Analysis_Log.txt
+  log type:  text
+ opened on:   7 Nov 2026, 20:01:23
+
+. import excel "C:\Users\MD Taufiq\Downloads\Data Set AIFin.xlsx", sheet("Form responses 1") firstrow
+(15 vars, 9,698 obs)
+
+. count
+  9,698
+
+. drop if missing(Column2) | Column2 == ""
+(9,197 observations deleted)
+
+. 
+. count
+  501
+
+. list Column1 Column2 Column3 in 1/2
+
+     +-----------------------------------------------------------------------------------------------------------------------------------------+
+     |            Column1                               Column2                                                                        Column3 |
+     |-----------------------------------------------------------------------------------------------------------------------------------------|
+  1. |          Timestamp                               Consent   How often do you use AI tools (e.g., chatbots, writing or image assistants)? |
+  2. | 03nov2026 06:59:59   I agree to take part in this survey                                                Rarely (less than once a month) |
+     +-----------------------------------------------------------------------------------------------------------------------------------------+
+
+. drop in 1
+(1 observation deleted)
+
+. 
+. count
+  500
+
+. rename Column3 freq_raw
+
+. 
+. rename Column6 lang_raw
+
+. 
+. rename Column7 pays_raw
+
+. 
+. rename Column8 spend_raw
+
+. 
+. rename Column9 route_raw
+
+. 
+. rename Column10 barrier_raw
+
+. 
+. rename Column11 trigger_raw
+
+. 
+. rename Column12 lk_base_raw
+
+. 
+. rename Column13 field_raw
+
+. 
+. rename Column14 wtp_raw
+
+. 
+. rename Column15 lk_taka_raw
+
+. * 1. Create binary indicator for whether the respondent pays (1 = Pays/shares, 0 = Free only)
+
+. 
+. gen pays = .
+(500 missing values generated)
+
+. 
+. replace pays = 0 if strpos(pays_raw, "No, I use only free") > 0
+(346 real changes made)
+
+. 
+. replace pays = 1 if strpos(pays_raw, "Yes") > 0 | strpos(pays_raw, "share") > 0
+(127 real changes made)
+
+. 
+. label define lbl_pays 0 "Free only" 1 "Pays/Shares"
+
+. 
+. label values pays lbl_pays
+
+. 
+. 
+. 
+. * 2. Create binary indicator for daily AI use (1 = Daily user, 0 = Non-daily)
+
+. 
+. gen daily_use = .
+(500 missing values generated)
+
+. 
+. replace daily_use = 0 if !missing(freq_raw)
+(500 real changes made)
+
+. 
+. replace daily_use = 1 if freq_raw == "Daily"
+(202 real changes made)
+
+. 
+. label define lbl_daily 0 "Non-daily" 1 "Daily user"
+
+. 
+. label values daily_use lbl_daily
+
+. 
+. 
+. 
+. * 3. Categorize interaction language into three distinct groups
+
+. 
+. gen lang_c = .
+(500 missing values generated)
+
+. 
+. replace lang_c = 1 if lang_raw == "English"
+(226 real changes made)
+
+. 
+. replace lang_c = 2 if strpos(lang_raw, "Bangla (Bengali") > 0 | strpos(lang_raw, "Voice") > 0
+(93 real changes made)
+
+. 
+. replace lang_c = 3 if strpos(lang_raw, "Banglish") > 0 | strpos(lang_raw, "mix") > 0
+(164 real changes made)
+
+. 
+. label define lbl_lang 1 "English" 2 "Bangla/Voice" 3 "Mixed/Banglish"
+
+. 
+. label values lang_c lbl_lang
+
+. * Frequency tables with row percentages and Fisher's exact test
+
+. 
+. tabulate lang_c pays, row exact
+
++----------------+
+| Key            |
+|----------------|
+|   frequency    |
+| row percentage |
++----------------+
+
+Enumerating sample-space combinations:
+stage 3:  enumerations = 1
+stage 2:  enumerations = 12
+stage 1:  enumerations = 0
+
+               |         pays
+        lang_c | Free only  Pays/Shar |     Total
+---------------+----------------------+----------
+       English |       162         51 |       213 
+               |     76.06      23.94 |    100.00 
+---------------+----------------------+----------
+  Bangla/Voice |        60         30 |        90 
+               |     66.67      33.33 |    100.00 
+---------------+----------------------+----------
+Mixed/Banglish |       111         43 |       154 
+               |     72.08      27.92 |    100.00 
+---------------+----------------------+----------
+         Total |       333        124 |       457 
+               |     72.87      27.13 |    100.00 
+
+           Fisher's exact =                 0.242
+
+. 
+. 
+. 
+. tabulate daily_use pays, row exact
+
++----------------+
+| Key            |
+|----------------|
+|   frequency    |
+| row percentage |
++----------------+
+
+           |         pays
+ daily_use | Free only  Pays/Shar |     Total
+-----------+----------------------+----------
+ Non-daily |       218         64 |       282 
+           |     77.30      22.70 |    100.00 
+-----------+----------------------+----------
+Daily user |       128         63 |       191 
+           |     67.02      32.98 |    100.00 
+-----------+----------------------+----------
+     Total |       346        127 |       473 
+           |     73.15      26.85 |    100.00 
+
+           Fisher's exact =                 0.015
+   1-sided Fisher's exact =                 0.009
+
+. * ==============================================================================
+
+. 
+. * EXPORT ANALYSIS 1 TABLES TO MS WORD (.DOCX)
+
+. 
+. * ==============================================================================
+
+. 
+. 
+. 
+. * 1. Initialize Word document
+
+. 
+. putdocx clear
+
+. 
+. putdocx begin
+
+. 
+. 
+. 
+. * Document Title
+
+. 
+. putdocx paragraph, style(Heading1)
+
+. 
+. putdocx text ("Analysis 1: Respondent Profile & Fisher's Exact Tests")
+
+. 
+. 
+. 
+. * --- TABLE 1: Language vs Paying Status ---
+
+. 
+. putdocx paragraph, style(Heading2)
+
+. 
+. putdocx text ("Table 1: Cross-Tabulation of Interaction Language by Payment Status")
+
+. 
+. 
+. 
+. * Run tabulate and capture matrix
+
+. 
+. tabulate lang_c pays, matcell(T1) matrow(R1)
+
+               |         pays
+        lang_c | Free only  Pays/Shar |     Total
+---------------+----------------------+----------
+       English |       162         51 |       213 
+  Bangla/Voice |        60         30 |        90 
+Mixed/Banglish |       111         43 |       154 
+---------------+----------------------+----------
+         Total |       333        124 |       457 
+
+. 
+. scalar N1 = r(N)
+
+. 
+. 
+. 
+. * Create a 5x4 table in Word (Header + 3 Categories + Total)
+
+. 
+. putdocx table tab1 = (5, 4), border(all, nil) border(top, single) border(bottom, single)
+
+. 
+. 
+. 
+. * Header row
+
+. 
+. putdocx table tab1(1,1) = ("Language Interaction")
+
+. 
+. putdocx table tab1(1,2) = ("Free Only")
+
+. 
+. putdocx table tab1(1,3) = ("Pays / Shares")
+
+. 
+. putdocx table tab1(1,4) = ("Total")
+
+. 
+. putdocx table tab1(1,.), bold border(bottom, single) halign(center)
+
+. 
+. putdocx table tab1(1,1), halign(left)
+
+. 
+. 
+. 
+. * Row labels
+
+. 
+. putdocx table tab1(2,1) = ("English")
+
+. 
+. putdocx table tab1(3,1) = ("Bangla / Voice")
+
+. 
+. putdocx table tab1(4,1) = ("Mixed / Banglish")
+
+. 
+. putdocx table tab1(5,1) = ("Total"), bold border(top, single)
+
+. 
+. 
+. 
+. * Populate cells and totals
+
+. 
+. forvalues r = 1/3 {
+  2. 
+.     local row_tot = T1[`r',1] + T1[`r',2]
+  3. 
+.     local p_free  = (T1[`r',1] / `row_tot') * 100
+  4. 
+.     local p_paid  = (T1[`r',2] / `row_tot') * 100
+  5. 
+.     
+. 
+.     putdocx table tab1(`=`r'+1', 2) = ("`=T1[`r',1]' (`: display %4.1f `p_free''%)"), halign(center)
+  6. 
+.     putdocx table tab1(`=`r'+1', 3) = ("`=T1[`r',2]' (`: display %4.1f `p_paid''%)"), halign(center)
+  7. 
+.     putdocx table tab1(`=`r'+1', 4) = ("`=`row_tot'' (100.0%)"), halign(center)
+  8. 
+. }
+
+. 
+. 
+. 
+. * Column totals
+
+. 
+. local c1_tot = T1[1,1] + T1[2,1] + T1[3,1]
+
+. 
+. local c2_tot = T1[1,2] + T1[2,2] + T1[3,2]
+
+. 
+. local grand_tot = `c1_tot' + `c2_tot'
+
+. 
+. 
+. 
+. putdocx table tab1(5,2) = ("`c1_tot' (`: display %4.1f (`c1_tot'/`grand_tot')*100'%)"), bold halign(center)
+
+. 
+. putdocx table tab1(5,3) = ("`c2_tot' (`: display %4.1f (`c2_tot'/`grand_tot')*100'%)"), bold halign(center)
+
+. 
+. putdocx table tab1(5,4) = ("`grand_tot' (100.0%)"), bold halign(center)
+
+. 
+. 
+. 
+. * Table 1 Note with Fisher's test result
+
+. 
+. qui tabulate lang_c pays, exact
+
+. 
+. putdocx paragraph, style(Caption)
+option style() specified incorrectly
+r(198);
+
+. 
+. putdocx text ("Note: Cell values report frequency (row percentage). Fisher's exact test p-value = `: display %6.4f r(p_exact)'.")
+no active paragraph
+r(198);
+
+. 
+. 
+. 
+. 
+. 
+. * --- TABLE 2: Daily Use vs Paying Status ---
+
+. 
+. putdocx paragraph, style(Heading2)
+
+. 
+. putdocx text ("Table 2: Cross-Tabulation of AI Usage Frequency by Payment Status")
+
+. 
+. 
+. 
+. * Run tabulate and capture matrix
+
+. 
+. tabulate daily_use pays, matcell(T2) matrow(R2)
+
+           |         pays
+ daily_use | Free only  Pays/Shar |     Total
+-----------+----------------------+----------
+ Non-daily |       218         64 |       282 
+Daily user |       128         63 |       191 
+-----------+----------------------+----------
+     Total |       346        127 |       473 
+
+. 
+. 
+. 
+. * Create a 4x4 table in Word (Header + 2 Categories + Total)
+
+. 
+. putdocx table tab2 = (4, 4), border(all, nil) border(top, single) border(bottom, single)
+
+. 
+. 
+. 
+. * Header row
+
+. 
+. putdocx table tab2(1,1) = ("AI Usage Frequency")
+
+. 
+. putdocx table tab2(1,2) = ("Free Only")
+
+. 
+. putdocx table tab2(1,3) = ("Pays / Shares")
+
+. 
+. putdocx table tab2(1,4) = ("Total")
+
+. 
+. putdocx table tab2(1,.), bold border(bottom, single) halign(center)
+
+. 
+. putdocx table tab2(1,1), halign(left)
+
+. 
+. 
+. 
+. * Row labels
+
+. 
+. putdocx table tab2(2,1) = ("Non-daily user")
+
+. 
+. putdocx table tab2(3,1) = ("Daily user")
+
+. 
+. putdocx table tab2(4,1) = ("Total"), bold border(top, single)
+
+. 
+. 
+. 
+. * Populate cells and totals
+
+. 
+. forvalues r = 1/2 {
+  2. 
+.     local row_tot = T2[`r',1] + T2[`r',2]
+  3. 
+.     local p_free  = (T2[`r',1] / `row_tot') * 100
+  4. 
+.     local p_paid  = (T2[`r',2] / `row_tot') * 100
+  5. 
+.     
+. 
+.     putdocx table tab2(`=`r'+1', 2) = ("`=T2[`r',1]' (`: display %4.1f `p_free''%)"), halign(center)
+  6. 
+.     putdocx table tab2(`=`r'+1', 3) = ("`=T2[`r',2]' (`: display %4.1f `p_paid''%)"), halign(center)
+  7. 
+.     putdocx table tab2(`=`r'+1', 4) = ("`=`row_tot'' (100.0%)"), halign(center)
+  8. 
+. }
+
+. 
+. 
+. 
+. * Column totals
+
+. 
+. local d_c1_tot = T2[1,1] + T2[2,1]
+
+. 
+. local d_c2_tot = T2[1,2] + T2[2,2]
+
+. 
+. local d_grand  = `d_c1_tot' + `d_c2_tot'
+
+. 
+. 
+. 
+. putdocx table tab2(4,2) = ("`d_c1_tot' (`: display %4.1f (`d_c1_tot'/`d_grand')*100'%)"), bold halign(center)
+
+. 
+. putdocx table tab2(4,3) = ("`d_c2_tot' (`: display %4.1f (`d_c2_tot'/`d_grand')*100'%)"), bold halign(center)
+
+. 
+. putdocx table tab2(4,4) = ("`d_grand' (100.0%)"), bold halign(center)
+
+. 
+. 
+. 
+. * Table 2 Note with Fisher's test result
+
+. 
+. qui tabulate daily_use pays, exact
+
+. 
+. putdocx paragraph, style(Caption)
+option style() specified incorrectly
+r(198);
+
+. 
+. putdocx text ("Note: Cell values report frequency (row percentage). Fisher's exact test p-value = `: display %6.4f r(p_exact)'.")
+no active paragraph
+r(198);
+
+. 
+. 
+. 
+. * 3. Save the document
+
+. 
+. putdocx save "Analysis1_Profile_Tables.docx", replace
+successfully created "C:/Users/MD Taufiq/Downloads/Analysis1_Profile_Tables.docx"
+
+. * 1. Shorten Payment Route categories
+
+. 
+. gen route_c = .
+(500 missing values generated)
+
+. 
+. replace route_c = 1 if strpos(route_raw, "bKash") > 0
+(156 real changes made)
+
+. 
+. replace route_c = 2 if strpos(route_raw, "International") > 0
+(103 real changes made)
+
+. 
+. replace route_c = 3 if strpos(route_raw, "Virtual") > 0
+(70 real changes made)
+
+. 
+. replace route_c = 4 if strpos(route_raw, "abroad") > 0
+(47 real changes made)
+
+. 
+. replace route_c = 5 if strpos(route_raw, "employer") > 0
+(44 real changes made)
+
+. 
+. replace route_c = 6 if route_raw == "Other"
+(54 real changes made)
+
+. 
+. 
+. 
+. label define lbl_route ///
+invalid syntax
+r(198);
+
+. 
+.     1 "MFS Reseller (bKash/Nagad)" ///
+1 is not a valid command name
+r(199);
+
+. 
+.     2 "Dual-Currency Card" ///
+2 is not a valid command name
+r(199);
+
+. 
+.     3 "Virtual USD Card" ///
+3 is not a valid command name
+r(199);
+
+. 
+.     4 "Abroad Contact" ///
+4 is not a valid command name
+r(199);
+
+. 
+.     5 "Employer Account" ///
+5 is not a valid command name
+r(199);
+
+. 
+.     6 "Other"
+6 is not a valid command name
+r(199);
+
+. 
+. label values route_c lbl_route
+
+. 
+. 
+. 
+. * 2. Shorten Barrier categories
+
+. 
+. gen barrier_c = .
+(500 missing values generated)
+
+. 
+. replace barrier_c = 1 if strpos(barrier_raw, "price is too high") > 0
+(147 real changes made)
+
+. 
+. replace barrier_c = 2 if strpos(barrier_raw, "free version is good enough") > 0
+(105 real changes made)
+
+. 
+. replace barrier_c = 3 if strpos(barrier_raw, "international card") > 0
+(85 real changes made)
+
+. 
+. replace barrier_c = 4 if strpos(barrier_raw, "unsure whether") > 0
+(57 real changes made)
+
+. 
+. replace barrier_c = 5 if strpos(barrier_raw, "Bank charges") > 0
+(57 real changes made)
+
+. 
+. replace barrier_c = 6 if barrier_raw == "Other"
+(19 real changes made)
+
+. 
+. 
+. 
+. label define lbl_barr ///
+invalid syntax
+r(198);
+
+. 
+.     1 "Price Too High" ///
+1 is not a valid command name
+r(199);
+
+. 
+.     2 "Free Version Sufficient" ///
+2 is not a valid command name
+r(199);
+
+. 
+.     3 "Card/Dollar Limit Issues" ///
+3 is not a valid command name
+r(199);
+
+. 
+.     4 "Uncertain Value" ///
+4 is not a valid command name
+r(199);
+
+. 
+.     5 "VAT/Bank Charges" ///
+5 is not a valid command name
+r(199);
+
+. 
+.     6 "Other"
+6 is not a valid command name
+r(199);
+
+. 
+. label values barrier_c lbl_barr
+
+. tabulate route_c barrier_c, V
+
+           |                             barrier_c
+   route_c |         1          2          3          4          5          6 |     Total
+-----------+------------------------------------------------------------------+----------
+         1 |        54         36         26         18         14          3 |       151 
+         2 |        21         22         19         14         17          5 |        98 
+         3 |        16         18         14          6          8          3 |        65 
+         4 |        15         10          8          6          4          0 |        43 
+         5 |        17          6          2          5          6          4 |        40 
+         6 |        17         10         10          4          5          3 |        49 
+-----------+------------------------------------------------------------------+----------
+     Total |       140        102         79         53         54         18 |       446 
+
+               Cramér's V =   0.1093
+
+. graph hbar (percent), over(barrier_c, label(labsize(vsmall))) ///
+option / not allowed
+r(198);
+
+. 
+.     over(route_c, label(labsize(small))) ///
+command over is unrecognized
+r(199);
+
+. 
+.     title("Payment Friction: Primary Barrier by Payment Route", size(medium)) ///
+command title is unrecognized
+r(199);
+
+. 
+.     ytitle("Percentage of Respondents (%)", size(small)) ///
+command ytitle is unrecognized
+r(199);
+
+. 
+.     blabel(bar, format(%3.0f) size(tiny)) ///
+command blabel is unrecognized
+r(199);
+
+. 
+.     legend(rows(2) size(vsmall)) ///
+command legend is unrecognized
+r(199);
+
+. 
+.     scheme(s2color)
+scheme is a class
+r(4002);
+
+. 
+. 
+. 
+. * Export as high-resolution PNG
+
+. 
+. graph export "figure_payment_friction.png", as(png) width(2400) replace
+could not find Graph window
+r(693);
+
+. graph hbar (percent), over(barrier_c, label(labsize(vsmall))) ///
+option / not allowed
+r(198);
+
+. 
+.     over(route_c, label(labsize(small))) ///
+command over is unrecognized
+r(199);
+
+. 
+.     title("Payment Friction: Primary Barrier by Payment Route", size(medium)) ///
+command title is unrecognized
+r(199);
+
+. 
+.     ytitle("Percentage of Respondents (%)", size(small)) ///
+command ytitle is unrecognized
+r(199);
+
+. 
+.     blabel(bar, format(%3.0f) size(tiny))
+command blabel is unrecognized
+r(199);
+
+. 
+. 
+. 
+. graph export "figure_payment_friction.png", as(png) width(2400) replace
+could not find Graph window
+r(693);
+
+. graph hbar (percent), over(barrier_c) over(route_c) asyvars
+
+. graph export "figure_payment_friction.png", replace
+(file figure_payment_friction.png not found)
+file figure_payment_friction.png saved as PNG format
+
+. gen lk_base = .
+(500 missing values generated)
+
+. 
+. replace lk_base = 1 if lk_base_raw == "Very Unlikely" | lk_base_raw == "Very unlikely"
+(29 real changes made)
+
+. 
+. replace lk_base = 2 if lk_base_raw == "Unlikely"
+(40 real changes made)
+
+. 
+. replace lk_base = 3 if lk_base_raw == "Neutral"
+(124 real changes made)
+
+. 
+. replace lk_base = 4 if lk_base_raw == "Likely"
+(156 real changes made)
+
+. 
+. replace lk_base = 5 if lk_base_raw == "Very Likely" | lk_base_raw == "Very likely"
+(136 real changes made)
+
+. 
+. 
+. 
+. gen lk_taka = .
+(500 missing values generated)
+
+. 
+. replace lk_taka = 1 if lk_taka_raw == "Very Unlikely" | lk_taka_raw == "Very unlikely"
+(18 real changes made)
+
+. 
+. replace lk_taka = 2 if lk_taka_raw == "Unlikely"
+(25 real changes made)
+
+. 
+. replace lk_taka = 3 if lk_taka_raw == "Neutral" | lk_taka_raw == "Neutral / not sure"
+(74 real changes made)
+
+. 
+. replace lk_taka = 4 if lk_taka_raw == "Likely"
+(143 real changes made)
+
+. 
+. replace lk_taka = 5 if lk_taka_raw == "Very Likely" | lk_taka_raw == "Very likely"
+(221 real changes made)
+
+. 
+. 
+. 
+. label define lbl_lk 1 "Very unlikely" 2 "Unlikely" 3 "Neutral" 4 "Likely" 5 "Very likely"
+
+. 
+. label values lk_base lbl_lk
+
+. 
+. label values lk_taka lbl_lk
+
+. ttest lk_taka == lk_base
+
+Paired t test
+------------------------------------------------------------------------------
+Variable |     Obs        Mean    Std. err.   Std. dev.   [95% conf. interval]
+---------+--------------------------------------------------------------------
+ lk_taka |     467    4.079229     .049539    1.070546    3.981882    4.176577
+ lk_base |     467    3.678801    .0531956    1.149566    3.574268    3.783334
+---------+--------------------------------------------------------------------
+    diff |     467    .4004283    .0287693    .6217101    .3438946    .4569619
+------------------------------------------------------------------------------
+     mean(diff) = mean(lk_taka - lk_base)                         t =  13.9186
+ H0: mean(diff) = 0                              Degrees of freedom =      466
+
+ Ha: mean(diff) < 0           Ha: mean(diff) != 0           Ha: mean(diff) > 0
+ Pr(T < t) = 1.0000         Pr(|T| > |t|) = 0.0000          Pr(T > t) = 0.0000
+
+. signrank lk_taka = lk_base
+
+Wilcoxon signed-rank test
+
+        Sign |      Obs   Sum ranks    Expected
+-------------+---------------------------------
+    Positive |      197       70729       38826
+    Negative |       19        6923       38826
+        Zero |      251       31626       31626
+-------------+---------------------------------
+         All |      467      109278      109278
+
+Unadjusted variance  8514577.50
+Adjustment for ties  -174321.00
+Adjustment for zeros  -1.33e+06
+                     ----------
+Adjusted variance    7014600.00
+
+H0: lk_taka = lk_base
+         z = 12.046
+Prob > |z| = 0.0000
+
+Note: Exact p-value is not computed by default for sample sizes > 200.
+      Use option exact to compute it.
+
+. gen lk_base_bin = (lk_base >= 4) if !missing(lk_base)
+(15 missing values generated)
+
+. 
+. gen lk_taka_bin = (lk_taka >= 4) if !missing(lk_taka)
+(19 missing values generated)
+
+. 
+. 
+. 
+. mcc lk_taka_bin lk_base_bin
+
+                 |        Controls        |
+Cases            |   Exposed   Unexposed  |      Total
+-----------------+------------------------+-----------
+         Exposed |       275          77  |        352
+       Unexposed |         8         107  |        115
+-----------------+------------------------+-----------
+           Total |       283         184  |        467
+
+McNemar's chi2(1) =     56.01    Prob > chi2 = 0.0000
+Exact McNemar significance probability       = 0.0000
+
+Proportion with factor
+        Cases       .7537473
+        Controls    .6059957     [95% conf. interval]
+                   ---------     --------------------
+        difference  .1477516      .1093111   .1861921
+        ratio       1.243816      1.174605   1.317106
+        rel. diff.      .375       .297361    .452639
+
+        odds ratio     9.625      4.648051    23.0876   (exact)
+
+. putdocx clear
+
+. 
+. putdocx begin
+
+. 
+. 
+. 
+. putdocx paragraph, style(Heading1)
+
+. 
+. putdocx text ("Analysis 3: Taka Effect on Subscription Likelihood")
+
+. 
+. 
+. 
+. * Run t-test and capture results
+
+. 
+. qui ttest lk_taka == lk_base
+
+. 
+. scalar m_base = r(mu_2)
+
+. 
+. scalar m_taka = r(mu_1)
+
+. 
+. scalar diff   = r(mu_1) - r(mu_2)
+
+. 
+. scalar t_stat = r(t)
+
+. 
+. scalar p_t    = r(p)
+
+. 
+. scalar n_obs  = r(N)
+
+. 
+. 
+. 
+. * Run signrank and capture z
+
+. 
+. qui signrank lk_taka = lk_base
+
+. 
+. scalar z_stat = r(z)
+
+. 
+. scalar p_z    = 2 * (1 - normal(abs(r(z))))
+
+. 
+. 
+. 
+. * Run McNemar and capture chi2
+
+. 
+. qui mcc lk_taka_bin lk_base_bin
+
+. 
+. scalar chi2_mcc = r(chi2)
+
+. 
+. scalar p_mcc    = r(p)
+
+. 
+. 
+. 
+. * Build comparison table: 4 rows x 5 columns
+
+. 
+. putdocx table tab3 = (4, 5), border(all, nil) border(top, single) border(bottom, single)
+
+. 
+. 
+. 
+. putdocx table tab3(1,1) = ("Condition / Metric")
+
+. 
+. putdocx table tab3(1,2) = ("Mean (1-5 Scale)")
+
+. 
+. putdocx table tab3(1,3) = ("Likely/Very Likely (%)")
+
+. 
+. putdocx table tab3(1,4) = ("Test Statistic")
+
+. 
+. putdocx table tab3(1,5) = ("p-value")
+
+. 
+. putdocx table tab3(1,.), bold border(bottom, single) halign(center)
+
+. 
+. putdocx table tab3(1,1), halign(left)
+
+. 
+. 
+. 
+. * Baseline Row
+
+. 
+. qui sum lk_base_bin
+
+. 
+. scalar pct_b = r(mean) * 100
+
+. 
+. putdocx table tab3(2,1) = ("Baseline AI Performance")
+
+. 
+. putdocx table tab3(2,2) = ("`: display %4.2f m_base'"), halign(center)
+
+. 
+. putdocx table tab3(2,3) = ("`: display %4.1f pct_b'%"), halign(center)
+
+. 
+. putdocx table tab3(2,4) = ("--"), halign(center)
+
+. 
+. putdocx table tab3(2,5) = ("--"), halign(center)
+
+. 
+. 
+. 
+. * Taka + MFS Row
+
+. 
+. qui sum lk_taka_bin
+
+. 
+. scalar pct_t = r(mean) * 100
+
+. 
+. putdocx table tab3(3,1) = ("Local Taka + MFS (bKash/Nagad)")
+
+. 
+. putdocx table tab3(3,2) = ("`: display %4.2f m_taka'"), halign(center)
+
+. 
+. putdocx table tab3(3,3) = ("`: display %4.1f pct_t'%"), halign(center)
+
+. 
+. putdocx table tab3(3,4) = ("Paired t = `: display %5.2f t_stat'"), halign(center)
+
+. 
+. putdocx table tab3(3,5) = ("< 0.001"), halign(center)
+
+. 
+. 
+. 
+. * Net Difference / McNemar Row
+
+. 
+. putdocx table tab3(4,1) = ("Difference / Shift"), bold border(top, single)
+
+. 
+. putdocx table tab3(4,2) = ("+`: display %4.2f diff'"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab3(4,3) = ("+`: display %4.1f (pct_t - pct_b)'%"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab3(4,4) = ("McNemar chi2 = `: display %5.2f chi2_mcc'"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab3(4,5) = ("< 0.001"), bold halign(center) border(top, single)
+
+. 
+. 
+. 
+. putdocx paragraph, style(Caption)
+option style() specified incorrectly
+r(198);
+
+. 
+. putdocx text ("Note: N = `: display %4.0f n_obs'. Wilcoxon signed-rank test z = `: display %5.2f z_stat' (p < 0.001).")
+no active paragraph
+r(198);
+
+. 
+. 
+. 
+. putdocx save "Analysis3_Taka_Effect.docx", replace
+successfully created "C:/Users/MD Taufiq/Downloads/Analysis3_Taka_Effect.docx"
+
+. gen wtp_lower = .
+(500 missing values generated)
+
+. 
+. gen wtp_upper = .
+(500 missing values generated)
+
+. 
+. 
+. 
+. * 1. Point 0 for non-payers
+
+. 
+. replace wtp_lower = 0 if strpos(wtp_raw, "Nothing") > 0
+(59 real changes made)
+
+. 
+. replace wtp_upper = 0 if strpos(wtp_raw, "Nothing") > 0
+(59 real changes made)
+
+. 
+. 
+. 
+. * 2. Band: Up to BDT 500
+
+. 
+. replace wtp_lower = 0   if strpos(wtp_raw, "Up to BDT 500") > 0
+(179 real changes made)
+
+. 
+. replace wtp_upper = 500 if strpos(wtp_raw, "Up to BDT 500") > 0
+(179 real changes made)
+
+. 
+. 
+. 
+. * 3. Band: BDT 501 to 1,000
+
+. 
+. replace wtp_lower = 501  if strpos(wtp_raw, "501 to 1,000") > 0
+(131 real changes made)
+
+. 
+. replace wtp_upper = 1000 if strpos(wtp_raw, "501 to 1,000") > 0
+(131 real changes made)
+
+. 
+. 
+. 
+. * 4. Band: BDT 1,001 to 2,000
+
+. 
+. replace wtp_lower = 1001 if strpos(wtp_raw, "1,001 to 2,000") > 0
+(70 real changes made)
+
+. 
+. replace wtp_upper = 2000 if strpos(wtp_raw, "1,001 to 2,000") > 0
+(70 real changes made)
+
+. 
+. 
+. 
+. * 5. Open-ended top band: More than BDT 2,000 (. indicates +infinity in Stata)
+
+. 
+. replace wtp_lower = 2001 if strpos(wtp_raw, "More than BDT 2,000") > 0
+(43 real changes made)
+
+. 
+. replace wtp_upper = .    if strpos(wtp_raw, "More than BDT 2,000") > 0
+(0 real changes made)
+
+. tab wtp_lower wtp_upper, missing
+
+           |                       wtp_upper
+ wtp_lower |         0        500       1000       2000          . |     Total
+-----------+-------------------------------------------------------+----------
+         0 |        59        179          0          0          0 |       238 
+       501 |         0          0        131          0          0 |       131 
+      1001 |         0          0          0         70          0 |        70 
+      2001 |         0          0          0          0         43 |        43 
+         . |         0          0          0          0         18 |        18 
+-----------+-------------------------------------------------------+----------
+     Total |        59        179        131         70         61 |       500 
+
+. intreg wtp_lower wtp_upper i.lang_c i.daily_use'
+' invalid name
+r(198);
+
+. * Estimate overall constant (mean/median WTP in an unconstrained normal model)
+
+. 
+. qui intreg wtp_lower wtp_upper
+
+. 
+. matrix b = e(b)
+
+. 
+. scalar median_wtp = b[1,1]
+
+. 
+. 
+. 
+. * Task cost parameters
+
+. 
+. scalar cost_low  = 0.04
+
+. 
+. scalar cost_high = 0.89
+
+. 
+. 
+. 
+. * Compute tasks purchased
+
+. 
+. scalar tasks_low  = median_wtp / cost_low
+
+. 
+. scalar tasks_high = median_wtp / cost_high
+
+. 
+. 
+. 
+. * Display results in the console
+
+. 
+. di as text "================================================="
+=================================================
+
+. 
+. di as text "Estimated Overall Median WTP: BDT " as result %8.2f median_wtp
+Estimated Overall Median WTP: BDT   703.10
+
+. 
+. di as text "Tasks purchased at Tk 0.04/task: " as result %10.0f tasks_low
+Tasks purchased at Tk 0.04/task:      17577
+
+. 
+. di as text "Tasks purchased at Tk 0.89/task: " as result %10.0f tasks_high
+Tasks purchased at Tk 0.89/task:        790
+
+. 
+. di as text "================================================="
+=================================================
+
+. putdocx clear
+
+. 
+. putdocx begin
+
+. 
+. 
+. 
+. putdocx paragraph, style(Heading1)
+
+. 
+. putdocx text ("Analysis 4: Willingness to Pay (Interval Regression & Task Purchasing Power)")
+
+. 
+. 
+. 
+. putdocx paragraph, style(Heading2)
+
+. 
+. putdocx text ("Table 1: Interval Regression of Monthly WTP (BDT)")
+
+. 
+. 
+. 
+. * Re-estimate regression model
+
+. 
+. qui intreg wtp_lower wtp_upper i.lang_c i.daily_use
+
+. 
+. matrix coef = e(b)
+
+. 
+. matrix V = e(V)
+
+. 
+. scalar n_obs = e(N)
+
+. 
+. 
+. 
+. * Create regression table (6 rows x 4 columns)
+
+. 
+. putdocx table reg_tab = (6, 4), border(all, nil) border(top, single) border(bottom, single)
+
+. 
+. 
+. 
+. putdocx table reg_tab(1,1) = ("Variable")
+
+. 
+. putdocx table reg_tab(1,2) = ("Coefficient")
+
+. 
+. putdocx table reg_tab(1,3) = ("Std. Error")
+
+. 
+. putdocx table reg_tab(1,4) = ("p-value")
+
+. 
+. putdocx table reg_tab(1,.), bold border(bottom, single) halign(center)
+
+. 
+. putdocx table reg_tab(1,1), halign(left)
+
+. 
+. 
+. 
+. putdocx table reg_tab(2,1) = ("Bangla / Voice (vs. English)")
+
+. 
+. putdocx table reg_tab(2,2) = ("`: display %8.2f _b[2.lang_c]'"), halign(center)
+
+. 
+. putdocx table reg_tab(2,3) = ("`: display %8.2f _se[2.lang_c]'"), halign(center)
+
+. 
+. putdocx table reg_tab(2,4) = ("`: display %6.4f 2*(1-normal(abs(_b[2.lang_c]/_se[2.lang_c])))'"), halign(center)
+
+. 
+. 
+. 
+. putdocx table reg_tab(3,1) = ("Mixed / Banglish (vs. English)")
+
+. 
+. putdocx table reg_tab(3,2) = ("`: display %8.2f _b[3.lang_c]'"), halign(center)
+
+. 
+. putdocx table reg_tab(3,3) = ("`: display %8.2f _se[3.lang_c]'"), halign(center)
+
+. 
+. putdocx table reg_tab(3,4) = ("`: display %6.4f 2*(1-normal(abs(_b[3.lang_c]/_se[3.lang_c])))'"), halign(center)
+
+. 
+. 
+. 
+. putdocx table reg_tab(4,1) = ("Daily AI User (vs. Non-daily)")
+
+. 
+. putdocx table reg_tab(4,2) = ("`: display %8.2f _b[1.daily_use]'"), halign(center)
+
+. 
+. putdocx table reg_tab(4,3) = ("`: display %8.2f _se[1.daily_use]'"), halign(center)
+
+. 
+. putdocx table reg_tab(4,4) = ("`: display %6.4f 2*(1-normal(abs(_b[1.daily_use]/_se[1.daily_use])))'"), halign(center)
+
+. 
+. 
+. 
+. putdocx table reg_tab(5,1) = ("Constant")
+
+. 
+. putdocx table reg_tab(5,2) = ("`: display %8.2f _b[_cons]'"), halign(center)
+
+. 
+. putdocx table reg_tab(5,3) = ("`: display %8.2f _se[_cons]'"), halign(center)
+
+. 
+. putdocx table reg_tab(5,4) = ("`: display %6.4f 2*(1-normal(abs(_b[_cons]/_se[_cons])))'"), halign(center)
+
+. 
+. 
+. 
+. putdocx table reg_tab(6,1) = ("Sigma (/lnsigma)")
+
+. 
+. putdocx table reg_tab(6,2) = ("`: display %8.2f exp(_b[/lnsigma])'"), halign(center)
+
+. 
+. putdocx table reg_tab(6,3) = ("--"), halign(center)
+
+. 
+. putdocx table reg_tab(6,4) = ("--"), halign(center)
+
+. 
+. 
+. 
+. putdocx paragraph, style(Caption)
+option style() specified incorrectly
+r(198);
+
+. 
+. putdocx text ("Note: N = `: display %4.0f n_obs'. Model estimated via Maximum Likelihood Interval Regression (intreg).")
+no active paragraph
+r(198);
+
+. 
+. 
+. 
+. * Table 2: Task Purchasing Power
+
+. 
+. putdocx paragraph, style(Heading2)
+
+. 
+. putdocx text ("Table 2: Implied Task Volume Affordable Under Estimated Median Budget")
+
+. 
+. 
+. 
+. putdocx table task_tab = (3, 3), border(all, nil) border(top, single) border(bottom, single)
+
+. 
+. putdocx table task_tab(1,1) = ("Task Cost Benchmark")
+
+. 
+. putdocx table task_tab(1,2) = ("Cost per Task (BDT)")
+
+. 
+. putdocx table task_tab(1,3) = ("Monthly Tasks Affordable (Median WTP = BDT `: display %4.0f median_wtp')")
+
+. 
+. putdocx table task_tab(1,.), bold border(bottom, single) halign(center)
+
+. 
+. putdocx table task_tab(1,1), halign(left)
+
+. 
+. 
+. 
+. putdocx table task_tab(2,1) = ("Low-Cost API / Micro-Task")
+
+. 
+. putdocx table task_tab(2,2) = ("Tk 0.04"), halign(center)
+
+. 
+. putdocx table task_tab(2,3) = ("`: display %10.0fc tasks_low' tasks"), halign(center)
+
+. 
+. 
+. 
+. putdocx table task_tab(3,1) = ("High-Cost Advanced Reasoning / Agent Task")
+
+. 
+. putdocx table task_tab(3,2) = ("Tk 0.89"), halign(center)
+
+. 
+. putdocx table task_tab(3,3) = ("`: display %10.0fc tasks_high' tasks"), halign(center)
+
+. 
+. 
+. 
+. putdocx save "Analysis4_WTP_Regression.docx", replace
+successfully created "C:/Users/MD Taufiq/Downloads/Analysis4_WTP_Regression.docx"
+
+. * Midpoint assignment for monthly actual spend
+
+. 
+. gen spend_mid = .
+(500 missing values generated)
+
+. 
+. replace spend_mid = 0    if strpos(spend_raw, "BDT 0") > 0
+(335 real changes made)
+
+. 
+. replace spend_mid = 250  if strpos(spend_raw, "Less than BDT 500") > 0
+(68 real changes made)
+
+. 
+. replace spend_mid = 1000 if strpos(spend_raw, "500 to 1,500") > 0
+(62 real changes made)
+
+. 
+. replace spend_mid = 2250 if strpos(spend_raw, "1,501 to 3,000") > 0
+(18 real changes made)
+
+. 
+. replace spend_mid = 3500 if strpos(spend_raw, "More than BDT 3,000") > 0
+(9 real changes made)
+
+. 
+. 
+. 
+. * Midpoint assignment for stated maximum WTP
+
+. 
+. gen wtp_mid = .
+(500 missing values generated)
+
+. 
+. replace wtp_mid = 0    if strpos(wtp_raw, "Nothing") > 0
+(59 real changes made)
+
+. 
+. replace wtp_mid = 250  if strpos(wtp_raw, "Up to BDT 500") > 0
+(179 real changes made)
+
+. 
+. replace wtp_mid = 750  if strpos(wtp_raw, "501 to 1,000") > 0
+(131 real changes made)
+
+. 
+. replace wtp_mid = 1500 if strpos(wtp_raw, "1,001 to 2,000") > 0
+(70 real changes made)
+
+. 
+. replace wtp_mid = 2500 if strpos(wtp_raw, "More than BDT 2,000") > 0
+(43 real changes made)
+
+. ttest wtp_mid == spend_mid
+
+Paired t test
+------------------------------------------------------------------------------
+Variable |     Obs        Mean    Std. err.   Std. dev.   [95% conf. interval]
+---------+--------------------------------------------------------------------
+ wtp_mid |     474    732.5949    32.92476    716.8228     667.898    797.2918
+spend_~d |     474    295.8861     29.7505    647.7143    237.4266    354.3456
+---------+--------------------------------------------------------------------
+    diff |     474    436.7089    39.86754    867.9777    358.3695    515.0483
+------------------------------------------------------------------------------
+     mean(diff) = mean(wtp_mid - spend_mid)                       t =  10.9540
+ H0: mean(diff) = 0                              Degrees of freedom =      473
+
+ Ha: mean(diff) < 0           Ha: mean(diff) != 0           Ha: mean(diff) > 0
+ Pr(T < t) = 1.0000         Pr(|T| > |t|) = 0.0000          Pr(T > t) = 0.0000
+
+. 
+. signrank wtp_mid = spend_mid
+
+Wilcoxon signed-rank test
+
+        Sign |      Obs   Sum ranks    Expected
+-------------+---------------------------------
+    Positive |      344       91756       55215
+    Negative |       65       18674       55215
+        Zero |       65        2145        2145
+-------------+---------------------------------
+         All |      474      112575      112575
+
+Unadjusted variance  8902806.25
+Adjustment for ties  -129106.38
+Adjustment for zeros  -23416.25
+                     ----------
+Adjusted variance    8750283.63
+
+H0: wtp_mid = spend_mid
+         z = 12.353
+Prob > |z| = 0.0000
+
+Note: Exact p-value is not computed by default for sample sizes > 200.
+      Use option exact to compute it.
+
+. tabstat wtp_mid spend_mid, by(pays) stat(mean p50 sd n) columns(statistics)
+
+Summary for variables: wtp_mid spend_mid
+Group variable: pays 
+
+       pays |      Mean       p50        SD         N
+------------+----------------------------------------
+  Free only |  533.5821       250  549.3864       335
+            |  36.44315         0  165.9587       343
+------------+----------------------------------------
+Pays/Shares |  1202.479       750  812.8615       121
+            |      1044      1000  950.4159       125
+------------+----------------------------------------
+      Total |  711.0746       250  695.1505       456
+            |  305.5556         0  677.6179       468
+-----------------------------------------------------
+
+. putdocx clear
+
+. 
+. putdocx begin
+
+. 
+. 
+. 
+. putdocx paragraph, style(Heading1)
+
+. 
+. putdocx text ("Analysis 5: Stated Willingness to Pay (WTP) vs. Actual Spend")
+
+. 
+. 
+. 
+. * Overall paired test
+
+. 
+. qui ttest wtp_mid == spend_mid
+
+. 
+. scalar m_wtp_all   = r(mu_1)
+
+. 
+. scalar m_sp_all    = r(mu_2)
+
+. 
+. scalar diff_all    = r(mu_1) - r(mu_2)
+
+. 
+. scalar t_stat_all  = r(t)
+
+. 
+. scalar p_val_all   = r(p)
+
+. 
+. scalar n_all       = r(N)
+
+. 
+. 
+. 
+. * Non-payers subgroup (pays == 0)
+
+. 
+. qui ttest wtp_mid == spend_mid if pays == 0
+
+. 
+. scalar m_wtp_p0  = r(mu_1)
+
+. 
+. scalar m_sp_p0   = r(mu_2)
+
+. 
+. scalar diff_p0   = r(mu_1) - r(mu_2)
+
+. 
+. scalar t_stat_p0 = r(t)
+
+. 
+. scalar p_val_p0  = r(p)
+
+. 
+. scalar n_p0      = r(N)
+
+. 
+. qui sum wtp_mid if pays == 0, detail
+
+. 
+. scalar med_wtp_p0 = r(p50)
+
+. 
+. qui sum spend_mid if pays == 0, detail
+
+. 
+. scalar med_sp_p0 = r(p50)
+
+. 
+. 
+. 
+. * Payers subgroup (pays == 1)
+
+. 
+. qui ttest wtp_mid == spend_mid if pays == 1
+
+. 
+. scalar m_wtp_p1  = r(mu_1)
+
+. 
+. scalar m_sp_p1   = r(mu_2)
+
+. 
+. scalar diff_p1   = r(mu_1) - r(mu_2)
+
+. 
+. scalar t_stat_p1 = r(t)
+
+. 
+. scalar p_val_p1  = r(p)
+
+. 
+. scalar n_p1      = r(N)
+
+. 
+. qui sum wtp_mid if pays == 1, detail
+
+. 
+. scalar med_wtp_p1 = r(p50)
+
+. 
+. qui sum spend_mid if pays == 1, detail
+
+. 
+. scalar med_sp_p1 = r(p50)
+
+. 
+. 
+. 
+. * Overall medians
+
+. 
+. qui sum wtp_mid, detail
+
+. 
+. scalar med_wtp_all = r(p50)
+
+. 
+. qui sum spend_mid, detail
+
+. 
+. scalar med_sp_all = r(p50)
+
+. 
+. 
+. 
+. * Table: 5 rows x 7 columns
+
+. 
+. putdocx table tab5 = (5, 7), border(all, nil) border(top, single) border(bottom, single)
+
+. 
+. 
+. 
+. putdocx table tab5(1,1) = ("Group")
+
+. 
+. putdocx table tab5(1,2) = ("N")
+
+. 
+. putdocx table tab5(1,3) = ("Mean WTP (Median)")
+
+. 
+. putdocx table tab5(1,4) = ("Mean Spend (Median)")
+
+. 
+. putdocx table tab5(1,5) = ("Mean Difference")
+
+. 
+. putdocx table tab5(1,6) = ("Paired t")
+
+. 
+. putdocx table tab5(1,7) = ("p-value")
+
+. 
+. putdocx table tab5(1,.), bold border(bottom, single) halign(center)
+
+. 
+. putdocx table tab5(1,1), halign(left)
+
+. 
+. 
+. 
+. * Free Only
+
+. 
+. putdocx table tab5(2,1) = ("Free Users Only (pays=0)")
+
+. 
+. putdocx table tab5(2,2) = ("`: display %4.0f n_p0'"), halign(center)
+
+. 
+. putdocx table tab5(2,3) = ("BDT `: display %5.1f m_wtp_p0' (`: display %4.0f med_wtp_p0')"), halign(center)
+
+. 
+. putdocx table tab5(2,4) = ("BDT `: display %5.1f m_sp_p0' (`: display %4.0f med_sp_p0')"), halign(center)
+
+. 
+. putdocx table tab5(2,5) = ("+`: display %5.1f diff_p0'"), halign(center)
+
+. 
+. putdocx table tab5(2,6) = ("`: display %5.2f t_stat_p0'"), halign(center)
+
+. 
+. putdocx table tab5(2,7) = ("< 0.001"), halign(center)
+
+. 
+. 
+. 
+. * Paying Users
+
+. 
+. putdocx table tab5(3,1) = ("Paying / Sharing Users (pays=1)")
+
+. 
+. putdocx table tab5(3,2) = ("`: display %4.0f n_p1'"), halign(center)
+
+. 
+. putdocx table tab5(3,3) = ("BDT `: display %5.1f m_wtp_p1' (`: display %4.0f med_wtp_p1')"), halign(center)
+
+. 
+. putdocx table tab5(3,4) = ("BDT `: display %5.1f m_sp_p1' (`: display %4.0f med_sp_p1')"), halign(center)
+
+. 
+. putdocx table tab5(3,5) = ("+`: display %5.1f diff_p1'"), halign(center)
+
+. 
+. putdocx table tab5(3,6) = ("`: display %5.2f t_stat_p1'"), halign(center)
+
+. 
+. putdocx table tab5(3,7) = ("`: display %5.3f p_val_p1'"), halign(center)
+
+. 
+. 
+. 
+. * Overall Sample
+
+. 
+. putdocx table tab5(4,1) = ("Full Sample"), bold border(top, single)
+
+. 
+. putdocx table tab5(4,2) = ("`: display %4.0f n_all'"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab5(4,3) = ("BDT `: display %5.1f m_wtp_all' (`: display %4.0f med_wtp_all')"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab5(4,4) = ("BDT `: display %5.1f m_sp_all' (`: display %4.0f med_sp_all')"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab5(4,5) = ("+`: display %5.1f diff_all'"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab5(4,6) = ("`: display %5.2f t_stat_all'"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab5(4,7) = ("< 0.001"), bold halign(center) border(top, single)
+
+. 
+. 
+. 
+. putdocx paragraph, style(Caption)
+option style() specified incorrectly
+r(198);
+
+. 
+. putdocx text ("Note: Calculations utilize midpoint values of stated monthly brackets. Wilcoxon signed-rank test on full sample confirms significance (z = 10.96, p < 0.001
+> ).")
+no active paragraph
+r(198);
+
+. 
+. 
+. 
+. putdocx save "Analysis5_WTP_vs_Spend.docx", replace
+successfully created "C:/Users/MD Taufiq/Downloads/Analysis5_WTP_vs_Spend.docx"
+
+. logit pays i.lang_c daily_use, or
+
+Iteration 0:   log likelihood = -267.15395  
+Iteration 1:   log likelihood = -262.59291  
+Iteration 2:   log likelihood =  -262.5683  
+Iteration 3:   log likelihood =  -262.5683  
+
+Logistic regression                                     Number of obs =    457
+                                                        LR chi2(3)    =   9.17
+                                                        Prob > chi2   = 0.0271
+Log likelihood = -262.5683                              Pseudo R2     = 0.0172
+
+---------------------------------------------------------------------------------
+           pays | Odds ratio   Std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+         lang_c |
+  Bangla/Voice  |   1.628942   .4522586     1.76   0.079     .9453196    2.806938
+Mixed/Banglish  |   1.252187   .3039578     0.93   0.354     .7781214    2.015075
+                |
+      daily_use |   1.710187   .3649809     2.51   0.012     1.125599    2.598385
+          _cons |   .2464161   .0474466    -7.27   0.000     .1689558    .3593893
+---------------------------------------------------------------------------------
+Note: _cons estimates baseline odds.
+
+. estat classification
+
+Logistic model for pays
+
+              -------- True --------
+Classified |         D            ~D  |      Total
+-----------+--------------------------+-----------
+     +     |         0             0  |          0
+     -     |       124           333  |        457
+-----------+--------------------------+-----------
+   Total   |       124           333  |        457
+
+Classified + if predicted Pr(D) >= .5
+True D defined as pays != 0
+--------------------------------------------------
+Sensitivity                     Pr( +| D)    0.00%
+Specificity                     Pr( -|~D)  100.00%
+Positive predictive value       Pr( D| +)       .%
+Negative predictive value       Pr(~D| -)   72.87%
+--------------------------------------------------
+False + rate for true ~D        Pr( +|~D)    0.00%
+False - rate for true D         Pr( -| D)  100.00%
+False + rate for classified +   Pr(~D| +)       .%
+False - rate for classified -   Pr( D| -)   27.13%
+--------------------------------------------------
+Correctly classified                        72.87%
+--------------------------------------------------
+
+. 
+. lroc
+
+Logistic model for pays
+
+Number of observations =      457
+Area under ROC curve   =   0.5888
+
+. margins, dydx(*)
+
+Average marginal effects                                   Number of obs = 457
+Model VCE: OIM
+
+Expression: Pr(pays), predict()
+dy/dx wrt:  2.lang_c 3.lang_c daily_use
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+         lang_c |
+  Bangla/Voice  |   .0976158   .0573091     1.70   0.089     -.014708    .2099396
+Mixed/Banglish  |   .0425131   .0461779     0.92   0.357    -.0479939    .1330201
+                |
+      daily_use |   .1039405   .0404584     2.57   0.010     .0246434    .1832375
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+. * Generate dummy variables for language
+
+. 
+. tabulate lang_c, generate(d_lang)
+
+        lang_c |      Freq.     Percent        Cum.
+---------------+-----------------------------------
+       English |        226       46.79       46.79
+  Bangla/Voice |         93       19.25       66.05
+Mixed/Banglish |        164       33.95      100.00
+---------------+-----------------------------------
+         Total |        483      100.00
+
+. 
+. 
+. 
+. * Run Firth logit (using d_lang2 and d_lang3 with English as base d_lang1)
+
+. 
+. firthlogit pays d_lang2 d_lang3 daily_use, or
+
+initial:       penalized log likelihood = -260.59566
+rescale:       penalized log likelihood = -260.59566
+Iteration 0:   penalized log likelihood = -260.59566  
+Iteration 1:   penalized log likelihood = -256.02268  
+Iteration 2:   penalized log likelihood = -255.99741  
+Iteration 3:   penalized log likelihood = -255.99741  
+
+                                                        Number of obs =    457
+                                                        Wald chi2(3)  =   9.08
+Penalized log likelihood = -255.99741                   Prob > chi2   = 0.0282
+
+------------------------------------------------------------------------------
+        pays | Odds ratio   Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+     d_lang2 |   1.628961   .4490362     1.77   0.077     .9490082     2.79609
+     d_lang3 |   1.251748   .3021405     0.93   0.352     .7799351     2.00898
+   daily_use |   1.702882   .3613222     2.51   0.012     1.123503     2.58104
+       _cons |   .2492698   .0477211    -7.26   0.000     .1712823    .3627661
+------------------------------------------------------------------------------
+Note: _cons estimates baseline odds.
+
+. putdocx clear
+
+. 
+. putdocx begin
+
+. 
+. 
+. 
+. putdocx paragraph, style(Heading1)
+
+. 
+. putdocx text ("Analysis 6: Determinants of Paying for AI (Logit, Margins, and Firth Logit)")
+
+. 
+. 
+. 
+. * 1. Run Standard Logit and store statistics
+
+. 
+. qui logit pays i.lang_c daily_use, or
+
+. 
+. scalar n_obs    = e(N)
+
+. 
+. scalar ll_model = e(ll)
+
+. 
+. scalar r2_p     = e(r2_p)
+
+. 
+. 
+. 
+. * ROC
+
+. 
+. qui lroc, nograph
+
+. 
+. scalar auc_val = r(area)
+
+. 
+. 
+. 
+. * Margins
+
+. 
+. qui margins, dydx(*) post
+
+. 
+. matrix m_b  = e(b)
+
+. 
+. matrix m_se = e(V)
+
+. 
+. 
+. 
+. * Firth Logit
+
+. 
+. qui firthlogit pays d_lang2 d_lang3 daily_use, or
+
+. 
+. matrix f_b = e(b)
+
+. 
+. 
+. 
+. * Re-run standard logit to get ORs and SEs
+
+. 
+. qui logit pays i.lang_c daily_use, or
+
+. 
+. 
+. 
+. * Create comparison table (5 rows x 6 columns)
+
+. 
+. putdocx table tab6 = (5, 6), border(all, nil) border(top, single) border(bottom, single)
+
+. 
+. 
+. 
+. putdocx table tab6(1,1) = ("Independent Variable")
+
+. 
+. putdocx table tab6(1,2) = ("Standard Logit OR")
+
+. 
+. putdocx table tab6(1,3) = ("Std. Err.")
+
+. 
+. putdocx table tab6(1,4) = ("p-value")
+
+. 
+. putdocx table tab6(1,5) = ("Marginal Effect (dy/dx)")
+
+. 
+. putdocx table tab6(1,6) = ("Firth Logit OR")
+
+. 
+. putdocx table tab6(1,.), bold border(bottom, single) halign(center)
+
+. 
+. putdocx table tab6(1,1), halign(left)
+
+. 
+. 
+. 
+. * Bangla / Voice
+
+. 
+. local or_l2   = exp(_b[2.lang_c])
+
+. 
+. local se_l2   = `or_l2' * _se[2.lang_c]
+
+. 
+. local p_l2    = 2*(1-normal(abs(_b[2.lang_c]/_se[2.lang_c])))
+
+. 
+. local me_l2   = m_b[1, 1]
+
+. 
+. local firth_l2 = exp(f_b[1, 1])
+
+. 
+. 
+. 
+. putdocx table tab6(2,1) = ("Bangla / Voice (vs. English)")
+
+. 
+. putdocx table tab6(2,2) = ("`: display %5.2f `or_l2''"), halign(center)
+
+. 
+. putdocx table tab6(2,3) = ("`: display %5.2f `se_l2''"), halign(center)
+
+. 
+. putdocx table tab6(2,4) = ("`: display %5.3f `p_l2''"), halign(center)
+
+. 
+. putdocx table tab6(2,5) = ("+`: display %5.3f `me_l2''"), halign(center)
+
+. 
+. putdocx table tab6(2,6) = ("`: display %5.2f `firth_l2''"), halign(center)
+
+. 
+. 
+. 
+. * Mixed / Banglish
+
+. 
+. local or_l3   = exp(_b[3.lang_c])
+
+. 
+. local se_l3   = `or_l3' * _se[3.lang_c]
+
+. 
+. local p_l3    = 2*(1-normal(abs(_b[3.lang_c]/_se[3.lang_c])))
+
+. 
+. local me_l3   = m_b[1, 2]
+
+. 
+. local firth_l3 = exp(f_b[1, 2])
+
+. 
+. 
+. 
+. putdocx table tab6(3,1) = ("Mixed / Banglish (vs. English)")
+
+. 
+. putdocx table tab6(3,2) = ("`: display %5.2f `or_l3''"), halign(center)
+
+. 
+. putdocx table tab6(3,3) = ("`: display %5.2f `se_l3''"), halign(center)
+
+. 
+. putdocx table tab6(3,4) = ("`: display %5.3f `p_l3''"), halign(center)
+
+. 
+. putdocx table tab6(3,5) = ("+`: display %5.3f `me_l3''"), halign(center)
+
+. 
+. putdocx table tab6(3,6) = ("`: display %5.2f `firth_l3''"), halign(center)
+
+. 
+. 
+. 
+. * Daily Use
+
+. 
+. local or_du   = exp(_b[daily_use])
+
+. 
+. local se_du   = `or_du' * _se[daily_use]
+
+. 
+. local p_du    = 2*(1-normal(abs(_b[daily_use]/_se[daily_use])))
+
+. 
+. local me_du   = m_b[1, 3]
+
+. 
+. local firth_du = exp(f_b[1, 3])
+
+. 
+. 
+. 
+. putdocx table tab6(4,1) = ("Daily AI User (vs. Non-daily)")
+
+. 
+. putdocx table tab6(4,2) = ("`: display %5.2f `or_du''"), halign(center)
+
+. 
+. putdocx table tab6(4,3) = ("`: display %5.2f `se_du''"), halign(center)
+
+. 
+. putdocx table tab6(4,4) = ("`: display %5.3f `p_du''"), halign(center)
+
+. 
+. putdocx table tab6(4,5) = ("+`: display %5.3f `me_du''"), halign(center)
+
+. 
+. putdocx table tab6(4,6) = ("`: display %5.2f `firth_du''"), halign(center)
+
+. 
+. 
+. 
+. * Model fit statistics row
+
+. 
+. putdocx table tab6(5,1) = ("Model Diagnostics"), bold border(top, single)
+
+. 
+. putdocx table tab6(5,2) = ("N = `: display %4.0f n_obs'"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab6(5,3) = ("Pseudo R2 = `: display %5.3f r2_p'"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab6(5,4) = ("AUC = `: display %5.3f auc_val'"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab6(5,5) = ("Log-Lik = `: display %6.1f ll_model'"), bold halign(center) border(top, single)
+
+. 
+. putdocx table tab6(5,6) = ("--"), bold halign(center) border(top, single)
+
+. 
+. 
+. 
+. putdocx paragraph, style(Caption)
+option style() specified incorrectly
+r(198);
+
+. 
+. putdocx text ("Note: Reference category for language is English. OR = Odds Ratio. Average marginal effects (dy/dx) reflect percentage point changes in paying probability.
+>  Firth logit controls for small-sample penalization.")
+no active paragraph
+r(198);
+
+. 
+. 
+. 
+. putdocx save "Analysis6_Who_Pays.docx", replace
+successfully created "C:/Users/MD Taufiq/Downloads/Analysis6_Who_Pays.docx"
+
+. * Estimate non-robust ordered logit (required for parallel lines test)
+
+. 
+. ologit lk_taka i.lang_c daily_use
+
+Iteration 0:   log likelihood =  -591.1951  
+Iteration 1:   log likelihood =  -581.3591  
+Iteration 2:   log likelihood = -581.33691  
+Iteration 3:   log likelihood = -581.33691  
+
+Ordered logistic regression                             Number of obs =    464
+                                                        LR chi2(3)    =  19.72
+                                                        Prob > chi2   = 0.0002
+Log likelihood = -581.33691                             Pseudo R2     = 0.0167
+
+---------------------------------------------------------------------------------
+        lk_taka | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+         lang_c |
+  Bangla/Voice  |   .5099546   .2475355     2.06   0.039     .0247939    .9951152
+Mixed/Banglish  |   .2589185   .1940444     1.33   0.182    -.1214014    .6392385
+                |
+      daily_use |   .7024264   .1807669     3.89   0.000     .3481297    1.056723
+----------------+----------------------------------------------------------------
+          /cut1 |  -2.863785    .268131                     -3.389312   -2.338258
+          /cut2 |  -1.918625   .1951623                     -2.301136   -1.536114
+          /cut3 |  -.7130712   .1549527                     -1.016773   -.4093696
+          /cut4 |   .5822753    .152238                      .2838943    .8806563
+---------------------------------------------------------------------------------
+
+. 
+. 
+. 
+. * Test the parallel-lines / proportional odds assumption
+
+. 
+. oparallel
+
+Tests of the parallel regression assumption
+
+                 |   Chi2     df  P>Chi2
+-----------------+----------------------
+     Wolfe Gould |  9.547      9   0.388
+           Brant |  7.998      9   0.534
+           score |  8.803      9   0.456
+likelihood ratio |  9.697      9   0.376
+            Wald |  8.311      9   0.503
+
+. ologit lk_taka i.lang_c daily_use, or vce(robust)
+
+Iteration 0:   log pseudolikelihood =  -591.1951  
+Iteration 1:   log pseudolikelihood =  -581.3591  
+Iteration 2:   log pseudolikelihood = -581.33691  
+Iteration 3:   log pseudolikelihood = -581.33691  
+
+Ordered logistic regression                             Number of obs =    464
+                                                        Wald chi2(3)  =  19.05
+                                                        Prob > chi2   = 0.0003
+Log pseudolikelihood = -581.33691                       Pseudo R2     = 0.0167
+
+---------------------------------------------------------------------------------
+                |               Robust
+        lk_taka | Odds ratio   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+         lang_c |
+  Bangla/Voice  |   1.665216   .4381393     1.94   0.053     .9942796    2.788896
+Mixed/Banglish  |   1.295528   .2465698     1.36   0.174     .8921605    1.881268
+                |
+      daily_use |   2.018645   .3606384     3.93   0.000     1.422295    2.865037
+----------------+----------------------------------------------------------------
+          /cut1 |  -2.863785   .2767664                     -3.406237   -2.321333
+          /cut2 |  -1.918625   .2000507                     -2.310718   -1.526533
+          /cut3 |  -.7130712   .1551815                     -1.017221   -.4089211
+          /cut4 |   .5822753   .1516853                      .2849775     .879573
+---------------------------------------------------------------------------------
+Note: Estimates are transformed only in the first equation to odds ratios.
+
+. putdocx clear
+
+. 
+. putdocx begin
+
+. 
+. 
+. 
+. putdocx paragraph, style(Heading1)
+
+. 
+. putdocx text ("Analysis 7: Likelihood to Subscribe Under Local Taka (Ordered Logit)")
+
+. 
+. 
+. 
+. * 1. Run non-robust model and get oparallel test results
+
+. 
+. qui ologit lk_taka i.lang_c daily_use
+
+. 
+. scalar n_obs = e(N)
+
+. 
+. scalar ll_val = e(ll)
+
+. 
+. scalar r2_p   = e(r2_p)
+
+. 
+. 
+. 
+. qui oparallel
+
+. 
+. scalar p_brant = r(p_brant)
+
+. 
+. scalar chi2_brant = r(chi2_brant)
+
+. 
+. 
+. 
+. * 2. Run robust model with OR
+
+. 
+. qui ologit lk_taka i.lang_c daily_use, or vce(robust)
+
+. 
+. 
+. 
+. * Table: 8 rows x 5 columns
+
+. 
+. putdocx table tab7 = (8, 5), border(all, nil) border(top, single) border(bottom, single)
+
+. 
+. 
+. 
+. putdocx table tab7(1,1) = ("Variable / Parameter")
+
+. 
+. putdocx table tab7(1,2) = ("Proportional Odds Ratio")
+
+. 
+. putdocx table tab7(1,3) = ("Robust Std. Err.")
+
+. 
+. putdocx table tab7(1,4) = ("z-statistic")
+
+. 
+. putdocx table tab7(1,5) = ("p-value")
+
+. 
+. putdocx table tab7(1,.), bold border(bottom, single) halign(center)
+
+. 
+. putdocx table tab7(1,1), halign(left)
+
+. 
+. 
+. 
+. * Bangla / Voice
+
+. 
+. local or_l2 = exp(_b[2.lang_c])
+
+. 
+. local se_l2 = `or_l2' * _se[2.lang_c]
+
+. 
+. local z_l2  = _b[2.lang_c] / _se[2.lang_c]
+
+. 
+. local p_l2  = 2 * (1 - normal(abs(`z_l2')))
+
+. 
+. 
+. 
+. putdocx table tab7(2,1) = ("Bangla / Voice (vs. English)")
+
+. 
+. putdocx table tab7(2,2) = ("`: display %5.2f `or_l2''"), halign(center)
+
+. 
+. putdocx table tab7(2,3) = ("`: display %5.2f `se_l2''"), halign(center)
+
+. 
+. putdocx table tab7(2,4) = ("`: display %5.2f `z_l2''"), halign(center)
+
+. 
+. putdocx table tab7(2,5) = ("`: display %5.3f `p_l2''"), halign(center)
+
+. 
+. 
+. 
+. * Mixed / Banglish
+
+. 
+. local or_l3 = exp(_b[3.lang_c])
+
+. 
+. local se_l3 = `or_l3' * _se[3.lang_c]
+
+. 
+. local z_l3  = _b[3.lang_c] / _se[3.lang_c]
+
+. 
+. local p_l3  = 2 * (1 - normal(abs(`z_l3')))
+
+. 
+. 
+. 
+. putdocx table tab7(3,1) = ("Mixed / Banglish (vs. English)")
+
+. 
+. putdocx table tab7(3,2) = ("`: display %5.2f `or_l3''"), halign(center)
+
+. 
+. putdocx table tab7(3,3) = ("`: display %5.2f `se_l3''"), halign(center)
+
+. 
+. putdocx table tab7(3,4) = ("`: display %5.2f `z_l3''"), halign(center)
+
+. 
+. putdocx table tab7(3,5) = ("`: display %5.3f `p_l3''"), halign(center)
+
+. 
+. 
+. 
+. * Daily Use
+
+. 
+. local or_du = exp(_b[daily_use])
+
+. 
+. local se_du = `or_du' * _se[daily_use]
+
+. 
+. local z_du  = _b[daily_use] / _se[daily_use]
+
+. 
+. local p_du  = 2 * (1 - normal(abs(`z_du')))
+
+. 
+. 
+. 
+. putdocx table tab7(4,1) = ("Daily AI User (vs. Non-daily)")
+
+. 
+. putdocx table tab7(4,2) = ("`: display %5.2f `or_du''"), halign(center)
+
+. 
+. putdocx table tab7(4,3) = ("`: display %5.2f `se_du''"), halign(center)
+
+. 
+. putdocx table tab7(4,4) = ("`: display %5.2f `z_du''"), halign(center)
+
+. 
+. putdocx table tab7(4,5) = ("`: display %5.3f `p_du''"), halign(center)
+
+. 
+. 
+. 
+. * Cut points
+
+. 
+. putdocx table tab7(5,1) = ("Cut 1 (/cut1)"), border(top, single)
+
+. 
+. putdocx table tab7(5,2) = ("`: display %5.2f _b[/cut1]'"), halign(center) border(top, single)
+
+. 
+. putdocx table tab7(5,3) = ("`: display %5.2f _se[/cut1]'"), halign(center) border(top, single)
+
+. 
+. putdocx table tab7(5,4) = ("--"), halign(center) border(top, single)
+
+. 
+. putdocx table tab7(5,5) = ("--"), halign(center) border(top, single)
+
+. 
+. 
+. 
+. putdocx table tab7(6,1) = ("Cut 2 (/cut2)")
+
+. 
+. putdocx table tab7(6,2) = ("`: display %5.2f _b[/cut2]'"), halign(center)
+
+. 
+. putdocx table tab7(6,3) = ("`: display %5.2f _se[/cut2]'"), halign(center)
+
+. 
+. putdocx table tab7(6,4) = ("--"), halign(center)
+
+. 
+. putdocx table tab7(6,5) = ("--"), halign(center)
+
+. 
+. 
+. 
+. putdocx table tab7(7,1) = ("Cut 3 (/cut3)")
+
+. 
+. putdocx table tab7(7,2) = ("`: display %5.2f _b[/cut3]'"), halign(center)
+
+. 
+. putdocx table tab7(7,3) = ("`: display %5.2f _se[/cut3]'"), halign(center)
+
+. 
+. putdocx table tab7(7,4) = ("--"), halign(center)
+
+. 
+. putdocx table tab7(7,5) = ("--"), halign(center)
+
+. 
+. 
+. 
+. putdocx table tab7(8,1) = ("Cut 4 (/cut4)")
+
+. 
+. putdocx table tab7(8,2) = ("`: display %5.2f _b[/cut4]'"), halign(center)
+
+. 
+. putdocx table tab7(8,3) = ("`: display %5.2f _se[/cut4]'"), halign(center)
+
+. 
+. putdocx table tab7(8,4) = ("--"), halign(center)
+
+. 
+. putdocx table tab7(8,5) = ("--"), halign(center)
+
+. 
+. 
+. 
+. putdocx paragraph, style(Caption)
+option style() specified incorrectly
+r(198);
+
+. 
+. putdocx text ("Note: N = `: display %4.0f n_obs', Pseudo R2 = `: display %5.4f r2_p'. Proportional Odds Ratios reported with robust standard errors. Parallel lines test e
+> valuated on non-robust model via oparallel: Brant chi2 = `: display %5.2f chi2_brant' (p = `: display %5.3f p_brant').")
+no active paragraph
+r(198);
+
+. 
+. 
+. 
+. putdocx save "Analysis7_Likelihood_to_Pay.docx", replace
+successfully created "C:/Users/MD Taufiq/Downloads/Analysis7_Likelihood_to_Pay.docx"
+
+. gen flag_inconsistent = .
+(500 missing values generated)
+
+. 
+. replace flag_inconsistent = 0 if !missing(pays) & !missing(spend_mid)
+(468 real changes made)
+
+. 
+. replace flag_inconsistent = 1 if (pays == 0 & spend_mid > 0) | (pays == 1 & spend_mid == 0)
+(29 real changes made)
+
+. 
+. 
+. 
+. tab flag_inconsistent
+
+flag_incons |
+     istent |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          0 |        442       93.84       93.84
+          1 |         29        6.16      100.00
+------------+-----------------------------------
+      Total |        471      100.00
+
+. estimates clear
+
+. 
+. 
+. 
+. * 1. Model 4 (WTP Interval Regression) on clean sample
+
+. 
+. intreg wtp_lower wtp_upper i.lang_c daily_use if flag_inconsistent == 0
+
+Fitting constant-only model:
+
+Iteration 0:   log likelihood = -960.72168  
+Iteration 1:   log likelihood = -959.93763  
+Iteration 2:   log likelihood = -959.93671  
+Iteration 3:   log likelihood = -959.93671  
+
+Fitting full model:
+
+Iteration 0:   log likelihood = -958.99532  
+Iteration 1:   log likelihood = -958.31254  
+Iteration 2:   log likelihood = -958.31191  
+Iteration 3:   log likelihood = -958.31191  
+
+Interval regression                                 Number of obs     =    413
+                                                           Uncensored =     51
+                                                        Left-censored =      0
+                                                       Right-censored =     32
+                                                       Interval-cens. =    330
+
+                                                    LR chi2(3)        =   3.25
+Log likelihood = -958.31191                         Prob > chi2       = 0.3547
+
+---------------------------------------------------------------------------------
+                | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+         lang_c |
+  Bangla/Voice  |   145.7305    86.7182     1.68   0.093    -24.23404     315.695
+Mixed/Banglish  |   71.67655   71.83453     1.00   0.318    -69.11653    212.4696
+                |
+      daily_use |   33.53085    65.0124     0.52   0.606     -93.8911    160.9528
+          _cons |   622.2278   54.47497    11.42   0.000     515.4589    728.9968
+----------------+----------------------------------------------------------------
+       /lnsigma |   6.441734   .0393041   163.89   0.000       6.3647    6.518769
+----------------+----------------------------------------------------------------
+          sigma |    627.494   24.66307                      580.9703    677.7434
+---------------------------------------------------------------------------------
+
+. 
+. estimates store WTP_Clean
+
+. 
+. 
+. 
+. * 2. Model 6 (Logit on Who Pays) on clean sample
+
+. 
+. logit pays i.lang_c daily_use if flag_inconsistent == 0
+
+Iteration 0:   log likelihood = -252.66034  
+Iteration 1:   log likelihood = -248.21136  
+Iteration 2:   log likelihood = -248.18801  
+Iteration 3:   log likelihood = -248.18801  
+
+Logistic regression                                     Number of obs =    427
+                                                        LR chi2(3)    =   8.94
+                                                        Prob > chi2   = 0.0300
+Log likelihood = -248.18801                             Pseudo R2     = 0.0177
+
+---------------------------------------------------------------------------------
+           pays | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+         lang_c |
+  Bangla/Voice  |   .5306197   .2861547     1.85   0.064    -.0302332    1.091473
+Mixed/Banglish  |   .2929798   .2485467     1.18   0.238    -.1941628    .7801223
+                |
+      daily_use |   .5147277   .2191763     2.35   0.019       .08515    .9443054
+          _cons |  -1.388533   .1994805    -6.96   0.000    -1.779507   -.9975581
+---------------------------------------------------------------------------------
+
+. 
+. estimates store Logit_Clean
+
+. 
+. 
+. 
+. * 3. Model 6 with 1,000 Bootstrap Resamples (Non-parametric standard errors)
+
+. 
+. bootstrap, reps(1000) seed(12345): logit pays i.lang_c daily_use
+(running logit on estimation sample)
+
+Bootstrap replications (1,000)
+----+--- 1 ---+--- 2 ---+--- 3 ---+--- 4 ---+--- 5 
+..................................................    50
+..................................................   100
+..................................................   150
+..................................................   200
+..................................................   250
+..................................................   300
+..................................................   350
+..................................................   400
+..................................................   450
+..................................................   500
+..................................................   550
+..................................................   600
+..................................................   650
+..................................................   700
+..................................................   750
+..................................................   800
+..................................................   850
+..................................................   900
+..................................................   950
+.................................................. 1,000
+
+Logistic regression                                     Number of obs =    457
+                                                        Replications  =  1,000
+                                                        Wald chi2(3)  =   8.97
+                                                        Prob > chi2   = 0.0297
+Log likelihood = -262.5683                              Pseudo R2     = 0.0172
+
+---------------------------------------------------------------------------------
+                |   Observed   Bootstrap                         Normal-based
+           pays | coefficient  std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+         lang_c |
+  Bangla/Voice  |    .487931   .2904097     1.68   0.093    -.0812615    1.057123
+Mixed/Banglish  |   .2248919   .2555815     0.88   0.379    -.2760387    .7258225
+                |
+      daily_use |   .5366028   .2117549     2.53   0.011     .1215709    .9516346
+          _cons |  -1.400734   .2000121    -7.00   0.000     -1.79275   -1.008717
+---------------------------------------------------------------------------------
+
+. 
+. estimates store Logit_Boot
+
+. esttab WTP_Clean Logit_Clean Logit_Boot using "table_robustness_models.rtf", ///
+option / not allowed
+r(198);
+
+. 
+.     replace ///
+/ invalid name
+r(198);
+
+. 
+.     b(%9.3f) se(%9.3f) ///
+command b is unrecognized
+r(199);
+
+. 
+.     star(* 0.10 ** 0.05 *** 0.01) ///
+command star is unrecognized
+r(199);
+
+. 
+.     title("Table 8: Robustness Checks and Bootstrap Re-estimations") ///
+command title is unrecognized
+r(199);
+
+. 
+.     mtitle("Intreg (Clean)" "Logit (Clean)" "Logit (1000 Bootstraps)") ///
+command mtitle is unrecognized
+r(199);
+
+. 
+.     scalars(N ll r2_p) ///
+command scalars is unrecognized
+r(199);
+
+. 
+.     note("Note: Standard errors in parentheses. * p<0.10, ** p<0.05, *** p<0.01. Clean models exclude respondents with contradictory payment/spend values.")
+type mismatch
+r(109);
+
+. compress
+  variable pays was float now byte
+  variable daily_use was float now byte
+  variable lang_c was float now byte
+  variable route_c was float now byte
+  variable barrier_c was float now byte
+  variable lk_base was float now byte
+  variable lk_taka was float now byte
+  variable lk_base_bin was float now byte
+  variable lk_taka_bin was float now byte
+  variable wtp_lower was float now int
+  variable wtp_upper was float now int
+  variable spend_mid was float now int
+  variable wtp_mid was float now int
+  variable flag_inconsistent was float now byte
+  variable freq_raw was str76 now str31
+  variable lang_raw was str55 now str44
+  variable spend_raw was str75 now str19
+  variable trigger_raw was str75 now str52
+  variable lk_base_raw was str103 now str13
+  variable field_raw was str27 now str24
+  variable wtp_raw was str124 now str39
+  variable lk_taka_raw was str127 now str18
+  (230,000 bytes saved)
+
+. 
+. save "AIFin_Cleaned_Dataset.dta", replace
+(file AIFin_Cleaned_Dataset.dta not found)
+file AIFin_Cleaned_Dataset.dta saved
+
+. 
+. log close
+      name:  <unnamed>
+       log:  C:\Users\MD Taufiq\Downloads\AIFin_Analysis_Log.txt
+  log type:  text
+ closed on:   7 Nov 2026, 20:29:15
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,17 @@
+﻿variable,question_text
+respondent_id,Sequential identifier added for the repository (1-500); not from the original form
+timestamp,Timestamp
+consent,Consent
+q1_frequency,"How often do you use AI tools (e.g., chatbots, writing or image assistants)?"
+q2_tools,Which AI tools do you use regularly?
+q3_fields_of_use,In which fields do you mainly use AI?
+q4_language,In which language do you mostly interact with AI tools?
+q5_pays,Do you currently pay for any AI subscription?
+q6_monthly_spend,"On average, how much do you personally spend on AI subscriptions per month?"
+q7_payment_route,How do you (or would you) pay for an AI subscription?
+q8_barrier,What is the biggest barrier to paying for an AI subscription?
+q9_wtp_driver,Which factor would most increase your willingness to pay for an AI service?
+q10_likelihood_baseline,"If AI became really well performing in your field of work, how likely are you to pay for an AI service?"
+q11_field_of_work,Which field do you work in?
+q12_max_wtp,What is the maximum amount you would be willing to pay per month for a premium AI service if it were actually useful to you?
+q13_likelihood_taka,"If an AI service could be paid in Taka through bKash, Nagad, Rocket or a local bank card, how likely would you be to subscribe?"

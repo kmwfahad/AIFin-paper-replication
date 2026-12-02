@@ -1,0 +1,941 @@
+task,option,route,quality,metric,evidence,volume_per_month,usd_per_unit,usd_per_month,machine_tier,boxes,on_frontier,bar_applies_to_metric,at_or_above_90,unit
+"Speech to text, English",DeepInfra Whisper large-v3-turbo (score from Groq's copy of the same model),API,95.4,"words right, % (100 minus AA-WER)",B,1000,0.0002,0.2,,,True,True,True,minute of audio
+"Speech to text, English",DeepInfra Whisper large-v3-turbo (score from Groq's copy of the same model),API,95.4,"words right, % (100 minus AA-WER)",B,10000,0.0002,2.0,,,True,True,True,minute of audio
+"Speech to text, English",DeepInfra Whisper large-v3-turbo (score from Groq's copy of the same model),API,95.4,"words right, % (100 minus AA-WER)",B,100000,0.0002,20.0,,,True,True,True,minute of audio
+"Speech to text, English",DeepInfra Whisper large-v3-turbo (score from Groq's copy of the same model),API,95.4,"words right, % (100 minus AA-WER)",B,1000000,0.0002,200.0,,,False,True,True,minute of audio
+"Speech to text, English",DeepInfra Whisper large-v3-turbo (score from Groq's copy of the same model),API,95.4,"words right, % (100 minus AA-WER)",B,10000000,0.0002,2000.0,,,False,True,True,minute of audio
+"Speech to text, English",StepFun StepAudio 2.5 ASR,API,95.3,"words right, % (100 minus AA-WER)",A,1000,0.00037,0.37,,,False,True,True,minute of audio
+"Speech to text, English",StepFun StepAudio 2.5 ASR,API,95.3,"words right, % (100 minus AA-WER)",A,10000,0.00037,3.7,,,False,True,True,minute of audio
+"Speech to text, English",StepFun StepAudio 2.5 ASR,API,95.3,"words right, % (100 minus AA-WER)",A,100000,0.00037,37.0,,,False,True,True,minute of audio
+"Speech to text, English",StepFun StepAudio 2.5 ASR,API,95.3,"words right, % (100 minus AA-WER)",A,1000000,0.00037,370.0,,,False,True,True,minute of audio
+"Speech to text, English",StepFun StepAudio 2.5 ASR,API,95.3,"words right, % (100 minus AA-WER)",A,10000000,0.00037,3700.0,,,False,True,True,minute of audio
+"Speech to text, English",Modulate STT Batch (English),API,95.8,"words right, % (100 minus AA-WER)",A,1000,0.00042,0.42,,,True,True,True,minute of audio
+"Speech to text, English",Modulate STT Batch (English),API,95.8,"words right, % (100 minus AA-WER)",A,10000,0.00042,4.2,,,True,True,True,minute of audio
+"Speech to text, English",Modulate STT Batch (English),API,95.8,"words right, % (100 minus AA-WER)",A,100000,0.00042,42.0,,,True,True,True,minute of audio
+"Speech to text, English",Modulate STT Batch (English),API,95.8,"words right, % (100 minus AA-WER)",A,1000000,0.00042,420.0,,,True,True,True,minute of audio
+"Speech to text, English",Modulate STT Batch (English),API,95.8,"words right, % (100 minus AA-WER)",A,10000000,0.00042,4200.0,,,True,True,True,minute of audio
+"Speech to text, English",fal.ai Wizper (Whisper large-v3),API,95.3,"words right, % (100 minus AA-WER)",A,1000,0.0005,0.5,,,False,True,True,minute of audio
+"Speech to text, English",fal.ai Wizper (Whisper large-v3),API,95.3,"words right, % (100 minus AA-WER)",A,10000,0.0005,5.0,,,False,True,True,minute of audio
+"Speech to text, English",fal.ai Wizper (Whisper large-v3),API,95.3,"words right, % (100 minus AA-WER)",A,100000,0.0005,50.0,,,False,True,True,minute of audio
+"Speech to text, English",fal.ai Wizper (Whisper large-v3),API,95.3,"words right, % (100 minus AA-WER)",A,1000000,0.0005,500.0,,,False,True,True,minute of audio
+"Speech to text, English",fal.ai Wizper (Whisper large-v3),API,95.3,"words right, % (100 minus AA-WER)",A,10000000,0.0005,5000.0,,,False,True,True,minute of audio
+"Speech to text, English",Groq Whisper large-v3-turbo,API,95.4,"words right, % (100 minus AA-WER)",A,1000,0.00067,0.67,,,False,True,True,minute of audio
+"Speech to text, English",Groq Whisper large-v3-turbo,API,95.4,"words right, % (100 minus AA-WER)",A,10000,0.00067,6.7,,,False,True,True,minute of audio
+"Speech to text, English",Groq Whisper large-v3-turbo,API,95.4,"words right, % (100 minus AA-WER)",A,100000,0.00067,67.0,,,False,True,True,minute of audio
+"Speech to text, English",Groq Whisper large-v3-turbo,API,95.4,"words right, % (100 minus AA-WER)",A,1000000,0.00067,670.0,,,False,True,True,minute of audio
+"Speech to text, English",Groq Whisper large-v3-turbo,API,95.4,"words right, % (100 minus AA-WER)",A,10000000,0.00067,6700.0,,,False,True,True,minute of audio
+"Speech to text, English",DeepInfra Voxtral Mini,API,96.2,"words right, % (100 minus AA-WER)",A,1000,0.001,1.0,,,True,True,True,minute of audio
+"Speech to text, English",DeepInfra Voxtral Mini,API,96.2,"words right, % (100 minus AA-WER)",A,10000,0.001,10.0,,,True,True,True,minute of audio
+"Speech to text, English",DeepInfra Voxtral Mini,API,96.2,"words right, % (100 minus AA-WER)",A,100000,0.001,100.0,,,True,True,True,minute of audio
+"Speech to text, English",DeepInfra Voxtral Mini,API,96.2,"words right, % (100 minus AA-WER)",A,1000000,0.001,1000.0,,,True,True,True,minute of audio
+"Speech to text, English",DeepInfra Voxtral Mini,API,96.2,"words right, % (100 minus AA-WER)",A,10000000,0.001,10000.0,,,True,True,True,minute of audio
+"Speech to text, English",Gemini 3.1 Flash-Lite (audio in),API,96.6,"words right, % (100 minus AA-WER)",A,1000,0.0011,1.1,,,True,True,True,minute of audio
+"Speech to text, English",Gemini 3.1 Flash-Lite (audio in),API,96.6,"words right, % (100 minus AA-WER)",A,10000,0.0011,11.0,,,True,True,True,minute of audio
+"Speech to text, English",Gemini 3.1 Flash-Lite (audio in),API,96.6,"words right, % (100 minus AA-WER)",A,100000,0.0011,110.0,,,True,True,True,minute of audio
+"Speech to text, English",Gemini 3.1 Flash-Lite (audio in),API,96.6,"words right, % (100 minus AA-WER)",A,1000000,0.0011,1100.0,,,True,True,True,minute of audio
+"Speech to text, English",Gemini 3.1 Flash-Lite (audio in),API,96.6,"words right, % (100 minus AA-WER)",A,10000000,0.0011,11000.0,,,True,True,True,minute of audio
+"Speech to text, English",Microsoft MAI-Transcribe-2,API,98.0,"words right, % (100 minus AA-WER)",A,1000,0.00167,1.67,,,True,True,True,minute of audio
+"Speech to text, English",Microsoft MAI-Transcribe-2,API,98.0,"words right, % (100 minus AA-WER)",A,10000,0.00167,16.7,,,True,True,True,minute of audio
+"Speech to text, English",Microsoft MAI-Transcribe-2,API,98.0,"words right, % (100 minus AA-WER)",A,100000,0.00167,167.0,,,True,True,True,minute of audio
+"Speech to text, English",Microsoft MAI-Transcribe-2,API,98.0,"words right, % (100 minus AA-WER)",A,1000000,0.00167,1670.0,,,True,True,True,minute of audio
+"Speech to text, English",Microsoft MAI-Transcribe-2,API,98.0,"words right, % (100 minus AA-WER)",A,10000000,0.00167,16700.0,,,True,True,True,minute of audio
+"Speech to text, English",xAI Grok Voice Transcribe 2.0,API,97.7,"words right, % (100 minus AA-WER)",A,1000,0.00167,1.67,,,False,True,True,minute of audio
+"Speech to text, English",xAI Grok Voice Transcribe 2.0,API,97.7,"words right, % (100 minus AA-WER)",A,10000,0.00167,16.7,,,False,True,True,minute of audio
+"Speech to text, English",xAI Grok Voice Transcribe 2.0,API,97.7,"words right, % (100 minus AA-WER)",A,100000,0.00167,167.0,,,False,True,True,minute of audio
+"Speech to text, English",xAI Grok Voice Transcribe 2.0,API,97.7,"words right, % (100 minus AA-WER)",A,1000000,0.00167,1670.0,,,False,True,True,minute of audio
+"Speech to text, English",xAI Grok Voice Transcribe 2.0,API,97.7,"words right, % (100 minus AA-WER)",A,10000000,0.00167,16700.0,,,False,True,True,minute of audio
+"Speech to text, English",Alibaba Fun-Realtime-ASR (preview),API,98.3,"words right, % (100 minus AA-WER)",A,1000,0.00282,2.82,,,True,True,True,minute of audio
+"Speech to text, English",Alibaba Fun-Realtime-ASR (preview),API,98.3,"words right, % (100 minus AA-WER)",A,10000,0.00282,28.2,,,True,True,True,minute of audio
+"Speech to text, English",Alibaba Fun-Realtime-ASR (preview),API,98.3,"words right, % (100 minus AA-WER)",A,100000,0.00282,282.0,,,True,True,True,minute of audio
+"Speech to text, English",Alibaba Fun-Realtime-ASR (preview),API,98.3,"words right, % (100 minus AA-WER)",A,1000000,0.00282,2820.0,,,True,True,True,minute of audio
+"Speech to text, English",Alibaba Fun-Realtime-ASR (preview),API,98.3,"words right, % (100 minus AA-WER)",A,10000000,0.00282,28200.0,,,True,True,True,minute of audio
+"Speech to text, English",AssemblyAI Universal-3.5 Pro,API,97.0,"words right, % (100 minus AA-WER)",A,1000,0.0035,3.5,,,False,True,True,minute of audio
+"Speech to text, English",AssemblyAI Universal-3.5 Pro,API,97.0,"words right, % (100 minus AA-WER)",A,10000,0.0035,35.0,,,False,True,True,minute of audio
+"Speech to text, English",AssemblyAI Universal-3.5 Pro,API,97.0,"words right, % (100 minus AA-WER)",A,100000,0.0035,350.0,,,False,True,True,minute of audio
+"Speech to text, English",AssemblyAI Universal-3.5 Pro,API,97.0,"words right, % (100 minus AA-WER)",A,1000000,0.0035,3500.0,,,False,True,True,minute of audio
+"Speech to text, English",AssemblyAI Universal-3.5 Pro,API,97.0,"words right, % (100 minus AA-WER)",A,10000000,0.0035,35000.0,,,False,True,True,minute of audio
+"Speech to text, English",ElevenLabs Scribe v2,API,97.8,"words right, % (100 minus AA-WER)",A,1000,0.00367,3.67,,,False,True,True,minute of audio
+"Speech to text, English",ElevenLabs Scribe v2,API,97.8,"words right, % (100 minus AA-WER)",A,10000,0.00367,36.7,,,False,True,True,minute of audio
+"Speech to text, English",ElevenLabs Scribe v2,API,97.8,"words right, % (100 minus AA-WER)",A,100000,0.00367,367.0,,,False,True,True,minute of audio
+"Speech to text, English",ElevenLabs Scribe v2,API,97.8,"words right, % (100 minus AA-WER)",A,1000000,0.00367,3670.0,,,False,True,True,minute of audio
+"Speech to text, English",ElevenLabs Scribe v2,API,97.8,"words right, % (100 minus AA-WER)",A,10000000,0.00367,36700.0,,,False,True,True,minute of audio
+"Speech to text, English",Deepgram Nova-3,API,94.8,"words right, % (100 minus AA-WER)",A,1000,0.0043,4.3,,,False,True,True,minute of audio
+"Speech to text, English",Deepgram Nova-3,API,94.8,"words right, % (100 minus AA-WER)",A,10000,0.0043,43.0,,,False,True,True,minute of audio
+"Speech to text, English",Deepgram Nova-3,API,94.8,"words right, % (100 minus AA-WER)",A,100000,0.0043,430.0,,,False,True,True,minute of audio
+"Speech to text, English",Deepgram Nova-3,API,94.8,"words right, % (100 minus AA-WER)",A,1000000,0.0043,4300.0,,,False,True,True,minute of audio
+"Speech to text, English",Deepgram Nova-3,API,94.8,"words right, % (100 minus AA-WER)",A,10000000,0.0043,43000.0,,,False,True,True,minute of audio
+"Speech to text, English",OpenAI GPT Transcribe,API,96.7,"words right, % (100 minus AA-WER)",A,1000,0.0045,4.5,,,False,True,True,minute of audio
+"Speech to text, English",OpenAI GPT Transcribe,API,96.7,"words right, % (100 minus AA-WER)",A,10000,0.0045,45.0,,,False,True,True,minute of audio
+"Speech to text, English",OpenAI GPT Transcribe,API,96.7,"words right, % (100 minus AA-WER)",A,100000,0.0045,450.0,,,False,True,True,minute of audio
+"Speech to text, English",OpenAI GPT Transcribe,API,96.7,"words right, % (100 minus AA-WER)",A,1000000,0.0045,4500.0,,,False,True,True,minute of audio
+"Speech to text, English",OpenAI GPT Transcribe,API,96.7,"words right, % (100 minus AA-WER)",A,10000000,0.0045,45000.0,,,False,True,True,minute of audio
+"Speech to text, English",AWS Transcribe,API,95.9,"words right, % (100 minus AA-WER)",A,1000,0.006,6.0,,,False,True,True,minute of audio
+"Speech to text, English",AWS Transcribe,API,95.9,"words right, % (100 minus AA-WER)",A,10000,0.006,60.0,,,False,True,True,minute of audio
+"Speech to text, English",AWS Transcribe,API,95.9,"words right, % (100 minus AA-WER)",A,100000,0.006,600.0,,,False,True,True,minute of audio
+"Speech to text, English",AWS Transcribe,API,95.9,"words right, % (100 minus AA-WER)",A,1000000,0.006,6000.0,,,False,True,True,minute of audio
+"Speech to text, English",AWS Transcribe,API,95.9,"words right, % (100 minus AA-WER)",A,10000000,0.006,60000.0,,,False,True,True,minute of audio
+"Speech to text, English",Google Chirp 3,API,95.7,"words right, % (100 minus AA-WER)",A,1000,0.016,16.0,,,False,True,True,minute of audio
+"Speech to text, English",Google Chirp 3,API,95.7,"words right, % (100 minus AA-WER)",A,10000,0.016,160.0,,,False,True,True,minute of audio
+"Speech to text, English",Google Chirp 3,API,95.7,"words right, % (100 minus AA-WER)",A,100000,0.016,1600.0,,,False,True,True,minute of audio
+"Speech to text, English",Google Chirp 3,API,95.7,"words right, % (100 minus AA-WER)",A,1000000,0.016,16000.0,,,False,True,True,minute of audio
+"Speech to text, English",Google Chirp 3,API,95.7,"words right, % (100 minus AA-WER)",A,10000000,0.016,160000.0,,,False,True,True,minute of audio
+"Speech to text, English",Parakeet TDT 0.6B v3,Local,95.5,"words right, % (100 minus AA-WER)",A,1000,0.02672302,26.72,T1,1.0,False,True,True,minute of audio
+"Speech to text, English",Parakeet TDT 0.6B v3,Local,95.5,"words right, % (100 minus AA-WER)",A,10000,0.00268254,26.83,T1,1.0,False,True,True,minute of audio
+"Speech to text, English",Parakeet TDT 0.6B v3,Local,95.5,"words right, % (100 minus AA-WER)",A,100000,0.00027849,27.85,T1,1.0,True,True,True,minute of audio
+"Speech to text, English",Parakeet TDT 0.6B v3,Local,95.5,"words right, % (100 minus AA-WER)",A,1000000,7.454e-05,74.54,T2,1.0,True,True,True,minute of audio
+"Speech to text, English",Parakeet TDT 0.6B v3,Local,95.5,"words right, % (100 minus AA-WER)",A,10000000,1.62e-05,161.96,T2,2.0,True,True,True,minute of audio
+"Speech to text, English",Whisper large-v3-turbo (0.8B),Local,95.4,"words right, % (100 minus AA-WER)",A,1000,0.07293992,72.94,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Whisper large-v3-turbo (0.8B),Local,95.4,"words right, % (100 minus AA-WER)",A,10000,0.00730242,73.02,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Whisper large-v3-turbo (0.8B),Local,95.4,"words right, % (100 minus AA-WER)",A,100000,0.00073867,73.87,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Whisper large-v3-turbo (0.8B),Local,95.4,"words right, % (100 minus AA-WER)",A,1000000,8.229e-05,82.29,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Whisper large-v3-turbo (0.8B),Local,95.4,"words right, % (100 minus AA-WER)",A,10000000,6.771e-05,677.06,T2,8.0,False,True,True,minute of audio
+"Speech to text, English",Whisper large-v3 (1.55B),Local,95.5,"words right, % (100 minus AA-WER)",A,1000,0.07296904,72.97,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Whisper large-v3 (1.55B),Local,95.5,"words right, % (100 minus AA-WER)",A,10000,0.00733153,73.32,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Whisper large-v3 (1.55B),Local,95.5,"words right, % (100 minus AA-WER)",A,100000,0.00076778,76.78,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Whisper large-v3 (1.55B),Local,95.5,"words right, % (100 minus AA-WER)",A,1000000,0.0003302,330.2,T2,4.0,False,True,True,minute of audio
+"Speech to text, English",Whisper large-v3 (1.55B),Local,95.5,"words right, % (100 minus AA-WER)",A,10000000,0.00027915,2791.48,T2,33.0,False,True,True,minute of audio
+"Speech to text, English",Canary-Qwen 2.5B,Local,95.7,"words right, % (100 minus AA-WER)",A,1000,0.07294338,72.94,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Canary-Qwen 2.5B,Local,95.7,"words right, % (100 minus AA-WER)",A,10000,0.00730588,73.06,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Canary-Qwen 2.5B,Local,95.7,"words right, % (100 minus AA-WER)",A,100000,0.00074213,74.21,T2,1.0,False,True,True,minute of audio
+"Speech to text, English",Canary-Qwen 2.5B,Local,95.7,"words right, % (100 minus AA-WER)",A,1000000,0.00015869,158.69,T2,2.0,True,True,True,minute of audio
+"Speech to text, English",Canary-Qwen 2.5B,Local,95.7,"words right, % (100 minus AA-WER)",A,10000000,9.305e-05,930.49,T2,11.0,True,True,True,minute of audio
+"Speech to text, Bangla",Sarvam Saarika v2.5 (BanSpeech; characters right 93.1),API,81.8,"words right, % (100 minus WER)",A,1000,0.00516667,5.17,,,True,True,False,minute of audio
+"Speech to text, Bangla",Sarvam Saarika v2.5 (BanSpeech; characters right 93.1),API,81.8,"words right, % (100 minus WER)",A,10000,0.00516667,51.67,,,False,True,False,minute of audio
+"Speech to text, Bangla",Sarvam Saarika v2.5 (BanSpeech; characters right 93.1),API,81.8,"words right, % (100 minus WER)",A,100000,0.00516667,516.67,,,False,True,False,minute of audio
+"Speech to text, Bangla",Sarvam Saarika v2.5 (BanSpeech; characters right 93.1),API,81.8,"words right, % (100 minus WER)",A,1000000,0.00516667,5166.67,,,False,True,False,minute of audio
+"Speech to text, Bangla",Sarvam Saarika v2.5 (BanSpeech; characters right 93.1),API,81.8,"words right, % (100 minus WER)",A,10000000,0.00516667,51666.67,,,False,True,False,minute of audio
+"Speech to text, Bangla",Soniox async v5 (BanSpeech; characters right 91.9),API,78.5,"words right, % (100 minus WER)",A,1000,0.002,2.0,,,True,True,False,minute of audio
+"Speech to text, Bangla",Soniox async v5 (BanSpeech; characters right 91.9),API,78.5,"words right, % (100 minus WER)",A,10000,0.002,20.0,,,True,True,False,minute of audio
+"Speech to text, Bangla",Soniox async v5 (BanSpeech; characters right 91.9),API,78.5,"words right, % (100 minus WER)",A,100000,0.002,200.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Soniox async v5 (BanSpeech; characters right 91.9),API,78.5,"words right, % (100 minus WER)",A,1000000,0.002,2000.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Soniox async v5 (BanSpeech; characters right 91.9),API,78.5,"words right, % (100 minus WER)",A,10000000,0.002,20000.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Deepgram Nova-3 (BanSpeech),API,76.1,"words right, % (100 minus WER)",A,1000,0.0043,4.3,,,False,True,False,minute of audio
+"Speech to text, Bangla",Deepgram Nova-3 (BanSpeech),API,76.1,"words right, % (100 minus WER)",A,10000,0.0043,43.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Deepgram Nova-3 (BanSpeech),API,76.1,"words right, % (100 minus WER)",A,100000,0.0043,430.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Deepgram Nova-3 (BanSpeech),API,76.1,"words right, % (100 minus WER)",A,1000000,0.0043,4300.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Deepgram Nova-3 (BanSpeech),API,76.1,"words right, % (100 minus WER)",A,10000000,0.0043,43000.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 3 Flash (mean of 6 Bengali sets),API,75.3,"words right, % (100 minus WER)",A,1000,0.00417,4.17,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 3 Flash (mean of 6 Bengali sets),API,75.3,"words right, % (100 minus WER)",A,10000,0.00417,41.7,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 3 Flash (mean of 6 Bengali sets),API,75.3,"words right, % (100 minus WER)",A,100000,0.00417,417.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 3 Flash (mean of 6 Bengali sets),API,75.3,"words right, % (100 minus WER)",A,1000000,0.00417,4170.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 3 Flash (mean of 6 Bengali sets),API,75.3,"words right, % (100 minus WER)",A,10000000,0.00417,41700.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",ElevenLabs Scribe (BanSpeech),API,74.0,"words right, % (100 minus WER)",A,1000,0.00366667,3.67,,,False,True,False,minute of audio
+"Speech to text, Bangla",ElevenLabs Scribe (BanSpeech),API,74.0,"words right, % (100 minus WER)",A,10000,0.00366667,36.67,,,False,True,False,minute of audio
+"Speech to text, Bangla",ElevenLabs Scribe (BanSpeech),API,74.0,"words right, % (100 minus WER)",A,100000,0.00366667,366.67,,,False,True,False,minute of audio
+"Speech to text, Bangla",ElevenLabs Scribe (BanSpeech),API,74.0,"words right, % (100 minus WER)",A,1000000,0.00366667,3666.67,,,False,True,False,minute of audio
+"Speech to text, Bangla",ElevenLabs Scribe (BanSpeech),API,74.0,"words right, % (100 minus WER)",A,10000000,0.00366667,36666.67,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 2.5 Flash (BanSpeech),API,73.0,"words right, % (100 minus WER)",A,1000,0.00251,2.51,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 2.5 Flash (BanSpeech),API,73.0,"words right, % (100 minus WER)",A,10000,0.00251,25.1,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 2.5 Flash (BanSpeech),API,73.0,"words right, % (100 minus WER)",A,100000,0.00251,251.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 2.5 Flash (BanSpeech),API,73.0,"words right, % (100 minus WER)",A,1000000,0.00251,2510.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Gemini 2.5 Flash (BanSpeech),API,73.0,"words right, % (100 minus WER)",A,10000000,0.00251,25100.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Google Chirp 2 (BanSpeech),API,58.6,"words right, % (100 minus WER)",A,1000,0.016,16.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Google Chirp 2 (BanSpeech),API,58.6,"words right, % (100 minus WER)",A,10000,0.016,160.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Google Chirp 2 (BanSpeech),API,58.6,"words right, % (100 minus WER)",A,100000,0.016,1600.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Google Chirp 2 (BanSpeech),API,58.6,"words right, % (100 minus WER)",A,1000000,0.016,16000.0,,,False,True,False,minute of audio
+"Speech to text, Bangla",Google Chirp 2 (BanSpeech),API,58.6,"words right, % (100 minus WER)",A,10000000,0.016,160000.0,,,False,True,False,minute of audio
+"Speech to text, Bangla","Groq Whisper large-v3, not fine-tuned (BanSpeech)",API,28.3,"words right, % (100 minus WER)",A,1000,0.00185,1.85,,,True,True,False,minute of audio
+"Speech to text, Bangla","Groq Whisper large-v3, not fine-tuned (BanSpeech)",API,28.3,"words right, % (100 minus WER)",A,10000,0.00185,18.5,,,True,True,False,minute of audio
+"Speech to text, Bangla","Groq Whisper large-v3, not fine-tuned (BanSpeech)",API,28.3,"words right, % (100 minus WER)",A,100000,0.00185,185.0,,,False,True,False,minute of audio
+"Speech to text, Bangla","Groq Whisper large-v3, not fine-tuned (BanSpeech)",API,28.3,"words right, % (100 minus WER)",A,1000000,0.00185,1850.0,,,False,True,False,minute of audio
+"Speech to text, Bangla","Groq Whisper large-v3, not fine-tuned (BanSpeech)",API,28.3,"words right, % (100 minus WER)",A,10000000,0.00185,18500.0,,,False,True,False,minute of audio
+"Speech to text, Bangla","wav2vec2 XLS-R 300M Bengali + language model (OpenSLR-53, own split)",Local,84.7,"words right, % (100 minus WER)",B,1000,0.0267344,26.73,T1,1.0,True,True,False,minute of audio
+"Speech to text, Bangla","wav2vec2 XLS-R 300M Bengali + language model (OpenSLR-53, own split)",Local,84.7,"words right, % (100 minus WER)",B,10000,0.00269392,26.94,T1,1.0,True,True,False,minute of audio
+"Speech to text, Bangla","wav2vec2 XLS-R 300M Bengali + language model (OpenSLR-53, own split)",Local,84.7,"words right, % (100 minus WER)",B,100000,0.00028987,28.99,T1,1.0,True,True,False,minute of audio
+"Speech to text, Bangla","wav2vec2 XLS-R 300M Bengali + language model (OpenSLR-53, own split)",Local,84.7,"words right, % (100 minus WER)",B,1000000,7.678e-05,76.78,T2,1.0,True,True,False,minute of audio
+"Speech to text, Bangla","wav2vec2 XLS-R 300M Bengali + language model (OpenSLR-53, own split)",Local,84.7,"words right, % (100 minus WER)",B,10000000,3.302e-05,330.2,T2,4.0,True,True,False,minute of audio
+"Speech to text, Bangla","Whisper-medium fine-tuned for Bangla, 769M (long-form competition audio)",Local,83.8,"words right, % (100 minus WER)",A,1000,0.0729498,72.95,T2,1.0,False,True,False,minute of audio
+"Speech to text, Bangla","Whisper-medium fine-tuned for Bangla, 769M (long-form competition audio)",Local,83.8,"words right, % (100 minus WER)",A,10000,0.00731229,73.12,T2,1.0,False,True,False,minute of audio
+"Speech to text, Bangla","Whisper-medium fine-tuned for Bangla, 769M (long-form competition audio)",Local,83.8,"words right, % (100 minus WER)",A,100000,0.00074854,74.85,T2,1.0,False,True,False,minute of audio
+"Speech to text, Bangla","Whisper-medium fine-tuned for Bangla, 769M (long-form competition audio)",Local,83.8,"words right, % (100 minus WER)",A,1000000,0.0001651,165.1,T2,2.0,False,True,False,minute of audio
+"Speech to text, Bangla","Whisper-medium fine-tuned for Bangla, 769M (long-form competition audio)",Local,83.8,"words right, % (100 minus WER)",A,10000000,0.00014322,1432.21,T2,17.0,False,True,False,minute of audio
+"Speech to text, Bangla",IndicConformer 600M (mean of 6 Bengali sets),Local,77.3,"words right, % (100 minus WER)",A,1000,0.0267344,26.73,T1,1.0,False,True,False,minute of audio
+"Speech to text, Bangla",IndicConformer 600M (mean of 6 Bengali sets),Local,77.3,"words right, % (100 minus WER)",A,10000,0.00269392,26.94,T1,1.0,False,True,False,minute of audio
+"Speech to text, Bangla",IndicConformer 600M (mean of 6 Bengali sets),Local,77.3,"words right, % (100 minus WER)",A,100000,0.00028987,28.99,T1,1.0,False,True,False,minute of audio
+"Speech to text, Bangla",IndicConformer 600M (mean of 6 Bengali sets),Local,77.3,"words right, % (100 minus WER)",A,1000000,7.678e-05,76.78,T2,1.0,False,True,False,minute of audio
+"Speech to text, Bangla",IndicConformer 600M (mean of 6 Bengali sets),Local,77.3,"words right, % (100 minus WER)",A,10000000,3.302e-05,330.2,T2,4.0,False,True,False,minute of audio
+"Speech to text, Bangla","Whisper large-v3, not fine-tuned (BanSpeech, via Groq's copy)",Local,28.3,"words right, % (100 minus WER)",A,1000,0.07296904,72.97,T2,1.0,False,True,False,minute of audio
+"Speech to text, Bangla","Whisper large-v3, not fine-tuned (BanSpeech, via Groq's copy)",Local,28.3,"words right, % (100 minus WER)",A,10000,0.00733153,73.32,T2,1.0,False,True,False,minute of audio
+"Speech to text, Bangla","Whisper large-v3, not fine-tuned (BanSpeech, via Groq's copy)",Local,28.3,"words right, % (100 minus WER)",A,100000,0.00076778,76.78,T2,1.0,False,True,False,minute of audio
+"Speech to text, Bangla","Whisper large-v3, not fine-tuned (BanSpeech, via Groq's copy)",Local,28.3,"words right, % (100 minus WER)",A,1000000,0.0003302,330.2,T2,4.0,False,True,False,minute of audio
+"Speech to text, Bangla","Whisper large-v3, not fine-tuned (BanSpeech, via Groq's copy)",Local,28.3,"words right, % (100 minus WER)",A,10000000,0.00027915,2791.48,T2,33.0,False,True,False,minute of audio
+"Image classification, general (ImageNet-1k, 1,000 classes)",EfficientNet-B0 (5M),Local,79.4,"top-1 accuracy, %",A,1000,0.0267117,26.71,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)",EfficientNet-B0 (5M),Local,79.4,"top-1 accuracy, %",A,10000,0.00267122,26.71,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)",EfficientNet-B0 (5M),Local,79.4,"top-1 accuracy, %",A,100000,0.00026717,26.72,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)",EfficientNet-B0 (5M),Local,79.4,"top-1 accuracy, %",A,1000000,2.677e-05,26.77,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)",EfficientNet-B0 (5M),Local,79.4,"top-1 accuracy, %",A,10000000,2.73e-06,27.28,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ResNet-50, modern recipe (26M)",Local,80.4,"top-1 accuracy, %",A,1000,0.02671179,26.71,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ResNet-50, modern recipe (26M)",Local,80.4,"top-1 accuracy, %",A,10000,0.00267132,26.71,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ResNet-50, modern recipe (26M)",Local,80.4,"top-1 accuracy, %",A,100000,0.00026727,26.73,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ResNet-50, modern recipe (26M)",Local,80.4,"top-1 accuracy, %",A,1000000,2.686e-05,26.86,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ResNet-50, modern recipe (26M)",Local,80.4,"top-1 accuracy, %",A,10000000,2.82e-06,28.23,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EfficientNetV2-S (21M, 384 px)",Local,84.3,"top-1 accuracy, %",A,1000,0.02671202,26.71,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EfficientNetV2-S (21M, 384 px)",Local,84.3,"top-1 accuracy, %",A,10000,0.00267154,26.72,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EfficientNetV2-S (21M, 384 px)",Local,84.3,"top-1 accuracy, %",A,100000,0.0002675,26.75,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EfficientNetV2-S (21M, 384 px)",Local,84.3,"top-1 accuracy, %",A,1000000,2.709e-05,27.09,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EfficientNetV2-S (21M, 384 px)",Local,84.3,"top-1 accuracy, %",A,10000000,5.72e-06,57.22,T1,2.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ConvNeXt-Tiny (29M, 384 px)",Local,85.2,"top-1 accuracy, %",A,1000,0.02671221,26.71,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ConvNeXt-Tiny (29M, 384 px)",Local,85.2,"top-1 accuracy, %",A,10000,0.00267173,26.72,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ConvNeXt-Tiny (29M, 384 px)",Local,85.2,"top-1 accuracy, %",A,100000,0.00026769,26.77,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ConvNeXt-Tiny (29M, 384 px)",Local,85.2,"top-1 accuracy, %",A,1000000,2.728e-05,27.28,T1,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","ConvNeXt-Tiny (29M, 384 px)",Local,85.2,"top-1 accuracy, %",A,10000000,5.91e-06,59.11,T1,2.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Small (22M, 336 px)",Local,85.8,"top-1 accuracy, %",A,1000,0.07293058,72.93,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Small (22M, 336 px)",Local,85.8,"top-1 accuracy, %",A,10000,0.00729307,72.93,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Small (22M, 336 px)",Local,85.8,"top-1 accuracy, %",A,100000,0.00072932,72.93,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Small (22M, 336 px)",Local,85.8,"top-1 accuracy, %",A,1000000,7.295e-05,72.95,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Small (22M, 336 px)",Local,85.8,"top-1 accuracy, %",A,10000000,7.31e-06,73.11,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Base (87M, 448 px)",Local,88.7,"top-1 accuracy, %",A,1000,0.07293064,72.93,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Base (87M, 448 px)",Local,88.7,"top-1 accuracy, %",A,10000,0.00729314,72.93,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Base (87M, 448 px)",Local,88.7,"top-1 accuracy, %",A,100000,0.00072939,72.94,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Base (87M, 448 px)",Local,88.7,"top-1 accuracy, %",A,1000000,7.301e-05,73.01,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Base (87M, 448 px)",Local,88.7,"top-1 accuracy, %",A,10000000,7.38e-06,73.76,T2,1.0,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Large (305M, 448 px)",Local,90.1,"top-1 accuracy, %",A,1000,0.07293081,72.93,T2,1.0,True,True,True,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Large (305M, 448 px)",Local,90.1,"top-1 accuracy, %",A,10000,0.00729331,72.93,T2,1.0,True,True,True,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Large (305M, 448 px)",Local,90.1,"top-1 accuracy, %",A,100000,0.00072956,72.96,T2,1.0,True,True,True,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Large (305M, 448 px)",Local,90.1,"top-1 accuracy, %",A,1000000,7.319e-05,73.19,T2,1.0,True,True,True,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","EVA02-Large (305M, 448 px)",Local,90.1,"top-1 accuracy, %",A,10000000,7.55e-06,75.5,T2,1.0,True,True,True,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","SigLIP 2 So400m, zero-shot, no training (400M)",Local,84.1,"top-1 accuracy, %",A,1000,0.07293075,72.93,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","SigLIP 2 So400m, zero-shot, no training (400M)",Local,84.1,"top-1 accuracy, %",A,10000,0.00729325,72.93,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","SigLIP 2 So400m, zero-shot, no training (400M)",Local,84.1,"top-1 accuracy, %",A,100000,0.0007295,72.95,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","SigLIP 2 So400m, zero-shot, no training (400M)",Local,84.1,"top-1 accuracy, %",A,1000000,7.312e-05,73.12,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","SigLIP 2 So400m, zero-shot, no training (400M)",Local,84.1,"top-1 accuracy, %",A,10000000,7.49e-06,74.85,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","PE-Core bigG, zero-shot (2.3B)",Local,85.4,"top-1 accuracy, %",A,1000,0.07293152,72.93,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","PE-Core bigG, zero-shot (2.3B)",Local,85.4,"top-1 accuracy, %",A,10000,0.00729402,72.94,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","PE-Core bigG, zero-shot (2.3B)",Local,85.4,"top-1 accuracy, %",A,100000,0.00073027,73.03,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","PE-Core bigG, zero-shot (2.3B)",Local,85.4,"top-1 accuracy, %",A,1000000,7.389e-05,73.89,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","PE-Core bigG, zero-shot (2.3B)",Local,85.4,"top-1 accuracy, %",A,10000000,8.25e-06,82.55,T2,1.0,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4 Turbo scored 60.6 in 2024)",API,60.6,"top-1 accuracy, %",C,1000,0.0033,3.3,,,True,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4 Turbo scored 60.6 in 2024)",API,60.6,"top-1 accuracy, %",C,10000,0.0033,33.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4 Turbo scored 60.6 in 2024)",API,60.6,"top-1 accuracy, %",C,100000,0.0033,330.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4 Turbo scored 60.6 in 2024)",API,60.6,"top-1 accuracy, %",C,1000000,0.0033,3300.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4 Turbo scored 60.6 in 2024)",API,60.6,"top-1 accuracy, %",C,10000000,0.0033,33000.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Claude Opus 5.5, zero-shot (proxy: Claude 3 scored 51.1 in 2024)",API,51.1,"top-1 accuracy, %",C,1000,0.0066,6.6,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Claude Opus 5.5, zero-shot (proxy: Claude 3 scored 51.1 in 2024)",API,51.1,"top-1 accuracy, %",C,10000,0.0066,66.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Claude Opus 5.5, zero-shot (proxy: Claude 3 scored 51.1 in 2024)",API,51.1,"top-1 accuracy, %",C,100000,0.0066,660.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Claude Opus 5.5, zero-shot (proxy: Claude 3 scored 51.1 in 2024)",API,51.1,"top-1 accuracy, %",C,1000000,0.0066,6600.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Claude Opus 5.5, zero-shot (proxy: Claude 3 scored 51.1 in 2024)",API,51.1,"top-1 accuracy, %",C,10000000,0.0066,66000.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Google Cloud Vision label detection (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,1000,0.0015,1.5,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Google Cloud Vision label detection (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,10000,0.0015,15.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Google Cloud Vision label detection (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,100000,0.0015,150.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Google Cloud Vision label detection (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,1000000,0.0015,1500.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","Google Cloud Vision label detection (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,10000000,0.0015,15000.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","AWS Rekognition DetectLabels (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,1000,0.001,1.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","AWS Rekognition DetectLabels (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,10000,0.001,10.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","AWS Rekognition DetectLabels (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,100000,0.001,100.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","AWS Rekognition DetectLabels (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,1000000,0.001,1000.0,,,False,True,False,image
+"Image classification, general (ImageNet-1k, 1,000 classes)","AWS Rekognition DetectLabels (generic labels, no published accuracy)",API,,"top-1 accuracy, %",-,10000000,0.001,10000.0,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)",DenseNet121 fine-tuned (8M),Local,94.1,"accuracy, %",A,1000,0.02671175,26.71,T1,1.0,True,True,True,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)",DenseNet121 fine-tuned (8M),Local,94.1,"accuracy, %",A,10000,0.00267128,26.71,T1,1.0,True,True,True,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)",DenseNet121 fine-tuned (8M),Local,94.1,"accuracy, %",A,100000,0.00026723,26.72,T1,1.0,True,True,True,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)",DenseNet121 fine-tuned (8M),Local,94.1,"accuracy, %",A,1000000,2.683e-05,26.83,T1,1.0,True,True,True,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)",DenseNet121 fine-tuned (8M),Local,94.1,"accuracy, %",A,10000000,2.78e-06,27.85,T1,1.0,True,True,True,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 85.3)",API,85.3,"accuracy, %",C,1000,0.0033,3.3,,,True,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 85.3)",API,85.3,"accuracy, %",C,10000,0.0033,33.0,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 85.3)",API,85.3,"accuracy, %",C,100000,0.0033,330.0,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 85.3)",API,85.3,"accuracy, %",C,1000000,0.0033,3300.0,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 85.3)",API,85.3,"accuracy, %",C,10000000,0.0033,33000.0,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Gemini 3.1 Pro, zero-shot (proxy: Gemini 2.5 Pro scored 78.5)",API,78.5,"accuracy, %",C,1000,0.00336,3.36,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Gemini 3.1 Pro, zero-shot (proxy: Gemini 2.5 Pro scored 78.5)",API,78.5,"accuracy, %",C,10000,0.00336,33.6,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Gemini 3.1 Pro, zero-shot (proxy: Gemini 2.5 Pro scored 78.5)",API,78.5,"accuracy, %",C,100000,0.00336,336.0,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Gemini 3.1 Pro, zero-shot (proxy: Gemini 2.5 Pro scored 78.5)",API,78.5,"accuracy, %",C,1000000,0.00336,3360.0,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Gemini 3.1 Pro, zero-shot (proxy: Gemini 2.5 Pro scored 78.5)",API,78.5,"accuracy, %",C,10000000,0.00336,33600.0,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,1000,0.000165,0.17,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,10000,0.000165,1.65,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,100000,0.000165,16.5,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,1000000,0.000165,165.0,,,False,True,False,image
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,10000000,0.000165,1650.0,,,False,True,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-n (2.4M),Local,40.9,mAP50-95,A,1000,0.02671171,26.71,T1,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-n (2.4M),Local,40.9,mAP50-95,A,10000,0.00267124,26.71,T1,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-n (2.4M),Local,40.9,mAP50-95,A,100000,0.00026719,26.72,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-n (2.4M),Local,40.9,mAP50-95,A,1000000,2.679e-05,26.79,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-n (2.4M),Local,40.9,mAP50-95,A,10000000,2.75e-06,27.45,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-s (9.5M),Local,48.6,mAP50-95,A,1000,0.02671181,26.71,T1,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-s (9.5M),Local,48.6,mAP50-95,A,10000,0.00267133,26.71,T1,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-s (9.5M),Local,48.6,mAP50-95,A,100000,0.00026728,26.73,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-s (9.5M),Local,48.6,mAP50-95,A,1000000,2.688e-05,26.88,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-s (9.5M),Local,48.6,mAP50-95,A,10000000,2.84e-06,28.36,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-N (31M),Local,48.4,mAP50-95,A,1000,0.07293057,72.93,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-N (31M),Local,48.4,mAP50-95,A,10000,0.00729307,72.93,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-N (31M),Local,48.4,mAP50-95,A,100000,0.00072932,72.93,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-N (31M),Local,48.4,mAP50-95,A,1000000,7.295e-05,72.95,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-N (31M),Local,48.4,mAP50-95,A,10000000,7.31e-06,73.08,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-m (20M),Local,53.1,mAP50-95,A,1000,0.02671206,26.71,T1,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-m (20M),Local,53.1,mAP50-95,A,10000,0.00267158,26.72,T1,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-m (20M),Local,53.1,mAP50-95,A,100000,0.00026753,26.75,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-m (20M),Local,53.1,mAP50-95,A,1000000,2.713e-05,27.13,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-m (20M),Local,53.1,mAP50-95,A,10000000,5.76e-06,57.6,T1,2.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-M (34M),Local,54.7,mAP50-95,A,1000,0.07293059,72.93,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-M (34M),Local,54.7,mAP50-95,A,10000,0.00729308,72.93,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-M (34M),Local,54.7,mAP50-95,A,100000,0.00072933,72.93,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-M (34M),Local,54.7,mAP50-95,A,1000000,7.296e-05,72.96,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",RF-DETR-M (34M),Local,54.7,mAP50-95,A,10000000,7.32e-06,73.21,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-x (56M),Local,57.5,mAP50-95,A,1000,0.02671264,26.71,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-x (56M),Local,57.5,mAP50-95,A,10000,0.00267216,26.72,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-x (56M),Local,57.5,mAP50-95,A,100000,0.00026811,26.81,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-x (56M),Local,57.5,mAP50-95,A,1000000,2.771e-05,27.71,T1,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",YOLO26-x (56M),Local,57.5,mAP50-95,A,10000000,7.37e-06,73.69,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)","RF-DETR-2XL (127M, non-commercial licence)",Local,60.1,mAP50-95,A,1000,0.07293067,72.93,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)","RF-DETR-2XL (127M, non-commercial licence)",Local,60.1,mAP50-95,A,10000,0.00729317,72.93,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)","RF-DETR-2XL (127M, non-commercial licence)",Local,60.1,mAP50-95,A,100000,0.00072942,72.94,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)","RF-DETR-2XL (127M, non-commercial licence)",Local,60.1,mAP50-95,A,1000000,7.304e-05,73.04,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)","RF-DETR-2XL (127M, non-commercial licence)",Local,60.1,mAP50-95,A,10000000,7.4e-06,74.03,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",Co-DETR ViT-L (test-dev score),Local,66.0,mAP50-95,A,1000,0.07293376,72.93,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",Co-DETR ViT-L (test-dev score),Local,66.0,mAP50-95,A,10000,0.00729626,72.96,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",Co-DETR ViT-L (test-dev score),Local,66.0,mAP50-95,A,100000,0.00073251,73.25,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",Co-DETR ViT-L (test-dev score),Local,66.0,mAP50-95,A,1000000,7.614e-05,76.14,T2,1.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)",Co-DETR ViT-L (test-dev score),Local,66.0,mAP50-95,A,10000000,2.509e-05,250.86,T2,3.0,True,False,False,image
+"Object detection, general (COCO, 80 classes)","SAM 3, zero-shot from a text prompt (850M)",Local,56.4,mAP50-95,A,1000,0.07293248,72.93,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)","SAM 3, zero-shot from a text prompt (850M)",Local,56.4,mAP50-95,A,10000,0.00729498,72.95,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)","SAM 3, zero-shot from a text prompt (850M)",Local,56.4,mAP50-95,A,100000,0.00073123,73.12,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)","SAM 3, zero-shot from a text prompt (850M)",Local,56.4,mAP50-95,A,1000000,7.485e-05,74.85,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)","SAM 3, zero-shot from a text prompt (850M)",Local,56.4,mAP50-95,A,10000000,1.651e-05,165.1,T2,2.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)","Florence-2-large, zero-shot (0.8B)",Local,37.5,mAP50-95,A,1000,0.07293184,72.93,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)","Florence-2-large, zero-shot (0.8B)",Local,37.5,mAP50-95,A,10000,0.00729434,72.94,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)","Florence-2-large, zero-shot (0.8B)",Local,37.5,mAP50-95,A,100000,0.00073059,73.06,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)","Florence-2-large, zero-shot (0.8B)",Local,37.5,mAP50-95,A,1000000,7.421e-05,74.21,T2,1.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)","Florence-2-large, zero-shot (0.8B)",Local,37.5,mAP50-95,A,10000000,1.587e-05,158.69,T2,2.0,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-N,API,48.4,mAP50-95,A,1000,0.000625,0.62,,,True,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-N,API,48.4,mAP50-95,A,10000,0.000625,6.25,,,True,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-N,API,48.4,mAP50-95,A,100000,0.000625,62.5,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-N,API,48.4,mAP50-95,A,1000000,0.000625,625.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-N,API,48.4,mAP50-95,A,10000000,0.000625,6250.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-M,API,54.7,mAP50-95,A,1000,0.00094,0.94,,,True,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-M,API,54.7,mAP50-95,A,10000,0.00094,9.4,,,True,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-M,API,54.7,mAP50-95,A,100000,0.00094,94.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-M,API,54.7,mAP50-95,A,1000000,0.00094,940.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Roboflow hosted RF-DETR-M,API,54.7,mAP50-95,A,10000000,0.00094,9400.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)","DINO-X Pro API, zero-shot (price not published)",API,56.0,mAP50-95,B,1000,,,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)","DINO-X Pro API, zero-shot (price not published)",API,56.0,mAP50-95,B,10000,,,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)","DINO-X Pro API, zero-shot (price not published)",API,56.0,mAP50-95,B,100000,,,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)","DINO-X Pro API, zero-shot (price not published)",API,56.0,mAP50-95,B,1000000,,,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)","DINO-X Pro API, zero-shot (price not published)",API,56.0,mAP50-95,B,10000000,,,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Google Cloud Vision object localisation (no published mAP),API,,mAP50-95,-,1000,0.00225,2.25,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Google Cloud Vision object localisation (no published mAP),API,,mAP50-95,-,10000,0.00225,22.5,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Google Cloud Vision object localisation (no published mAP),API,,mAP50-95,-,100000,0.00225,225.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Google Cloud Vision object localisation (no published mAP),API,,mAP50-95,-,1000000,0.00225,2250.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",Google Cloud Vision object localisation (no published mAP),API,,mAP50-95,-,10000000,0.00225,22500.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",AWS Rekognition (no published mAP),API,,mAP50-95,-,1000,0.001,1.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",AWS Rekognition (no published mAP),API,,mAP50-95,-,10000,0.001,10.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",AWS Rekognition (no published mAP),API,,mAP50-95,-,100000,0.001,100.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",AWS Rekognition (no published mAP),API,,mAP50-95,-,1000000,0.001,1000.0,,,False,False,False,image
+"Object detection, general (COCO, 80 classes)",AWS Rekognition (no published mAP),API,,mAP50-95,-,10000000,0.001,10000.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-n fine-tuned (mAP50 76.7),Local,52.0,mAP50-95 (mAP50 shown in each row),A,1000,0.02671171,26.71,T1,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-n fine-tuned (mAP50 76.7),Local,52.0,mAP50-95 (mAP50 shown in each row),A,10000,0.00267124,26.71,T1,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-n fine-tuned (mAP50 76.7),Local,52.0,mAP50-95 (mAP50 shown in each row),A,100000,0.00026719,26.72,T1,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-n fine-tuned (mAP50 76.7),Local,52.0,mAP50-95 (mAP50 shown in each row),A,1000000,2.679e-05,26.79,T1,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-n fine-tuned (mAP50 76.7),Local,52.0,mAP50-95 (mAP50 shown in each row),A,10000000,2.75e-06,27.45,T1,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-s fine-tuned (mAP50 82.7),Local,57.0,mAP50-95 (mAP50 shown in each row),A,1000,0.02671181,26.71,T1,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-s fine-tuned (mAP50 82.7),Local,57.0,mAP50-95 (mAP50 shown in each row),A,10000,0.00267133,26.71,T1,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-s fine-tuned (mAP50 82.7),Local,57.0,mAP50-95 (mAP50 shown in each row),A,100000,0.00026728,26.73,T1,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-s fine-tuned (mAP50 82.7),Local,57.0,mAP50-95 (mAP50 shown in each row),A,1000000,2.688e-05,26.88,T1,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-s fine-tuned (mAP50 82.7),Local,57.0,mAP50-95 (mAP50 shown in each row),A,10000000,2.84e-06,28.36,T1,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-N fine-tuned (mAP50 85.0),Local,57.7,mAP50-95 (mAP50 shown in each row),A,1000,0.07293057,72.93,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-N fine-tuned (mAP50 85.0),Local,57.7,mAP50-95 (mAP50 shown in each row),A,10000,0.00729307,72.93,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-N fine-tuned (mAP50 85.0),Local,57.7,mAP50-95 (mAP50 shown in each row),A,100000,0.00072932,72.93,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-N fine-tuned (mAP50 85.0),Local,57.7,mAP50-95 (mAP50 shown in each row),A,1000000,7.295e-05,72.95,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-N fine-tuned (mAP50 85.0),Local,57.7,mAP50-95 (mAP50 shown in each row),A,10000000,7.31e-06,73.08,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-m fine-tuned (mAP50 84.4),Local,58.7,mAP50-95 (mAP50 shown in each row),A,1000,0.02671206,26.71,T1,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-m fine-tuned (mAP50 84.4),Local,58.7,mAP50-95 (mAP50 shown in each row),A,10000,0.00267158,26.72,T1,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-m fine-tuned (mAP50 84.4),Local,58.7,mAP50-95 (mAP50 shown in each row),A,100000,0.00026753,26.75,T1,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-m fine-tuned (mAP50 84.4),Local,58.7,mAP50-95 (mAP50 shown in each row),A,1000000,2.713e-05,27.13,T1,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",YOLO26-m fine-tuned (mAP50 84.4),Local,58.7,mAP50-95 (mAP50 shown in each row),A,10000000,5.76e-06,57.6,T1,2.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-S fine-tuned (mAP50 86.7),Local,60.2,mAP50-95 (mAP50 shown in each row),A,1000,0.07293058,72.93,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-S fine-tuned (mAP50 86.7),Local,60.2,mAP50-95 (mAP50 shown in each row),A,10000,0.00729308,72.93,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-S fine-tuned (mAP50 86.7),Local,60.2,mAP50-95 (mAP50 shown in each row),A,100000,0.00072933,72.93,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-S fine-tuned (mAP50 86.7),Local,60.2,mAP50-95 (mAP50 shown in each row),A,1000000,7.295e-05,72.95,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-S fine-tuned (mAP50 86.7),Local,60.2,mAP50-95 (mAP50 shown in each row),A,10000000,7.32e-06,73.16,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-M fine-tuned (mAP50 87.4),Local,61.2,mAP50-95 (mAP50 shown in each row),A,1000,0.07293059,72.93,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-M fine-tuned (mAP50 87.4),Local,61.2,mAP50-95 (mAP50 shown in each row),A,10000,0.00729308,72.93,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-M fine-tuned (mAP50 87.4),Local,61.2,mAP50-95 (mAP50 shown in each row),A,100000,0.00072933,72.93,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-M fine-tuned (mAP50 87.4),Local,61.2,mAP50-95 (mAP50 shown in each row),A,1000000,7.296e-05,72.96,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-M fine-tuned (mAP50 87.4),Local,61.2,mAP50-95 (mAP50 shown in each row),A,10000000,7.32e-06,73.21,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-L fine-tuned (mAP50 88.2),Local,62.2,mAP50-95 (mAP50 shown in each row),A,1000,0.0729306,72.93,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-L fine-tuned (mAP50 88.2),Local,62.2,mAP50-95 (mAP50 shown in each row),A,10000,0.0072931,72.93,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-L fine-tuned (mAP50 88.2),Local,62.2,mAP50-95 (mAP50 shown in each row),A,100000,0.00072935,72.93,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-L fine-tuned (mAP50 88.2),Local,62.2,mAP50-95 (mAP50 shown in each row),A,1000000,7.297e-05,72.97,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-L fine-tuned (mAP50 88.2),Local,62.2,mAP50-95 (mAP50 shown in each row),A,10000000,7.34e-06,73.37,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-2XL fine-tuned (mAP50 89.0) (non-commercial licence),Local,63.2,mAP50-95 (mAP50 shown in each row),A,1000,0.07293067,72.93,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-2XL fine-tuned (mAP50 89.0) (non-commercial licence),Local,63.2,mAP50-95 (mAP50 shown in each row),A,10000,0.00729317,72.93,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-2XL fine-tuned (mAP50 89.0) (non-commercial licence),Local,63.2,mAP50-95 (mAP50 shown in each row),A,100000,0.00072942,72.94,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-2XL fine-tuned (mAP50 89.0) (non-commercial licence),Local,63.2,mAP50-95 (mAP50 shown in each row),A,1000000,7.304e-05,73.04,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",RF-DETR-2XL fine-tuned (mAP50 89.0) (non-commercial licence),Local,63.2,mAP50-95 (mAP50 shown in each row),A,10000000,7.4e-06,74.03,T2,1.0,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Grounding DINO, zero-shot, no training",Local,15.7,mAP50-95 (mAP50 shown in each row),A,1000,0.07293184,72.93,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Grounding DINO, zero-shot, no training",Local,15.7,mAP50-95 (mAP50 shown in each row),A,10000,0.00729434,72.94,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Grounding DINO, zero-shot, no training",Local,15.7,mAP50-95 (mAP50 shown in each row),A,100000,0.00073059,73.06,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Grounding DINO, zero-shot, no training",Local,15.7,mAP50-95 (mAP50 shown in each row),A,1000000,7.421e-05,74.21,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Grounding DINO, zero-shot, no training",Local,15.7,mAP50-95 (mAP50 shown in each row),A,10000000,1.587e-05,158.69,T2,2.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","SAM 3, zero-shot, no training",Local,15.2,mAP50-95 (mAP50 shown in each row),A,1000,0.07293248,72.93,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","SAM 3, zero-shot, no training",Local,15.2,mAP50-95 (mAP50 shown in each row),A,10000,0.00729498,72.95,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","SAM 3, zero-shot, no training",Local,15.2,mAP50-95 (mAP50 shown in each row),A,100000,0.00073123,73.12,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","SAM 3, zero-shot, no training",Local,15.2,mAP50-95 (mAP50 shown in each row),A,1000000,7.485e-05,74.85,T2,1.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","SAM 3, zero-shot, no training",Local,15.2,mAP50-95 (mAP50 shown in each row),A,10000000,1.651e-05,165.1,T2,2.0,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-N (mAP50 85.0)",API,57.7,mAP50-95 (mAP50 shown in each row),A,1000,0.000625,0.62,,,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-N (mAP50 85.0)",API,57.7,mAP50-95 (mAP50 shown in each row),A,10000,0.000625,6.25,,,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-N (mAP50 85.0)",API,57.7,mAP50-95 (mAP50 shown in each row),A,100000,0.000625,62.5,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-N (mAP50 85.0)",API,57.7,mAP50-95 (mAP50 shown in each row),A,1000000,0.000625,625.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-N (mAP50 85.0)",API,57.7,mAP50-95 (mAP50 shown in each row),A,10000000,0.000625,6250.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-M (mAP50 87.4)",API,61.2,mAP50-95 (mAP50 shown in each row),A,1000,0.00094,0.94,,,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-M (mAP50 87.4)",API,61.2,mAP50-95 (mAP50 shown in each row),A,10000,0.00094,9.4,,,True,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-M (mAP50 87.4)",API,61.2,mAP50-95 (mAP50 shown in each row),A,100000,0.00094,94.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-M (mAP50 87.4)",API,61.2,mAP50-95 (mAP50 shown in each row),A,1000000,0.00094,940.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Roboflow hosted, your fine-tuned RF-DETR-M (mAP50 87.4)",API,61.2,mAP50-95 (mAP50 shown in each row),A,10000000,0.00094,9400.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Gemini 4 Argon, zero-shot (proxy: Gemini 2.5 Pro scored 11.6)",API,11.6,mAP50-95 (mAP50 shown in each row),C,1000,0.006,6.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Gemini 4 Argon, zero-shot (proxy: Gemini 2.5 Pro scored 11.6)",API,11.6,mAP50-95 (mAP50 shown in each row),C,10000,0.006,60.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Gemini 4 Argon, zero-shot (proxy: Gemini 2.5 Pro scored 11.6)",API,11.6,mAP50-95 (mAP50 shown in each row),C,100000,0.006,600.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Gemini 4 Argon, zero-shot (proxy: Gemini 2.5 Pro scored 11.6)",API,11.6,mAP50-95 (mAP50 shown in each row),C,1000000,0.006,6000.0,,,False,False,False,image
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)","Gemini 4 Argon, zero-shot (proxy: Gemini 2.5 Pro scored 11.6)",API,11.6,mAP50-95 (mAP50 shown in each row),C,10000000,0.006,60000.0,,,False,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26n-seg (2.7M),Local,33.9,mask AP,A,1000,0.02671174,26.71,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26n-seg (2.7M),Local,33.9,mask AP,A,10000,0.00267126,26.71,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26n-seg (2.7M),Local,33.9,mask AP,A,100000,0.00026722,26.72,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26n-seg (2.7M),Local,33.9,mask AP,A,1000000,2.681e-05,26.81,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26n-seg (2.7M),Local,33.9,mask AP,A,10000000,2.77e-06,27.72,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26s-seg (10M),Local,40.0,mask AP,A,1000,0.02671186,26.71,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26s-seg (10M),Local,40.0,mask AP,A,10000,0.00267139,26.71,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26s-seg (10M),Local,40.0,mask AP,A,100000,0.00026734,26.73,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26s-seg (10M),Local,40.0,mask AP,A,1000000,2.694e-05,26.94,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26s-seg (10M),Local,40.0,mask AP,A,10000000,2.89e-06,28.95,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26m-seg (24M),Local,44.1,mask AP,A,1000,0.02671226,26.71,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26m-seg (24M),Local,44.1,mask AP,A,10000,0.00267179,26.72,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26m-seg (24M),Local,44.1,mask AP,A,100000,0.00026774,26.77,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26m-seg (24M),Local,44.1,mask AP,A,1000000,2.733e-05,27.33,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26m-seg (24M),Local,44.1,mask AP,A,10000000,5.96e-06,59.64,T1,2.0,True,False,False,image
+"Segmentation, general (COCO instance masks)","RF-DETR Seg (preview, 432 px)",Local,44.3,mask AP,A,1000,0.07293059,72.93,T2,1.0,False,False,False,image
+"Segmentation, general (COCO instance masks)","RF-DETR Seg (preview, 432 px)",Local,44.3,mask AP,A,10000,0.00729309,72.93,T2,1.0,False,False,False,image
+"Segmentation, general (COCO instance masks)","RF-DETR Seg (preview, 432 px)",Local,44.3,mask AP,A,100000,0.00072934,72.93,T2,1.0,False,False,False,image
+"Segmentation, general (COCO instance masks)","RF-DETR Seg (preview, 432 px)",Local,44.3,mask AP,A,1000000,7.297e-05,72.97,T2,1.0,False,False,False,image
+"Segmentation, general (COCO instance masks)","RF-DETR Seg (preview, 432 px)",Local,44.3,mask AP,A,10000000,7.33e-06,73.29,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26x-seg (63M),Local,47.0,mask AP,A,1000,0.02671313,26.71,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26x-seg (63M),Local,47.0,mask AP,A,10000,0.00267266,26.73,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26x-seg (63M),Local,47.0,mask AP,A,100000,0.00026861,26.86,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26x-seg (63M),Local,47.0,mask AP,A,1000000,2.82e-05,28.2,T1,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",YOLO26x-seg (63M),Local,47.0,mask AP,A,10000000,7.4e-06,73.98,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask2Former Swin-L (216M),Local,50.1,mask AP,A,1000,0.07293376,72.93,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask2Former Swin-L (216M),Local,50.1,mask AP,A,10000,0.00729626,72.96,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask2Former Swin-L (216M),Local,50.1,mask AP,A,100000,0.00073251,73.25,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask2Former Swin-L (216M),Local,50.1,mask AP,A,1000000,7.614e-05,76.14,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask2Former Swin-L (216M),Local,50.1,mask AP,A,10000000,2.509e-05,250.86,T2,3.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask DINO Swin-L,Local,54.5,mask AP,A,1000,0.07293505,72.94,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask DINO Swin-L,Local,54.5,mask AP,A,10000,0.00729754,72.98,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask DINO Swin-L,Local,54.5,mask AP,A,100000,0.00073379,73.38,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask DINO Swin-L,Local,54.5,mask AP,A,1000000,7.742e-05,77.42,T2,1.0,True,False,False,image
+"Segmentation, general (COCO instance masks)",Mask DINO Swin-L,Local,54.5,mask AP,A,10000000,3.366e-05,336.61,T2,4.0,True,False,False,image
+"Segmentation, general (COCO instance masks)","fal.ai hosted SAM 3 (zero-shot; LVIS mask AP 48.5, a different test set)",API,,mask AP,-,1000,0.005,5.0,,,False,False,False,image
+"Segmentation, general (COCO instance masks)","fal.ai hosted SAM 3 (zero-shot; LVIS mask AP 48.5, a different test set)",API,,mask AP,-,10000,0.005,50.0,,,False,False,False,image
+"Segmentation, general (COCO instance masks)","fal.ai hosted SAM 3 (zero-shot; LVIS mask AP 48.5, a different test set)",API,,mask AP,-,100000,0.005,500.0,,,False,False,False,image
+"Segmentation, general (COCO instance masks)","fal.ai hosted SAM 3 (zero-shot; LVIS mask AP 48.5, a different test set)",API,,mask AP,-,1000000,0.005,5000.0,,,False,False,False,image
+"Segmentation, general (COCO instance masks)","fal.ai hosted SAM 3 (zero-shot; LVIS mask AP 48.5, a different test set)",API,,mask AP,-,10000000,0.005,50000.0,,,False,False,False,image
+"Segmentation, general (COCO instance masks)",Roboflow hosted SAM 3,API,,mask AP,-,1000,0.0025,2.5,,,False,False,False,image
+"Segmentation, general (COCO instance masks)",Roboflow hosted SAM 3,API,,mask AP,-,10000,0.0025,25.0,,,False,False,False,image
+"Segmentation, general (COCO instance masks)",Roboflow hosted SAM 3,API,,mask AP,-,100000,0.0025,250.0,,,False,False,False,image
+"Segmentation, general (COCO instance masks)",Roboflow hosted SAM 3,API,,mask AP,-,1000000,0.0025,2500.0,,,False,False,False,image
+"Segmentation, general (COCO instance masks)",Roboflow hosted SAM 3,API,,mask AP,-,10000000,0.0025,25000.0,,,False,False,False,image
+"Segmentation, narrow and fine-tuned (single object type)","EffiSegNet-B5, polyps (Kvasir-SEG)",Local,94.9,"Dice or F-measure, %",A,1000,0.07293069,72.93,T2,1.0,True,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","EffiSegNet-B5, polyps (Kvasir-SEG)",Local,94.9,"Dice or F-measure, %",A,10000,0.00729318,72.93,T2,1.0,True,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","EffiSegNet-B5, polyps (Kvasir-SEG)",Local,94.9,"Dice or F-measure, %",A,100000,0.00072943,72.94,T2,1.0,True,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","EffiSegNet-B5, polyps (Kvasir-SEG)",Local,94.9,"Dice or F-measure, %",A,1000000,7.306e-05,73.06,T2,1.0,True,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","EffiSegNet-B5, polyps (Kvasir-SEG)",Local,94.9,"Dice or F-measure, %",A,10000000,7.42e-06,74.21,T2,1.0,True,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","nnU-Net, brain tumour MRI (BraTS 2021)",Local,91.2,"Dice or F-measure, %",A,1000,0.07296262,72.96,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","nnU-Net, brain tumour MRI (BraTS 2021)",Local,91.2,"Dice or F-measure, %",A,10000,0.00732512,73.25,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","nnU-Net, brain tumour MRI (BraTS 2021)",Local,91.2,"Dice or F-measure, %",A,100000,0.00076137,76.14,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","nnU-Net, brain tumour MRI (BraTS 2021)",Local,91.2,"Dice or F-measure, %",A,1000000,0.00025086,250.86,T2,3.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","nnU-Net, brain tumour MRI (BraTS 2021)",Local,91.2,"Dice or F-measure, %",A,10000000,0.00023627,2362.7,T2,28.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","BiRefNet, background removal (DIS-TE3; 96-98 on high-res salient sets)",Local,92.5,"Dice or F-measure, %",A,1000,0.07293184,72.93,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","BiRefNet, background removal (DIS-TE3; 96-98 on high-res salient sets)",Local,92.5,"Dice or F-measure, %",A,10000,0.00729434,72.94,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","BiRefNet, background removal (DIS-TE3; 96-98 on high-res salient sets)",Local,92.5,"Dice or F-measure, %",A,100000,0.00073059,73.06,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","BiRefNet, background removal (DIS-TE3; 96-98 on high-res salient sets)",Local,92.5,"Dice or F-measure, %",A,1000000,7.421e-05,74.21,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","BiRefNet, background removal (DIS-TE3; 96-98 on high-res salient sets)",Local,92.5,"Dice or F-measure, %",A,10000000,1.587e-05,158.69,T2,2.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","MedSAM2, polyp video frames (SUN)",Local,92.2,"Dice or F-measure, %",A,1000,0.0729312,72.93,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","MedSAM2, polyp video frames (SUN)",Local,92.2,"Dice or F-measure, %",A,10000,0.0072937,72.94,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","MedSAM2, polyp video frames (SUN)",Local,92.2,"Dice or F-measure, %",A,100000,0.00072995,72.99,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","MedSAM2, polyp video frames (SUN)",Local,92.2,"Dice or F-measure, %",A,1000000,7.357e-05,73.57,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","MedSAM2, polyp video frames (SUN)",Local,92.2,"Dice or F-measure, %",A,10000000,7.93e-06,79.34,T2,1.0,False,True,True,image
+"Segmentation, narrow and fine-tuned (single object type)","SAM 3 with 5 clicks, any object (SA-37 mIoU)",Local,85.1,"Dice or F-measure, %",A,1000,0.07293248,72.93,T2,1.0,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)","SAM 3 with 5 clicks, any object (SA-37 mIoU)",Local,85.1,"Dice or F-measure, %",A,10000,0.00729498,72.95,T2,1.0,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)","SAM 3 with 5 clicks, any object (SA-37 mIoU)",Local,85.1,"Dice or F-measure, %",A,100000,0.00073123,73.12,T2,1.0,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)","SAM 3 with 5 clicks, any object (SA-37 mIoU)",Local,85.1,"Dice or F-measure, %",A,1000000,7.485e-05,74.85,T2,1.0,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)","SAM 3 with 5 clicks, any object (SA-37 mIoU)",Local,85.1,"Dice or F-measure, %",A,10000000,1.651e-05,165.1,T2,2.0,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)","Gemini 2.5 Flash mask output (ReasonSeg gIoU, a different and harder test)",API,30.6,"Dice or F-measure, %",A,1000,0.0012,1.2,,,True,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)","Gemini 2.5 Flash mask output (ReasonSeg gIoU, a different and harder test)",API,30.6,"Dice or F-measure, %",A,10000,0.0012,12.0,,,True,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)","Gemini 2.5 Flash mask output (ReasonSeg gIoU, a different and harder test)",API,30.6,"Dice or F-measure, %",A,100000,0.0012,120.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)","Gemini 2.5 Flash mask output (ReasonSeg gIoU, a different and harder test)",API,30.6,"Dice or F-measure, %",A,1000000,0.0012,1200.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)","Gemini 2.5 Flash mask output (ReasonSeg gIoU, a different and harder test)",API,30.6,"Dice or F-measure, %",A,10000000,0.0012,12000.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",Photoroom background-removal API (no published score),API,,"Dice or F-measure, %",-,1000,0.02,20.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",Photoroom background-removal API (no published score),API,,"Dice or F-measure, %",-,10000,0.02,200.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",Photoroom background-removal API (no published score),API,,"Dice or F-measure, %",-,100000,0.02,2000.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",Photoroom background-removal API (no published score),API,,"Dice or F-measure, %",-,1000000,0.02,20000.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",Photoroom background-removal API (no published score),API,,"Dice or F-measure, %",-,10000000,0.02,200000.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",fal.ai hosted SAM 3 (same model as the local SAM 3 row),API,85.1,"Dice or F-measure, %",A,1000,0.005,5.0,,,True,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",fal.ai hosted SAM 3 (same model as the local SAM 3 row),API,85.1,"Dice or F-measure, %",A,10000,0.005,50.0,,,True,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",fal.ai hosted SAM 3 (same model as the local SAM 3 row),API,85.1,"Dice or F-measure, %",A,100000,0.005,500.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",fal.ai hosted SAM 3 (same model as the local SAM 3 row),API,85.1,"Dice or F-measure, %",A,1000000,0.005,5000.0,,,False,True,False,image
+"Segmentation, narrow and fine-tuned (single object type)",fal.ai hosted SAM 3 (same model as the local SAM 3 row),API,85.1,"Dice or F-measure, %",A,10000000,0.005,50000.0,,,False,True,False,image
+"Bank chat intent, 77 classes (Banking77)",ModernBERT-base fine-tuned (150M),Local,94.0,"accuracy, %",B,1000,0.02671174,26.71,T1,1.0,True,True,True,message
+"Bank chat intent, 77 classes (Banking77)",ModernBERT-base fine-tuned (150M),Local,94.0,"accuracy, %",B,10000,0.00267126,26.71,T1,1.0,True,True,True,message
+"Bank chat intent, 77 classes (Banking77)",ModernBERT-base fine-tuned (150M),Local,94.0,"accuracy, %",B,100000,0.00026721,26.72,T1,1.0,True,True,True,message
+"Bank chat intent, 77 classes (Banking77)",ModernBERT-base fine-tuned (150M),Local,94.0,"accuracy, %",B,1000000,2.681e-05,26.81,T1,1.0,True,True,True,message
+"Bank chat intent, 77 classes (Banking77)",ModernBERT-base fine-tuned (150M),Local,94.0,"accuracy, %",B,10000000,2.77e-06,27.66,T1,1.0,True,True,True,message
+"Bank chat intent, 77 classes (Banking77)",Qwen3.5-0.8B fine-tuned,Local,88.8,"accuracy, %",B,1000,0.07293088,72.93,T2,1.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)",Qwen3.5-0.8B fine-tuned,Local,88.8,"accuracy, %",B,10000,0.00729338,72.93,T2,1.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)",Qwen3.5-0.8B fine-tuned,Local,88.8,"accuracy, %",B,100000,0.00072963,72.96,T2,1.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)",Qwen3.5-0.8B fine-tuned,Local,88.8,"accuracy, %",B,1000000,7.325e-05,73.25,T2,1.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)",Qwen3.5-0.8B fine-tuned,Local,88.8,"accuracy, %",B,10000000,7.61e-06,76.14,T2,1.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Best of 41 open 7-9B LLMs, zero-shot",Local,70.8,"accuracy, %",A,1000,0.0729321,72.93,T2,1.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Best of 41 open 7-9B LLMs, zero-shot",Local,70.8,"accuracy, %",A,10000,0.00729459,72.95,T2,1.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Best of 41 open 7-9B LLMs, zero-shot",Local,70.8,"accuracy, %",A,100000,0.00073084,73.08,T2,1.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Best of 41 open 7-9B LLMs, zero-shot",Local,70.8,"accuracy, %",A,1000000,7.447e-05,74.47,T2,1.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Best of 41 open 7-9B LLMs, zero-shot",Local,70.8,"accuracy, %",A,10000000,1.613e-05,161.25,T2,2.0,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Sol, zero-shot (proxy: GPT-5.4 scored 82.5)",API,82.5,"accuracy, %",C,1000,0.0014,1.4,,,True,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Sol, zero-shot (proxy: GPT-5.4 scored 82.5)",API,82.5,"accuracy, %",C,10000,0.0014,14.0,,,True,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Sol, zero-shot (proxy: GPT-5.4 scored 82.5)",API,82.5,"accuracy, %",C,100000,0.0014,140.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Sol, zero-shot (proxy: GPT-5.4 scored 82.5)",API,82.5,"accuracy, %",C,1000000,0.0014,1400.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Sol, zero-shot (proxy: GPT-5.4 scored 82.5)",API,82.5,"accuracy, %",C,10000000,0.0014,14000.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Opus 5.5, zero-shot (proxy: Opus 4.6 scored 81.3)",API,81.3,"accuracy, %",C,1000,0.0028,2.8,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Opus 5.5, zero-shot (proxy: Opus 4.6 scored 81.3)",API,81.3,"accuracy, %",C,10000,0.0028,28.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Opus 5.5, zero-shot (proxy: Opus 4.6 scored 81.3)",API,81.3,"accuracy, %",C,100000,0.0028,280.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Opus 5.5, zero-shot (proxy: Opus 4.6 scored 81.3)",API,81.3,"accuracy, %",C,1000000,0.0028,2800.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Opus 5.5, zero-shot (proxy: Opus 4.6 scored 81.3)",API,81.3,"accuracy, %",C,10000000,0.0028,28000.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Terra, zero-shot (proxy: GPT-5.4-mini scored 78.0)",API,78.0,"accuracy, %",C,1000,0.0007,0.7,,,True,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Terra, zero-shot (proxy: GPT-5.4-mini scored 78.0)",API,78.0,"accuracy, %",C,10000,0.0007,7.0,,,True,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Terra, zero-shot (proxy: GPT-5.4-mini scored 78.0)",API,78.0,"accuracy, %",C,100000,0.0007,70.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Terra, zero-shot (proxy: GPT-5.4-mini scored 78.0)",API,78.0,"accuracy, %",C,1000000,0.0007,700.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","GPT-6.1 Terra, zero-shot (proxy: GPT-5.4-mini scored 78.0)",API,78.0,"accuracy, %",C,10000000,0.0007,7000.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)",GPT-6.1 Sol with 20 retrieved examples (proxy: GPT-4 scored 87.7 in 2023),API,87.7,"accuracy, %",C,1000,0.0038,3.8,,,True,True,False,message
+"Bank chat intent, 77 classes (Banking77)",GPT-6.1 Sol with 20 retrieved examples (proxy: GPT-4 scored 87.7 in 2023),API,87.7,"accuracy, %",C,10000,0.0038,38.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)",GPT-6.1 Sol with 20 retrieved examples (proxy: GPT-4 scored 87.7 in 2023),API,87.7,"accuracy, %",C,100000,0.0038,380.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)",GPT-6.1 Sol with 20 retrieved examples (proxy: GPT-4 scored 87.7 in 2023),API,87.7,"accuracy, %",C,1000000,0.0038,3800.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)",GPT-6.1 Sol with 20 retrieved examples (proxy: GPT-4 scored 87.7 in 2023),API,87.7,"accuracy, %",C,10000000,0.0038,38000.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,1000,7e-05,0.07,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,10000,7e-05,0.7,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,100000,7e-05,7.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,1000000,7e-05,70.0,,,False,True,False,message
+"Bank chat intent, 77 classes (Banking77)","Claude Haiku 5.5 or GPT-6 Luna, zero-shot (no published score)",API,,"accuracy, %",-,10000000,7e-05,700.0,,,False,True,False,message
+"Bangla sentiment, clean 2-class (Motamot political)",BanglaBERT fine-tuned (110M),Local,88.1,"accuracy, %",A,1000,0.02671174,26.71,T1,1.0,False,True,False,text
+"Bangla sentiment, clean 2-class (Motamot political)",BanglaBERT fine-tuned (110M),Local,88.1,"accuracy, %",A,10000,0.00267126,26.71,T1,1.0,False,True,False,text
+"Bangla sentiment, clean 2-class (Motamot political)",BanglaBERT fine-tuned (110M),Local,88.1,"accuracy, %",A,100000,0.00026721,26.72,T1,1.0,True,True,False,text
+"Bangla sentiment, clean 2-class (Motamot political)",BanglaBERT fine-tuned (110M),Local,88.1,"accuracy, %",A,1000000,2.681e-05,26.81,T1,1.0,True,True,False,text
+"Bangla sentiment, clean 2-class (Motamot political)",BanglaBERT fine-tuned (110M),Local,88.1,"accuracy, %",A,10000000,2.77e-06,27.66,T1,1.0,True,True,False,text
+"Bangla sentiment, clean 2-class (Motamot political)","GPT-6 Luna or Claude Haiku 5.5, 15 examples (proxy: GPT-3.5 Turbo scored 94.0)",API,94.0,"accuracy, %",C,1000,0.00037,0.37,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","GPT-6 Luna or Claude Haiku 5.5, 15 examples (proxy: GPT-3.5 Turbo scored 94.0)",API,94.0,"accuracy, %",C,10000,0.00037,3.7,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","GPT-6 Luna or Claude Haiku 5.5, 15 examples (proxy: GPT-3.5 Turbo scored 94.0)",API,94.0,"accuracy, %",C,100000,0.00037,37.0,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","GPT-6 Luna or Claude Haiku 5.5, 15 examples (proxy: GPT-3.5 Turbo scored 94.0)",API,94.0,"accuracy, %",C,1000000,0.00037,370.0,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","GPT-6 Luna or Claude Haiku 5.5, 15 examples (proxy: GPT-3.5 Turbo scored 94.0)",API,94.0,"accuracy, %",C,10000000,0.00037,3700.0,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, 15 examples (proxy: Gemini 1.5 Pro scored 96.3)",API,96.3,"accuracy, %",C,1000,0.002775,2.77,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, 15 examples (proxy: Gemini 1.5 Pro scored 96.3)",API,96.3,"accuracy, %",C,10000,0.002775,27.75,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, 15 examples (proxy: Gemini 1.5 Pro scored 96.3)",API,96.3,"accuracy, %",C,100000,0.002775,277.5,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, 15 examples (proxy: Gemini 1.5 Pro scored 96.3)",API,96.3,"accuracy, %",C,1000000,0.002775,2775.0,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, 15 examples (proxy: Gemini 1.5 Pro scored 96.3)",API,96.3,"accuracy, %",C,10000000,0.002775,27750.0,,,True,True,True,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, no examples (proxy: Gemini 1.5 Pro scored 86.1)",API,86.1,"accuracy, %",C,1000,0.000975,0.97,,,False,True,False,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, no examples (proxy: Gemini 1.5 Pro scored 86.1)",API,86.1,"accuracy, %",C,10000,0.000975,9.75,,,False,True,False,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, no examples (proxy: Gemini 1.5 Pro scored 86.1)",API,86.1,"accuracy, %",C,100000,0.000975,97.5,,,False,True,False,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, no examples (proxy: Gemini 1.5 Pro scored 86.1)",API,86.1,"accuracy, %",C,1000000,0.000975,975.0,,,False,True,False,text
+"Bangla sentiment, clean 2-class (Motamot political)","Gemini 3.8 Flash, no examples (proxy: Gemini 1.5 Pro scored 86.1)",API,86.1,"accuracy, %",C,10000000,0.000975,9750.0,,,False,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)",BanglaBERT fine-tuned (110M),Local,69.1,"accuracy, %",A,1000,0.02671174,26.71,T1,1.0,True,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)",BanglaBERT fine-tuned (110M),Local,69.1,"accuracy, %",A,10000,0.00267126,26.71,T1,1.0,True,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)",BanglaBERT fine-tuned (110M),Local,69.1,"accuracy, %",A,100000,0.00026721,26.72,T1,1.0,True,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)",BanglaBERT fine-tuned (110M),Local,69.1,"accuracy, %",A,1000000,2.681e-05,26.81,T1,1.0,True,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)",BanglaBERT fine-tuned (110M),Local,69.1,"accuracy, %",A,10000000,2.77e-06,27.66,T1,1.0,True,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","BLOOMZ 7.1B, zero-shot",Local,62.8,"accuracy, %",A,1000,0.07293364,72.93,T2,1.0,False,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","BLOOMZ 7.1B, zero-shot",Local,62.8,"accuracy, %",A,10000,0.00729613,72.96,T2,1.0,False,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","BLOOMZ 7.1B, zero-shot",Local,62.8,"accuracy, %",A,100000,0.00073238,73.24,T2,1.0,False,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","BLOOMZ 7.1B, zero-shot",Local,62.8,"accuracy, %",A,1000000,7.601e-05,76.01,T2,1.0,False,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","BLOOMZ 7.1B, zero-shot",Local,62.8,"accuracy, %",A,10000000,2.496e-05,249.57,T2,3.0,False,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","GPT-6.1 Sol, 5 examples (proxy: GPT-4 scored 61.0)",API,61.0,"accuracy, %",C,1000,0.0026,2.6,,,True,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","GPT-6.1 Sol, 5 examples (proxy: GPT-4 scored 61.0)",API,61.0,"accuracy, %",C,10000,0.0026,26.0,,,True,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","GPT-6.1 Sol, 5 examples (proxy: GPT-4 scored 61.0)",API,61.0,"accuracy, %",C,100000,0.0026,260.0,,,False,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","GPT-6.1 Sol, 5 examples (proxy: GPT-4 scored 61.0)",API,61.0,"accuracy, %",C,1000000,0.0026,2600.0,,,False,True,False,text
+"Bangla sentiment, noisy 3-class social media (MUBASE)","GPT-6.1 Sol, 5 examples (proxy: GPT-4 scored 61.0)",API,61.0,"accuracy, %",C,10000000,0.0026,26000.0,,,False,True,False,text
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Claude Opus 5,API,95.0,"accuracy, %",B,1000,0.0055,5.5,,,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Claude Opus 5,API,95.0,"accuracy, %",B,10000,0.0055,55.0,,,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Claude Opus 5,API,95.0,"accuracy, %",B,100000,0.0055,550.0,,,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Claude Opus 5,API,95.0,"accuracy, %",B,1000000,0.0055,5500.0,,,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Claude Opus 5,API,95.0,"accuracy, %",B,10000000,0.0055,55000.0,,,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Claude Opus 5.5 (proxy: Opus 4.8 scored 95.8, Opus 5 scored 95.0)",API,95.0,"accuracy, %",C,1000,0.0044,4.4,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Claude Opus 5.5 (proxy: Opus 4.8 scored 95.8, Opus 5 scored 95.0)",API,95.0,"accuracy, %",C,10000,0.0044,44.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Claude Opus 5.5 (proxy: Opus 4.8 scored 95.8, Opus 5 scored 95.0)",API,95.0,"accuracy, %",C,100000,0.0044,440.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Claude Opus 5.5 (proxy: Opus 4.8 scored 95.8, Opus 5 scored 95.0)",API,95.0,"accuracy, %",C,1000000,0.0044,4400.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Claude Opus 5.5 (proxy: Opus 4.8 scored 95.8, Opus 5 scored 95.0)",API,95.0,"accuracy, %",C,10000000,0.0044,44000.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash,API,94.8,"accuracy, %",B,1000,0.00174,1.74,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash,API,94.8,"accuracy, %",B,10000,0.00174,17.4,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash,API,94.8,"accuracy, %",B,100000,0.00174,174.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash,API,94.8,"accuracy, %",B,1000000,0.00174,1740.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash,API,94.8,"accuracy, %",B,10000000,0.00174,17400.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 2.5 Flash,API,91.0,"accuracy, %",B,1000,0.00039,0.39,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 2.5 Flash,API,91.0,"accuracy, %",B,10000,0.00039,3.9,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 2.5 Flash,API,91.0,"accuracy, %",B,100000,0.00039,39.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 2.5 Flash,API,91.0,"accuracy, %",B,1000000,0.00039,390.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 2.5 Flash,API,91.0,"accuracy, %",B,10000000,0.00039,3900.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 31B, hosted on OpenRouter",API,90.5,"accuracy, %",B,1000,0.0001004,0.1,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 31B, hosted on OpenRouter",API,90.5,"accuracy, %",B,10000,0.0001004,1.0,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 31B, hosted on OpenRouter",API,90.5,"accuracy, %",B,100000,0.0001004,10.04,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 31B, hosted on OpenRouter",API,90.5,"accuracy, %",B,1000000,0.0001004,100.4,,,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 31B, hosted on OpenRouter",API,90.5,"accuracy, %",B,10000000,0.0001004,1004.0,,,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash-Lite,API,86.5,"accuracy, %",B,1000,0.00039,0.39,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash-Lite,API,86.5,"accuracy, %",B,10000,0.00039,3.9,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash-Lite,API,86.5,"accuracy, %",B,100000,0.00039,39.0,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash-Lite,API,86.5,"accuracy, %",B,1000000,0.00039,390.0,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemini 3.5 Flash-Lite,API,86.5,"accuracy, %",B,10000000,0.00039,3900.0,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 26B-A4B, hosted on OpenRouter",API,83.1,"accuracy, %",B,1000,4.1e-05,0.04,,,True,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 26B-A4B, hosted on OpenRouter",API,83.1,"accuracy, %",B,10000,4.1e-05,0.41,,,True,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 26B-A4B, hosted on OpenRouter",API,83.1,"accuracy, %",B,100000,4.1e-05,4.1,,,True,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 26B-A4B, hosted on OpenRouter",API,83.1,"accuracy, %",B,1000000,4.1e-05,41.0,,,True,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 4 26B-A4B, hosted on OpenRouter",API,83.1,"accuracy, %",B,10000000,4.1e-05,410.0,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 3 27B, hosted on OpenRouter",API,75.0,"accuracy, %",B,1000,9.1e-05,0.09,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 3 27B, hosted on OpenRouter",API,75.0,"accuracy, %",B,10000,9.1e-05,0.91,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 3 27B, hosted on OpenRouter",API,75.0,"accuracy, %",B,100000,9.1e-05,9.1,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 3 27B, hosted on OpenRouter",API,75.0,"accuracy, %",B,1000000,9.1e-05,91.0,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)","Gemma 3 27B, hosted on OpenRouter",API,75.0,"accuracy, %",B,10000000,9.1e-05,910.0,,,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 31B on your own box,Local,90.5,"accuracy, %",B,1000,0.10264034,102.64,T4,1.0,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 31B on your own box,Local,90.5,"accuracy, %",B,10000,0.01031176,103.12,T4,1.0,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 31B on your own box,Local,90.5,"accuracy, %",B,100000,0.00107891,107.89,T4,1.0,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 31B on your own box,Local,90.5,"accuracy, %",B,1000000,0.00018521,185.21,T3,1.0,False,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 31B on your own box,Local,90.5,"accuracy, %",B,10000000,9.549e-05,954.94,T3,5.0,True,True,True,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 26B-A4B on your own box,Local,83.1,"accuracy, %",B,1000,0.10259511,102.6,T4,1.0,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 26B-A4B on your own box,Local,83.1,"accuracy, %",B,10000,0.01026654,102.67,T4,1.0,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 26B-A4B on your own box,Local,83.1,"accuracy, %",B,100000,0.00103368,103.37,T4,1.0,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 26B-A4B on your own box,Local,83.1,"accuracy, %",B,1000000,0.00018136,181.36,T3,1.0,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 4 26B-A4B on your own box,Local,83.1,"accuracy, %",B,10000000,3.782e-05,378.17,T3,2.0,True,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 3 4B on your own box,Local,68.0,"accuracy, %",B,1000,0.07293381,72.93,T2,1.0,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 3 4B on your own box,Local,68.0,"accuracy, %",B,10000,0.0072963,72.96,T2,1.0,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 3 4B on your own box,Local,68.0,"accuracy, %",B,100000,0.00073255,73.26,T2,1.0,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 3 4B on your own box,Local,68.0,"accuracy, %",B,1000000,7.618e-05,76.18,T2,1.0,False,True,False,question
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",Gemma 3 4B on your own box,Local,68.0,"accuracy, %",B,10000000,2.513e-05,251.28,T2,3.0,True,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 2.5 Flash-Lite,API,96.7,"answers that stay faithful to the source, %",B,1000,0.00068,0.68,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 2.5 Flash-Lite,API,96.7,"answers that stay faithful to the source, %",B,10000,0.00068,6.8,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 2.5 Flash-Lite,API,96.7,"answers that stay faithful to the source, %",B,100000,0.00068,68.0,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 2.5 Flash-Lite,API,96.7,"answers that stay faithful to the source, %",B,1000000,0.00068,680.0,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 2.5 Flash-Lite,API,96.7,"answers that stay faithful to the source, %",B,10000000,0.00068,6800.0,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 3 12B, hosted on OpenRouter",API,95.6,"answers that stay faithful to the source, %",B,1000,0.00032,0.32,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 3 12B, hosted on OpenRouter",API,95.6,"answers that stay faithful to the source, %",B,10000,0.00032,3.2,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 3 12B, hosted on OpenRouter",API,95.6,"answers that stay faithful to the source, %",B,100000,0.00032,32.0,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 3 12B, hosted on OpenRouter",API,95.6,"answers that stay faithful to the source, %",B,1000000,0.00032,320.0,,,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 3 12B, hosted on OpenRouter",API,95.6,"answers that stay faithful to the source, %",B,10000000,0.00032,3200.0,,,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Llama 3.3 70B, hosted on OpenRouter",API,95.9,"answers that stay faithful to the source, %",B,1000,0.000648,0.65,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Llama 3.3 70B, hosted on OpenRouter",API,95.9,"answers that stay faithful to the source, %",B,10000,0.000648,6.48,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Llama 3.3 70B, hosted on OpenRouter",API,95.9,"answers that stay faithful to the source, %",B,100000,0.000648,64.8,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Llama 3.3 70B, hosted on OpenRouter",API,95.9,"answers that stay faithful to the source, %",B,1000000,0.000648,648.0,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Llama 3.3 70B, hosted on OpenRouter",API,95.9,"answers that stay faithful to the source, %",B,10000000,0.000648,6480.0,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 26B-A4B, hosted on OpenRouter",API,94.8,"answers that stay faithful to the source, %",B,1000,0.000268,0.27,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 26B-A4B, hosted on OpenRouter",API,94.8,"answers that stay faithful to the source, %",B,10000,0.000268,2.68,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 26B-A4B, hosted on OpenRouter",API,94.8,"answers that stay faithful to the source, %",B,100000,0.000268,26.8,,,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 26B-A4B, hosted on OpenRouter",API,94.8,"answers that stay faithful to the source, %",B,1000000,0.000268,268.0,,,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 26B-A4B, hosted on OpenRouter",API,94.8,"answers that stay faithful to the source, %",B,10000000,0.000268,2680.0,,,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 31B, hosted on OpenRouter",API,92.6,"answers that stay faithful to the source, %",B,1000,0.000656,0.66,,,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 31B, hosted on OpenRouter",API,92.6,"answers that stay faithful to the source, %",B,10000,0.000656,6.56,,,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 31B, hosted on OpenRouter",API,92.6,"answers that stay faithful to the source, %",B,100000,0.000656,65.6,,,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 31B, hosted on OpenRouter",API,92.6,"answers that stay faithful to the source, %",B,1000000,0.000656,656.0,,,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)","Gemma 4 31B, hosted on OpenRouter",API,92.6,"answers that stay faithful to the source, %",B,10000000,0.000656,6560.0,,,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 3.1 Pro (preview),API,89.6,"answers that stay faithful to the source, %",B,1000,0.0152,15.2,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 3.1 Pro (preview),API,89.6,"answers that stay faithful to the source, %",B,10000,0.0152,152.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 3.1 Pro (preview),API,89.6,"answers that stay faithful to the source, %",B,100000,0.0152,1520.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 3.1 Pro (preview),API,89.6,"answers that stay faithful to the source, %",B,1000000,0.0152,15200.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemini 3.1 Pro (preview),API,89.6,"answers that stay faithful to the source, %",B,10000000,0.0152,152000.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Sonnet 5.5 (proxy: Sonnet 4.6 scored 89.4),API,89.4,"answers that stay faithful to the source, %",C,1000,0.0144,14.4,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Sonnet 5.5 (proxy: Sonnet 4.6 scored 89.4),API,89.4,"answers that stay faithful to the source, %",C,10000,0.0144,144.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Sonnet 5.5 (proxy: Sonnet 4.6 scored 89.4),API,89.4,"answers that stay faithful to the source, %",C,100000,0.0144,1440.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Sonnet 5.5 (proxy: Sonnet 4.6 scored 89.4),API,89.4,"answers that stay faithful to the source, %",C,1000000,0.0144,14400.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Sonnet 5.5 (proxy: Sonnet 4.6 scored 89.4),API,89.4,"answers that stay faithful to the source, %",C,10000000,0.0144,144000.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Opus 5.5 (proxy: Opus 4.7 scored 88.0),API,88.0,"answers that stay faithful to the source, %",C,1000,0.0288,28.8,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Opus 5.5 (proxy: Opus 4.7 scored 88.0),API,88.0,"answers that stay faithful to the source, %",C,10000,0.0288,288.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Opus 5.5 (proxy: Opus 4.7 scored 88.0),API,88.0,"answers that stay faithful to the source, %",C,100000,0.0288,2880.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Opus 5.5 (proxy: Opus 4.7 scored 88.0),API,88.0,"answers that stay faithful to the source, %",C,1000000,0.0288,28800.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Claude Opus 5.5 (proxy: Opus 4.7 scored 88.0),API,88.0,"answers that stay faithful to the source, %",C,10000000,0.0288,288000.0,,,False,True,False,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Qwen3 8B on your own box,Local,95.2,"answers that stay faithful to the source, %",B,1000,0.0729468,72.95,T2,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Qwen3 8B on your own box,Local,95.2,"answers that stay faithful to the source, %",B,10000,0.0073093,73.09,T2,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Qwen3 8B on your own box,Local,95.2,"answers that stay faithful to the source, %",B,100000,0.00074555,74.56,T2,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Qwen3 8B on your own box,Local,95.2,"answers that stay faithful to the source, %",B,1000000,0.00016211,162.11,T2,2.0,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Qwen3 8B on your own box,Local,95.2,"answers that stay faithful to the source, %",B,10000000,0.00011835,1183.49,T2,14.0,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 3 12B on your own box,Local,95.6,"answers that stay faithful to the source, %",B,1000,0.07296043,72.96,T2,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 3 12B on your own box,Local,95.6,"answers that stay faithful to the source, %",B,10000,0.00732293,73.23,T2,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 3 12B on your own box,Local,95.6,"answers that stay faithful to the source, %",B,100000,0.00075918,75.92,T2,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 3 12B on your own box,Local,95.6,"answers that stay faithful to the source, %",B,1000000,0.00024867,248.67,T2,3.0,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 3 12B on your own box,Local,95.6,"answers that stay faithful to the source, %",B,10000000,0.0002195,2194.96,T2,26.0,True,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 26B-A4B on your own box,Local,94.8,"answers that stay faithful to the source, %",B,1000,0.10262161,102.62,T4,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 26B-A4B on your own box,Local,94.8,"answers that stay faithful to the source, %",B,10000,0.01029303,102.93,T4,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 26B-A4B on your own box,Local,94.8,"answers that stay faithful to the source, %",B,100000,0.00106018,106.02,T4,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 26B-A4B on your own box,Local,94.8,"answers that stay faithful to the source, %",B,1000000,0.00018936,189.36,T3,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 26B-A4B on your own box,Local,94.8,"answers that stay faithful to the source, %",B,10000000,0.00015347,1534.74,T3,8.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 31B on your own box,Local,92.6,"answers that stay faithful to the source, %",B,1000,0.10280339,102.8,T4,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 31B on your own box,Local,92.6,"answers that stay faithful to the source, %",B,10000,0.01047481,104.75,T4,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 31B on your own box,Local,92.6,"answers that stay faithful to the source, %",B,100000,0.00181939,181.94,T3,1.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 31B on your own box,Local,92.6,"answers that stay faithful to the source, %",B,1000000,0.00038395,383.95,T3,2.0,False,True,True,question
+"Grounded answers from retrieved text, English (Vectara HHEM)",Gemma 4 31B on your own box,Local,92.6,"answers that stay faithful to the source, %",B,10000000,0.00038395,3839.48,T3,20.0,False,True,True,question
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-base fine-tuned (133M) + OCR step,Local,96.6,"F1 or field accuracy, %",A,1000,0.02671448,26.71,T1,1.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-base fine-tuned (133M) + OCR step,Local,96.6,"F1 or field accuracy, %",A,10000,0.00267401,26.74,T1,1.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-base fine-tuned (133M) + OCR step,Local,96.6,"F1 or field accuracy, %",A,100000,0.00026996,27.0,T1,1.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-base fine-tuned (133M) + OCR step,Local,96.6,"F1 or field accuracy, %",A,1000000,2.956e-05,29.56,T1,1.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-base fine-tuned (133M) + OCR step,Local,96.6,"F1 or field accuracy, %",A,10000000,1.651e-05,165.1,T2,2.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-large fine-tuned (368M) + OCR step,Local,97.5,"F1 or field accuracy, %",A,1000,0.07293312,72.93,T2,1.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-large fine-tuned (368M) + OCR step,Local,97.5,"F1 or field accuracy, %",A,10000,0.00729562,72.96,T2,1.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-large fine-tuned (368M) + OCR step,Local,97.5,"F1 or field accuracy, %",A,100000,0.00073187,73.19,T2,1.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-large fine-tuned (368M) + OCR step,Local,97.5,"F1 or field accuracy, %",A,1000000,7.55e-05,75.5,T2,1.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",LayoutLMv3-large fine-tuned (368M) + OCR step,Local,97.5,"F1 or field accuracy, %",A,10000000,2.444e-05,244.44,T2,3.0,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)","Qwen3.8-Max (proxy: Qwen3-VL-235B scored 93.0 on SROIE, vendor test)",API,93.0,"F1 or field accuracy, %",C,1000,0.006,6.0,,,True,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)","Qwen3.8-Max (proxy: Qwen3-VL-235B scored 93.0 on SROIE, vendor test)",API,93.0,"F1 or field accuracy, %",C,10000,0.006,60.0,,,False,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)","Qwen3.8-Max (proxy: Qwen3-VL-235B scored 93.0 on SROIE, vendor test)",API,93.0,"F1 or field accuracy, %",C,100000,0.006,600.0,,,False,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)","Qwen3.8-Max (proxy: Qwen3-VL-235B scored 93.0 on SROIE, vendor test)",API,93.0,"F1 or field accuracy, %",C,1000000,0.006,6000.0,,,False,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)","Qwen3.8-Max (proxy: Qwen3-VL-235B scored 93.0 on SROIE, vendor test)",API,93.0,"F1 or field accuracy, %",C,10000000,0.006,60000.0,,,False,True,True,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",GPT-6.1 Terra (proxy: GPT-5-mini scored 87.7 on SROIE),API,87.7,"F1 or field accuracy, %",C,1000,0.004,4.0,,,True,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",GPT-6.1 Terra (proxy: GPT-5-mini scored 87.7 on SROIE),API,87.7,"F1 or field accuracy, %",C,10000,0.004,40.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",GPT-6.1 Terra (proxy: GPT-5-mini scored 87.7 on SROIE),API,87.7,"F1 or field accuracy, %",C,100000,0.004,400.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",GPT-6.1 Terra (proxy: GPT-5-mini scored 87.7 on SROIE),API,87.7,"F1 or field accuracy, %",C,1000000,0.004,4000.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",GPT-6.1 Terra (proxy: GPT-5-mini scored 87.7 on SROIE),API,87.7,"F1 or field accuracy, %",C,10000000,0.004,40000.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",General LLM with 3 examples (2025 study: 80.9 CORD),API,80.9,"F1 or field accuracy, %",C,1000,0.008,8.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",General LLM with 3 examples (2025 study: 80.9 CORD),API,80.9,"F1 or field accuracy, %",C,10000,0.008,80.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",General LLM with 3 examples (2025 study: 80.9 CORD),API,80.9,"F1 or field accuracy, %",C,100000,0.008,800.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",General LLM with 3 examples (2025 study: 80.9 CORD),API,80.9,"F1 or field accuracy, %",C,1000000,0.008,8000.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",General LLM with 3 examples (2025 study: 80.9 CORD),API,80.9,"F1 or field accuracy, %",C,10000000,0.008,80000.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",Claude Haiku 5.5 or GPT-6 Luna (no published score),API,,"F1 or field accuracy, %",-,1000,0.0004,0.4,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",Claude Haiku 5.5 or GPT-6 Luna (no published score),API,,"F1 or field accuracy, %",-,10000,0.0004,4.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",Claude Haiku 5.5 or GPT-6 Luna (no published score),API,,"F1 or field accuracy, %",-,100000,0.0004,40.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",Claude Haiku 5.5 or GPT-6 Luna (no published score),API,,"F1 or field accuracy, %",-,1000000,0.0004,400.0,,,False,True,False,receipt
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",Claude Haiku 5.5 or GPT-6 Luna (no published score),API,,"F1 or field accuracy, %",-,10000000,0.0004,4000.0,,,False,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-8B fine-tuned,Local,79.5,F1 x 100,A,1000,0.07294338,72.94,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-8B fine-tuned,Local,79.5,F1 x 100,A,10000,0.00730588,73.06,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-8B fine-tuned,Local,79.5,F1 x 100,A,100000,0.00074213,74.21,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-8B fine-tuned,Local,79.5,F1 x 100,A,1000000,0.00015869,158.69,T2,2.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-8B fine-tuned,Local,79.5,F1 x 100,A,10000000,9.305e-05,930.49,T2,11.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-4B fine-tuned,Local,77.9,F1 x 100,A,1000,0.07293825,72.94,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-4B fine-tuned,Local,77.9,F1 x 100,A,10000,0.00730075,73.01,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-4B fine-tuned,Local,77.9,F1 x 100,A,100000,0.000737,73.7,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-4B fine-tuned,Local,77.9,F1 x 100,A,1000000,8.063e-05,80.63,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Qwen3-VL-4B fine-tuned,Local,77.9,F1 x 100,A,10000000,5.875e-05,587.47,T2,7.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)","PaddleOCR-VL (0.9B), no fine-tune",Local,63.4,F1 x 100,A,1000,0.07293697,72.94,T2,1.0,False,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)","PaddleOCR-VL (0.9B), no fine-tune",Local,63.4,F1 x 100,A,10000,0.00729947,72.99,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)","PaddleOCR-VL (0.9B), no fine-tune",Local,63.4,F1 x 100,A,100000,0.00073572,73.57,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)","PaddleOCR-VL (0.9B), no fine-tune",Local,63.4,F1 x 100,A,1000000,7.934e-05,79.34,T2,1.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)","PaddleOCR-VL (0.9B), no fine-tune",Local,63.4,F1 x 100,A,10000000,5.017e-05,501.71,T2,6.0,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Gemini 3.1 Pro (proxy: Gemini-3-Pro scored 73.7),API,73.7,F1 x 100,C,1000,0.009,9.0,,,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Gemini 3.1 Pro (proxy: Gemini-3-Pro scored 73.7),API,73.7,F1 x 100,C,10000,0.009,90.0,,,False,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Gemini 3.1 Pro (proxy: Gemini-3-Pro scored 73.7),API,73.7,F1 x 100,C,100000,0.009,900.0,,,False,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Gemini 3.1 Pro (proxy: Gemini-3-Pro scored 73.7),API,73.7,F1 x 100,C,1000000,0.009,9000.0,,,False,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",Gemini 3.1 Pro (proxy: Gemini-3-Pro scored 73.7),API,73.7,F1 x 100,C,10000000,0.009,90000.0,,,False,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",GPT-6.1 Sol (proxy: GPT-5 scored 70.8),API,70.8,F1 x 100,C,1000,0.008,8.0,,,True,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",GPT-6.1 Sol (proxy: GPT-5 scored 70.8),API,70.8,F1 x 100,C,10000,0.008,80.0,,,False,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",GPT-6.1 Sol (proxy: GPT-5 scored 70.8),API,70.8,F1 x 100,C,100000,0.008,800.0,,,False,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",GPT-6.1 Sol (proxy: GPT-5 scored 70.8),API,70.8,F1 x 100,C,1000000,0.008,8000.0,,,False,True,False,receipt
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",GPT-6.1 Sol (proxy: GPT-5 scored 70.8),API,70.8,F1 x 100,C,10000000,0.008,80000.0,,,False,True,False,receipt
+"Forms, printed (FormNLU printed set; FUNSD)",LXMERT fine-tuned (FormNLU printed 94.2; handwritten 82.8),Local,94.2,"F1, %",A,1000,0.07293312,72.93,T2,1.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LXMERT fine-tuned (FormNLU printed 94.2; handwritten 82.8),Local,94.2,"F1, %",A,10000,0.00729562,72.96,T2,1.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LXMERT fine-tuned (FormNLU printed 94.2; handwritten 82.8),Local,94.2,"F1, %",A,100000,0.00073187,73.19,T2,1.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LXMERT fine-tuned (FormNLU printed 94.2; handwritten 82.8),Local,94.2,"F1, %",A,1000000,7.55e-05,75.5,T2,1.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LXMERT fine-tuned (FormNLU printed 94.2; handwritten 82.8),Local,94.2,"F1, %",A,10000000,2.444e-05,244.44,T2,3.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-large fine-tuned (FUNSD 92.1),Local,92.1,"F1, %",A,1000,0.07293312,72.93,T2,1.0,False,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-large fine-tuned (FUNSD 92.1),Local,92.1,"F1, %",A,10000,0.00729562,72.96,T2,1.0,False,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-large fine-tuned (FUNSD 92.1),Local,92.1,"F1, %",A,100000,0.00073187,73.19,T2,1.0,False,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-large fine-tuned (FUNSD 92.1),Local,92.1,"F1, %",A,1000000,7.55e-05,75.5,T2,1.0,False,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-large fine-tuned (FUNSD 92.1),Local,92.1,"F1, %",A,10000000,2.444e-05,244.44,T2,3.0,False,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-base fine-tuned (FUNSD 90.3),Local,90.3,"F1, %",A,1000,0.02671448,26.71,T1,1.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-base fine-tuned (FUNSD 90.3),Local,90.3,"F1, %",A,10000,0.00267401,26.74,T1,1.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-base fine-tuned (FUNSD 90.3),Local,90.3,"F1, %",A,100000,0.00026996,27.0,T1,1.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-base fine-tuned (FUNSD 90.3),Local,90.3,"F1, %",A,1000000,2.956e-05,29.56,T1,1.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)",LayoutLMv3-base fine-tuned (FUNSD 90.3),Local,90.3,"F1, %",A,10000000,1.651e-05,165.1,T2,2.0,True,True,True,form
+"Forms, printed (FormNLU printed set; FUNSD)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 59.9 printed, 49.2 handwritten)",API,59.9,"F1, %",C,1000,0.008,8.0,,,True,True,False,form
+"Forms, printed (FormNLU printed set; FUNSD)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 59.9 printed, 49.2 handwritten)",API,59.9,"F1, %",C,10000,0.008,80.0,,,False,True,False,form
+"Forms, printed (FormNLU printed set; FUNSD)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 59.9 printed, 49.2 handwritten)",API,59.9,"F1, %",C,100000,0.008,800.0,,,False,True,False,form
+"Forms, printed (FormNLU printed set; FUNSD)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 59.9 printed, 49.2 handwritten)",API,59.9,"F1, %",C,1000000,0.008,8000.0,,,False,True,False,form
+"Forms, printed (FormNLU printed set; FUNSD)","GPT-6.1 Sol, zero-shot (proxy: GPT-4o scored 59.9 printed, 49.2 handwritten)",API,59.9,"F1, %",C,10000000,0.008,80000.0,,,False,True,False,form
+"Document parsing, page to text and tables (OmniDocBench v1.5)",PaddleOCR-VL-1.5 (0.9B),Local,94.5,"overall score, 0-100",A,1000,0.07293697,72.94,T2,1.0,True,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",PaddleOCR-VL-1.5 (0.9B),Local,94.5,"overall score, 0-100",A,10000,0.00729947,72.99,T2,1.0,True,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",PaddleOCR-VL-1.5 (0.9B),Local,94.5,"overall score, 0-100",A,100000,0.00073572,73.57,T2,1.0,True,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",PaddleOCR-VL-1.5 (0.9B),Local,94.5,"overall score, 0-100",A,1000000,7.934e-05,79.34,T2,1.0,True,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",PaddleOCR-VL-1.5 (0.9B),Local,94.5,"overall score, 0-100",A,10000000,5.017e-05,501.71,T2,6.0,True,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",MinerU 2.5 (1.2B),Local,90.7,"overall score, 0-100",A,1000,0.07293825,72.94,T2,1.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",MinerU 2.5 (1.2B),Local,90.7,"overall score, 0-100",A,10000,0.00730075,73.01,T2,1.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",MinerU 2.5 (1.2B),Local,90.7,"overall score, 0-100",A,100000,0.000737,73.7,T2,1.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",MinerU 2.5 (1.2B),Local,90.7,"overall score, 0-100",A,1000000,8.063e-05,80.63,T2,1.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",MinerU 2.5 (1.2B),Local,90.7,"overall score, 0-100",A,10000000,5.875e-05,587.47,T2,7.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",dots.ocr (3B),Local,88.4,"overall score, 0-100",A,1000,0.07294338,72.94,T2,1.0,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",dots.ocr (3B),Local,88.4,"overall score, 0-100",A,10000,0.00730588,73.06,T2,1.0,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",dots.ocr (3B),Local,88.4,"overall score, 0-100",A,100000,0.00074213,74.21,T2,1.0,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",dots.ocr (3B),Local,88.4,"overall score, 0-100",A,1000000,0.00015869,158.69,T2,2.0,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",dots.ocr (3B),Local,88.4,"overall score, 0-100",A,10000000,9.305e-05,930.49,T2,11.0,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-27B on your own box,Local,91.1,"overall score, 0-100",B,1000,0.1029646,102.96,T4,1.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-27B on your own box,Local,91.1,"overall score, 0-100",B,10000,0.01063603,106.36,T4,1.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-27B on your own box,Local,91.1,"overall score, 0-100",B,100000,0.00183289,183.29,T3,1.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-27B on your own box,Local,91.1,"overall score, 0-100",B,1000000,0.0007563,756.3,T3,4.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-27B on your own box,Local,91.1,"overall score, 0-100",B,10000000,0.00059482,5948.17,T3,31.0,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)","Qwen3.8-27B, hosted on OpenRouter",API,91.1,"overall score, 0-100",B,1000,0.0015875,1.59,,,True,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)","Qwen3.8-27B, hosted on OpenRouter",API,91.1,"overall score, 0-100",B,10000,0.0015875,15.88,,,True,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)","Qwen3.8-27B, hosted on OpenRouter",API,91.1,"overall score, 0-100",B,100000,0.0015875,158.75,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)","Qwen3.8-27B, hosted on OpenRouter",API,91.1,"overall score, 0-100",B,1000000,0.0015875,1587.5,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)","Qwen3.8-27B, hosted on OpenRouter",API,91.1,"overall score, 0-100",B,10000000,0.0015875,15875.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-Max,API,92.1,"overall score, 0-100",B,1000,0.011,11.0,,,True,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-Max,API,92.1,"overall score, 0-100",B,10000,0.011,110.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-Max,API,92.1,"overall score, 0-100",B,100000,0.011,1100.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-Max,API,92.1,"overall score, 0-100",B,1000000,0.011,11000.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Qwen3.8-Max,API,92.1,"overall score, 0-100",B,10000000,0.011,110000.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Gemini 3.1 Pro (proxy: Gemini-3 Pro scored 90.3),API,90.3,"overall score, 0-100",C,1000,0.017,17.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Gemini 3.1 Pro (proxy: Gemini-3 Pro scored 90.3),API,90.3,"overall score, 0-100",C,10000,0.017,170.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Gemini 3.1 Pro (proxy: Gemini-3 Pro scored 90.3),API,90.3,"overall score, 0-100",C,100000,0.017,1700.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Gemini 3.1 Pro (proxy: Gemini-3 Pro scored 90.3),API,90.3,"overall score, 0-100",C,1000000,0.017,17000.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Gemini 3.1 Pro (proxy: Gemini-3 Pro scored 90.3),API,90.3,"overall score, 0-100",C,10000000,0.017,170000.0,,,False,True,True,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Claude Opus 5.5 (proxy: Opus 4.5 scored 87.7),API,87.7,"overall score, 0-100",C,1000,0.03,30.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Claude Opus 5.5 (proxy: Opus 4.5 scored 87.7),API,87.7,"overall score, 0-100",C,10000,0.03,300.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Claude Opus 5.5 (proxy: Opus 4.5 scored 87.7),API,87.7,"overall score, 0-100",C,100000,0.03,3000.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Claude Opus 5.5 (proxy: Opus 4.5 scored 87.7),API,87.7,"overall score, 0-100",C,1000000,0.03,30000.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Claude Opus 5.5 (proxy: Opus 4.5 scored 87.7),API,87.7,"overall score, 0-100",C,10000000,0.03,300000.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",GPT-6.1 Sol (proxy: GPT-5.2 scored 85.5),API,85.5,"overall score, 0-100",C,1000,0.015,15.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",GPT-6.1 Sol (proxy: GPT-5.2 scored 85.5),API,85.5,"overall score, 0-100",C,10000,0.015,150.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",GPT-6.1 Sol (proxy: GPT-5.2 scored 85.5),API,85.5,"overall score, 0-100",C,100000,0.015,1500.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",GPT-6.1 Sol (proxy: GPT-5.2 scored 85.5),API,85.5,"overall score, 0-100",C,1000000,0.015,15000.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",GPT-6.1 Sol (proxy: GPT-5.2 scored 85.5),API,85.5,"overall score, 0-100",C,10000000,0.015,150000.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Mistral OCR 3 (an earlier Mistral OCR scored 78.8),API,78.8,"overall score, 0-100",C,1000,0.002,2.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Mistral OCR 3 (an earlier Mistral OCR scored 78.8),API,78.8,"overall score, 0-100",C,10000,0.002,20.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Mistral OCR 3 (an earlier Mistral OCR scored 78.8),API,78.8,"overall score, 0-100",C,100000,0.002,200.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Mistral OCR 3 (an earlier Mistral OCR scored 78.8),API,78.8,"overall score, 0-100",C,1000000,0.002,2000.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Mistral OCR 3 (an earlier Mistral OCR scored 78.8),API,78.8,"overall score, 0-100",C,10000000,0.002,20000.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Google Document AI OCR (no published score),API,,"overall score, 0-100",-,1000,0.0015,1.5,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Google Document AI OCR (no published score),API,,"overall score, 0-100",-,10000,0.0015,15.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Google Document AI OCR (no published score),API,,"overall score, 0-100",-,100000,0.0015,150.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Google Document AI OCR (no published score),API,,"overall score, 0-100",-,1000000,0.0015,1500.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",Google Document AI OCR (no published score),API,,"overall score, 0-100",-,10000000,0.0015,15000.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",AWS Textract text detection (no published score),API,,"overall score, 0-100",-,1000,0.0015,1.5,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",AWS Textract text detection (no published score),API,,"overall score, 0-100",-,10000,0.0015,15.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",AWS Textract text detection (no published score),API,,"overall score, 0-100",-,100000,0.0015,150.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",AWS Textract text detection (no published score),API,,"overall score, 0-100",-,1000000,0.0015,1500.0,,,False,True,False,page
+"Document parsing, page to text and tables (OmniDocBench v1.5)",AWS Textract text detection (no published score),API,,"overall score, 0-100",-,10000000,0.0015,15000.0,,,False,True,False,page
+Bangla handwriting OCR (BN-HTRd),GraDeT-HTR (87M),Local,93.8,"characters right, % (100 minus CER)",A,1000,0.02671543,26.72,T1,1.0,True,True,True,page line set
+Bangla handwriting OCR (BN-HTRd),GraDeT-HTR (87M),Local,93.8,"characters right, % (100 minus CER)",A,10000,0.00267496,26.75,T1,1.0,True,True,True,page line set
+Bangla handwriting OCR (BN-HTRd),GraDeT-HTR (87M),Local,93.8,"characters right, % (100 minus CER)",A,100000,0.00027091,27.09,T1,1.0,True,True,True,page line set
+Bangla handwriting OCR (BN-HTRd),GraDeT-HTR (87M),Local,93.8,"characters right, % (100 minus CER)",A,1000000,5.722e-05,57.22,T1,2.0,True,True,True,page line set
+Bangla handwriting OCR (BN-HTRd),GraDeT-HTR (87M),Local,93.8,"characters right, % (100 minus CER)",A,10000000,1.651e-05,165.1,T2,2.0,True,True,True,page line set
+Bangla handwriting OCR (BN-HTRd),Gemini 2.5 Flash,API,80.6,"characters right, % (100 minus CER)",A,1000,0.00575,5.75,,,True,True,False,page line set
+Bangla handwriting OCR (BN-HTRd),Gemini 2.5 Flash,API,80.6,"characters right, % (100 minus CER)",A,10000,0.00575,57.5,,,False,True,False,page line set
+Bangla handwriting OCR (BN-HTRd),Gemini 2.5 Flash,API,80.6,"characters right, % (100 minus CER)",A,100000,0.00575,575.0,,,False,True,False,page line set
+Bangla handwriting OCR (BN-HTRd),Gemini 2.5 Flash,API,80.6,"characters right, % (100 minus CER)",A,1000000,0.00575,5750.0,,,False,True,False,page line set
+Bangla handwriting OCR (BN-HTRd),Gemini 2.5 Flash,API,80.6,"characters right, % (100 minus CER)",A,10000000,0.00575,57500.0,,,False,True,False,page line set
+Surface defect check (MVTec AD),EfficientAD-S,Local,98.8,"image AUROC, % (not an accuracy)",A,1000,0.07293057,72.93,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),EfficientAD-S,Local,98.8,"image AUROC, % (not an accuracy)",A,10000,0.00729307,72.93,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),EfficientAD-S,Local,98.8,"image AUROC, % (not an accuracy)",A,100000,0.00072932,72.93,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),EfficientAD-S,Local,98.8,"image AUROC, % (not an accuracy)",A,1000000,7.294e-05,72.94,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),EfficientAD-S,Local,98.8,"image AUROC, % (not an accuracy)",A,10000000,7.31e-06,73.07,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),EfficientAD-M,Local,99.1,"image AUROC, % (not an accuracy)",A,1000,0.07293059,72.93,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),EfficientAD-M,Local,99.1,"image AUROC, % (not an accuracy)",A,10000,0.00729308,72.93,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),EfficientAD-M,Local,99.1,"image AUROC, % (not an accuracy)",A,100000,0.00072933,72.93,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),EfficientAD-M,Local,99.1,"image AUROC, % (not an accuracy)",A,1000000,7.296e-05,72.96,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),EfficientAD-M,Local,99.1,"image AUROC, % (not an accuracy)",A,10000000,7.32e-06,73.22,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),PatchCore,Local,99.1,"image AUROC, % (not an accuracy)",A,1000,0.07293076,72.93,T2,1.0,False,False,False,image
+Surface defect check (MVTec AD),PatchCore,Local,99.1,"image AUROC, % (not an accuracy)",A,10000,0.00729326,72.93,T2,1.0,False,False,False,image
+Surface defect check (MVTec AD),PatchCore,Local,99.1,"image AUROC, % (not an accuracy)",A,100000,0.00072951,72.95,T2,1.0,False,False,False,image
+Surface defect check (MVTec AD),PatchCore,Local,99.1,"image AUROC, % (not an accuracy)",A,1000000,7.314e-05,73.14,T2,1.0,False,False,False,image
+Surface defect check (MVTec AD),PatchCore,Local,99.1,"image AUROC, % (not an accuracy)",A,10000000,7.5e-06,74.98,T2,1.0,False,False,False,image
+Surface defect check (MVTec AD),Dinomaly,Local,99.6,"image AUROC, % (not an accuracy)",A,1000,0.07293075,72.93,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),Dinomaly,Local,99.6,"image AUROC, % (not an accuracy)",A,10000,0.00729325,72.93,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),Dinomaly,Local,99.6,"image AUROC, % (not an accuracy)",A,100000,0.0007295,72.95,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),Dinomaly,Local,99.6,"image AUROC, % (not an accuracy)",A,1000000,7.312e-05,73.12,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),Dinomaly,Local,99.6,"image AUROC, % (not an accuracy)",A,10000000,7.49e-06,74.85,T2,1.0,True,False,False,image
+Surface defect check (MVTec AD),"AnomalyGPT, 7B vision-language model (accuracy 93.3)",Local,97.4,"image AUROC, % (not an accuracy)",A,1000,0.07293415,72.93,T2,1.0,False,False,False,image
+Surface defect check (MVTec AD),"AnomalyGPT, 7B vision-language model (accuracy 93.3)",Local,97.4,"image AUROC, % (not an accuracy)",A,10000,0.00729665,72.97,T2,1.0,False,False,False,image
+Surface defect check (MVTec AD),"AnomalyGPT, 7B vision-language model (accuracy 93.3)",Local,97.4,"image AUROC, % (not an accuracy)",A,100000,0.0007329,73.29,T2,1.0,False,False,False,image
+Surface defect check (MVTec AD),"AnomalyGPT, 7B vision-language model (accuracy 93.3)",Local,97.4,"image AUROC, % (not an accuracy)",A,1000000,7.652e-05,76.52,T2,1.0,False,False,False,image
+Surface defect check (MVTec AD),"AnomalyGPT, 7B vision-language model (accuracy 93.3)",Local,97.4,"image AUROC, % (not an accuracy)",A,10000000,3.276e-05,327.63,T2,4.0,False,False,False,image
+Surface defect check (MVTec AD),GPT-6.1 Sol (proxy: GPT-4o answered 74.9% of MMAD questions right),API,74.9,"image AUROC, % (not an accuracy)",C,1000,0.0033,3.3,,,True,False,False,image
+Surface defect check (MVTec AD),GPT-6.1 Sol (proxy: GPT-4o answered 74.9% of MMAD questions right),API,74.9,"image AUROC, % (not an accuracy)",C,10000,0.0033,33.0,,,True,False,False,image
+Surface defect check (MVTec AD),GPT-6.1 Sol (proxy: GPT-4o answered 74.9% of MMAD questions right),API,74.9,"image AUROC, % (not an accuracy)",C,100000,0.0033,330.0,,,False,False,False,image
+Surface defect check (MVTec AD),GPT-6.1 Sol (proxy: GPT-4o answered 74.9% of MMAD questions right),API,74.9,"image AUROC, % (not an accuracy)",C,1000000,0.0033,3300.0,,,False,False,False,image
+Surface defect check (MVTec AD),GPT-6.1 Sol (proxy: GPT-4o answered 74.9% of MMAD questions right),API,74.9,"image AUROC, % (not an accuracy)",C,10000000,0.0033,33000.0,,,False,False,False,image
+Coding agent (SWE-bench Pro),Claude Fable 5.2,API,93.0,"tasks solved, %",B,1000,2.17,2170.0,,,True,True,True,task
+Coding agent (SWE-bench Pro),Claude Fable 5.2,API,93.0,"tasks solved, %",B,10000,2.17,21700.0,,,True,True,True,task
+Coding agent (SWE-bench Pro),Claude Fable 5.2,API,93.0,"tasks solved, %",B,100000,2.17,217000.0,,,True,True,True,task
+Coding agent (SWE-bench Pro),Claude Fable 5.2,API,93.0,"tasks solved, %",B,1000000,2.17,2170000.0,,,True,True,True,task
+Coding agent (SWE-bench Pro),Claude Fable 5.2,API,93.0,"tasks solved, %",B,10000000,2.17,21700000.0,,,True,True,True,task
+Coding agent (SWE-bench Pro),Claude Opus 5.5,API,89.9,"tasks solved, %",B,1000,1.298,1298.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Claude Opus 5.5,API,89.9,"tasks solved, %",B,10000,1.298,12980.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Claude Opus 5.5,API,89.9,"tasks solved, %",B,100000,1.298,129800.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Claude Opus 5.5,API,89.9,"tasks solved, %",B,1000000,1.298,1298000.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Claude Opus 5.5,API,89.9,"tasks solved, %",B,10000000,1.298,12980000.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Claude Sonnet 5.5,API,81.3,"tasks solved, %",B,1000,0.649,649.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Claude Sonnet 5.5,API,81.3,"tasks solved, %",B,10000,0.649,6490.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Claude Sonnet 5.5,API,81.3,"tasks solved, %",B,100000,0.649,64900.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Claude Sonnet 5.5,API,81.3,"tasks solved, %",B,1000000,0.649,649000.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Claude Sonnet 5.5,API,81.3,"tasks solved, %",B,10000000,0.649,6490000.0,,,True,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-Max,API,67.7,"tasks solved, %",B,1000,0.8997,899.7,,,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-Max,API,67.7,"tasks solved, %",B,10000,0.8997,8997.0,,,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-Max,API,67.7,"tasks solved, %",B,100000,0.8997,89970.0,,,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-Max,API,67.7,"tasks solved, %",B,1000000,0.8997,899700.0,,,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-Max,API,67.7,"tasks solved, %",B,10000000,0.8997,8997000.0,,,False,True,False,task
+Coding agent (SWE-bench Pro),"Qwen3.8-27B, hosted on OpenRouter",API,61.7,"tasks solved, %",B,1000,0.10497,104.97,,,True,True,False,task
+Coding agent (SWE-bench Pro),"Qwen3.8-27B, hosted on OpenRouter",API,61.7,"tasks solved, %",B,10000,0.10497,1049.7,,,False,True,False,task
+Coding agent (SWE-bench Pro),"Qwen3.8-27B, hosted on OpenRouter",API,61.7,"tasks solved, %",B,100000,0.10497,10497.0,,,False,True,False,task
+Coding agent (SWE-bench Pro),"Qwen3.8-27B, hosted on OpenRouter",API,61.7,"tasks solved, %",B,1000000,0.10497,104970.0,,,False,True,False,task
+Coding agent (SWE-bench Pro),"Qwen3.8-27B, hosted on OpenRouter",API,61.7,"tasks solved, %",B,10000000,0.10497,1049700.0,,,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-27B on your own box,Local,61.7,"tasks solved, %",B,1000,0.18116694,181.17,T3,1.0,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-27B on your own box,Local,61.7,"tasks solved, %",B,10000,0.0376225,376.22,T3,2.0,True,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-27B on your own box,Local,61.7,"tasks solved, %",B,100000,0.02685666,2685.67,T3,14.0,True,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-27B on your own box,Local,61.7,"tasks solved, %",B,1000000,0.02631837,26318.37,T3,137.0,True,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.8-27B on your own box,Local,61.7,"tasks solved, %",B,10000000,0.02630043,263004.27,T3,1369.0,True,True,False,task
+Coding agent (SWE-bench Pro),Ornith-1.5-35B-A3B on your own box,Local,59.6,"tasks solved, %",B,1000,0.10493907,104.94,T4,1.0,True,True,False,task
+Coding agent (SWE-bench Pro),Ornith-1.5-35B-A3B on your own box,Local,59.6,"tasks solved, %",B,10000,0.01854435,185.44,T3,1.0,True,True,False,task
+Coding agent (SWE-bench Pro),Ornith-1.5-35B-A3B on your own box,Local,59.6,"tasks solved, %",B,100000,0.00957283,957.28,T3,5.0,True,True,False,task
+Coding agent (SWE-bench Pro),Ornith-1.5-35B-A3B on your own box,Local,59.6,"tasks solved, %",B,1000000,0.00921397,9213.97,T3,48.0,True,True,False,task
+Coding agent (SWE-bench Pro),Ornith-1.5-35B-A3B on your own box,Local,59.6,"tasks solved, %",B,10000000,0.00912425,91242.5,T3,475.0,True,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.6-35B-A3B on your own box,Local,49.5,"tasks solved, %",B,1000,0.10493907,104.94,T4,1.0,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.6-35B-A3B on your own box,Local,49.5,"tasks solved, %",B,10000,0.01854435,185.44,T3,1.0,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.6-35B-A3B on your own box,Local,49.5,"tasks solved, %",B,100000,0.00957283,957.28,T3,5.0,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.6-35B-A3B on your own box,Local,49.5,"tasks solved, %",B,1000000,0.00921397,9213.97,T3,48.0,False,True,False,task
+Coding agent (SWE-bench Pro),Qwen3.6-35B-A3B on your own box,Local,49.5,"tasks solved, %",B,10000000,0.00912425,91242.5,T3,475.0,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Opus 5.5 (max effort),API,65.8,"tasks solved, %",A,1000,1.298,1298.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Opus 5.5 (max effort),API,65.8,"tasks solved, %",A,10000,1.298,12980.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Opus 5.5 (max effort),API,65.8,"tasks solved, %",A,100000,1.298,129800.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Opus 5.5 (max effort),API,65.8,"tasks solved, %",A,1000000,1.298,1298000.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Opus 5.5 (max effort),API,65.8,"tasks solved, %",A,10000000,1.298,12980000.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Sonnet 5.5 (max effort),API,63.9,"tasks solved, %",A,1000,0.649,649.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Sonnet 5.5 (max effort),API,63.9,"tasks solved, %",A,10000,0.649,6490.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Sonnet 5.5 (max effort),API,63.9,"tasks solved, %",A,100000,0.649,64900.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Sonnet 5.5 (max effort),API,63.9,"tasks solved, %",A,1000000,0.649,649000.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Claude Sonnet 5.5 (max effort),API,63.9,"tasks solved, %",A,10000000,0.649,6490000.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GPT-6.1 Sol (max effort),API,60.9,"tasks solved, %",A,1000,0.649,649.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GPT-6.1 Sol (max effort),API,60.9,"tasks solved, %",A,10000,0.649,6490.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GPT-6.1 Sol (max effort),API,60.9,"tasks solved, %",A,100000,0.649,64900.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GPT-6.1 Sol (max effort),API,60.9,"tasks solved, %",A,1000000,0.649,649000.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GPT-6.1 Sol (max effort),API,60.9,"tasks solved, %",A,10000000,0.649,6490000.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3 (max effort),API,41.2,"tasks solved, %",A,1000,0.81428,814.28,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3 (max effort),API,41.2,"tasks solved, %",A,10000,0.81428,8142.8,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3 (max effort),API,41.2,"tasks solved, %",A,100000,0.81428,81428.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3 (max effort),API,41.2,"tasks solved, %",A,1000000,0.81428,814280.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3 (max effort),API,41.2,"tasks solved, %",A,10000000,0.81428,8142800.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3-Flash (no reasoning),API,35.5,"tasks solved, %",A,1000,0.0923,92.3,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3-Flash (no reasoning),API,35.5,"tasks solved, %",A,10000,0.0923,923.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3-Flash (no reasoning),API,35.5,"tasks solved, %",A,100000,0.0923,9230.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3-Flash (no reasoning),API,35.5,"tasks solved, %",A,1000000,0.0923,92300.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",GLM-5.3-Flash (no reasoning),API,35.5,"tasks solved, %",A,10000000,0.0923,923000.0,,,True,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Qwen3.8-Max (max effort),API,27.0,"tasks solved, %",A,1000,0.8997,899.7,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Qwen3.8-Max (max effort),API,27.0,"tasks solved, %",A,10000,0.8997,8997.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Qwen3.8-Max (max effort),API,27.0,"tasks solved, %",A,100000,0.8997,89970.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Qwen3.8-Max (max effort),API,27.0,"tasks solved, %",A,1000000,0.8997,899700.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Qwen3.8-Max (max effort),API,27.0,"tasks solved, %",A,10000000,0.8997,8997000.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Gemini 3.8 Flash (high effort),API,18.2,"tasks solved, %",A,1000,0.32325,323.25,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Gemini 3.8 Flash (high effort),API,18.2,"tasks solved, %",A,10000,0.32325,3232.5,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Gemini 3.8 Flash (high effort),API,18.2,"tasks solved, %",A,100000,0.32325,32325.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Gemini 3.8 Flash (high effort),API,18.2,"tasks solved, %",A,1000000,0.32325,323250.0,,,False,True,False,task
+"Terminal agent (Terminal-Bench 4.1, official board)",Gemini 3.8 Flash (high effort),API,18.2,"tasks solved, %",A,10000000,0.32325,3232500.0,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-Max,API,86.1,"tasks solved, %",B,1000,0.8997,899.7,,,True,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-Max,API,86.1,"tasks solved, %",B,10000,0.8997,8997.0,,,True,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-Max,API,86.1,"tasks solved, %",B,100000,0.8997,89970.0,,,True,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-Max,API,86.1,"tasks solved, %",B,1000000,0.8997,899700.0,,,True,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-Max,API,86.1,"tasks solved, %",B,10000000,0.8997,8997000.0,,,True,True,False,task
+Computer-use agent (OSWorld-Verified),Claude Fable 5.2 (proxy: Fable 5 scored 85),API,85.0,"tasks solved, %",C,1000,2.17,2170.0,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),Claude Fable 5.2 (proxy: Fable 5 scored 85),API,85.0,"tasks solved, %",C,10000,2.17,21700.0,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),Claude Fable 5.2 (proxy: Fable 5 scored 85),API,85.0,"tasks solved, %",C,100000,2.17,217000.0,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),Claude Fable 5.2 (proxy: Fable 5 scored 85),API,85.0,"tasks solved, %",C,1000000,2.17,2170000.0,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),Claude Fable 5.2 (proxy: Fable 5 scored 85),API,85.0,"tasks solved, %",C,10000000,2.17,21700000.0,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),"Qwen3.8-27B, hosted on OpenRouter",API,84.3,"tasks solved, %",B,1000,0.10497,104.97,,,True,True,False,task
+Computer-use agent (OSWorld-Verified),"Qwen3.8-27B, hosted on OpenRouter",API,84.3,"tasks solved, %",B,10000,0.10497,1049.7,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),"Qwen3.8-27B, hosted on OpenRouter",API,84.3,"tasks solved, %",B,100000,0.10497,10497.0,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),"Qwen3.8-27B, hosted on OpenRouter",API,84.3,"tasks solved, %",B,1000000,0.10497,104970.0,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),"Qwen3.8-27B, hosted on OpenRouter",API,84.3,"tasks solved, %",B,10000000,0.10497,1049700.0,,,False,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-27B on your own box,Local,84.3,"tasks solved, %",B,1000,0.18116694,181.17,T3,1.0,False,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-27B on your own box,Local,84.3,"tasks solved, %",B,10000,0.0376225,376.22,T3,2.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-27B on your own box,Local,84.3,"tasks solved, %",B,100000,0.02685666,2685.67,T3,14.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-27B on your own box,Local,84.3,"tasks solved, %",B,1000000,0.02631837,26318.37,T3,137.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),Qwen3.8-27B on your own box,Local,84.3,"tasks solved, %",B,10000000,0.02630043,263004.27,T3,1369.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),Holo3-35B-A3B on your own box,Local,82.6,"tasks solved, %",B,1000,0.10493907,104.94,T4,1.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),Holo3-35B-A3B on your own box,Local,82.6,"tasks solved, %",B,10000,0.01854435,185.44,T3,1.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),Holo3-35B-A3B on your own box,Local,82.6,"tasks solved, %",B,100000,0.00957283,957.28,T3,5.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),Holo3-35B-A3B on your own box,Local,82.6,"tasks solved, %",B,1000000,0.00921397,9213.97,T3,48.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),Holo3-35B-A3B on your own box,Local,82.6,"tasks solved, %",B,10000000,0.00912425,91242.5,T3,475.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),UI-Mate-9B on your own box,Local,66.2,"tasks solved, %",B,1000,0.07480887,74.81,T2,1.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),UI-Mate-9B on your own box,Local,66.2,"tasks solved, %",B,10000,0.01646442,164.64,T2,2.0,True,True,False,task
+Computer-use agent (OSWorld-Verified),UI-Mate-9B on your own box,Local,66.2,"tasks solved, %",B,100000,0.0135472,1354.72,T2,16.0,False,True,False,task
+Computer-use agent (OSWorld-Verified),UI-Mate-9B on your own box,Local,66.2,"tasks solved, %",B,1000000,0.0135472,13547.2,T2,160.0,False,True,False,task
+Computer-use agent (OSWorld-Verified),UI-Mate-9B on your own box,Local,66.2,"tasks solved, %",B,10000000,0.01349615,134961.47,T2,1593.0,False,True,False,task
