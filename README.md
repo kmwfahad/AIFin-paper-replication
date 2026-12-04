@@ -12,6 +12,11 @@ cost/
   Lowest-cost_model_above_a_quality_bar_API_or_own_machine.docx
                                             cost file: machine tiers, API prices, token sizes, scores,
                                             evidence grades and the source of every number
+  cost_model/                               the cost model that computes options_costs.csv and the cost file's tables
+                                            (data.py inputs, engine.py formulas, tasks.py tasks, refs.py sources,
+                                            build.py runs it, assemble.py fills template.md)
+  research_notes/                           notes behind every input: listings, URLs and checks (files A-H, C2, B3,
+                                            V1 price check, V2 score check)
   scripts/paper_numbers.py                  Table 2 outcome split and the +55% loan-and-repairs add-back (Table 6)
   scripts/derived_figures.py                per-user API cost (Table 4), paying users per T3 site, tariff
                                             effect, pooling arithmetic (Table 8) and Figure 1
@@ -30,7 +35,16 @@ survey/
 
 ## Reproducing the results
 
-Cost figures (Python 3.10+, `pandas`, `matplotlib`):
+The cost model (Python 3.10+, standard library only):
+
+```
+python cost/cost_model/build.py      # writes cost/cost_model/out/options_costs.csv, tiers.json, fragments.json
+python cost/cost_model/assemble.py   # writes cost/cost_model/out/lowest_cost_model_by_task.md (text of the cost file)
+```
+
+The regenerated `options_costs.csv` matches `cost/options_costs.csv` row for row (940 rows; checked 4 Dec 2026).
+
+Paper figures derived from it (needs `pandas` and `matplotlib`):
 
 ```
 cd cost
@@ -44,7 +58,7 @@ Survey figures (Stata 17): copy `survey/data/Data Set AIFin.xlsx` into the worki
 
 - All costs use the cost file's basis: hardware spread over 36 months plus electricity at Tk 15.36 per kWh, Tk 123.75 per US$. Loan interest and repairs are added only in the sensitivity test (+55% on the hardware line). Staff, backup power and import mark-up are not costed.
 - Two inputs used in the paper are derived rather than stated in the cost file: about 400,000 Bangla chat turns a month per T3 machine (half the English capacity) and 18% payment friction (15% VAT plus a 3% currency spread).
-- Nothing in `options_costs.csv` is simulated. Prices, power figures, speeds and quality scores come from the published sources listed in the cost file, and each cost per 1,000 tasks is deterministic arithmetic on those inputs (cost file, Section 3.3): machine price / 36 + electricity, one more machine each time a machine passes 70% busy, and the cheapest tier at each volume. The cost file names a `cost_model` folder in `working_files.zip` that computes its tables. **To do:** add that folder here if it is available.
+- Nothing in `options_costs.csv` is simulated. Prices, power figures, speeds and quality scores come from the published sources listed in the cost file, and each cost per 1,000 tasks is deterministic arithmetic on those inputs (cost file, Section 3.3): machine price / 36 + electricity, one more machine each time a machine passes 70% busy, and the cheapest tier at each volume. `cost/cost_model` carries out that arithmetic. Its only change from the authors' working copy is that file paths are relative to the script folder instead of fixed paths.
 - The log shows that some `putdocx` caption lines, the `label define` continuation lines and one `intreg` line failed in the recorded run. The reported estimates come from the commands that ran; check these lines before re-running.
 - The survey was anonymous: no names, contact details or payment details were collected. Respondents consented to the use of their answers for research.
-- Licence: **to be decided by the authors** (for example CC BY 4.0 for data and MIT for code) before the repository is made public and archived with a DOI.
+- Licence: **to be decided by the authors** (for example CC BY 4.0 for data and MIT for code) before a release is archived with a DOI.
