@@ -1,0 +1,23 @@
+Data and documents licence
+
+Copyright (c) 2026 Nazmus Sakib Ahmed, K M Wahiduzzaman Fahad, Nabib Arafah Tamim and MD Toufiq
+
+The data, documents and figures in this repository are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+This covers everything that is not code, including:
+  cost/options_costs.xlsx, cost/options_costs.csv, cost/outputs/,
+  cost/Lowest-cost_model_above_a_quality_bar_API_or_own_machine.docx,
+  cost/research_notes/, cost/cost_model/template.md, figures/,
+  survey/data/, survey/outputs/, survey/docs/ and survey/stata/AIFin_Analysis_Log.txt
+
+You may share and adapt this material for any purpose, provided you give
+appropriate credit by citing the paper or this repository (see CITATION.cff),
+link to the licence and indicate if changes were made.
+
+Code (the .py files and survey/stata/AIFin_analysis.do) is licensed under the
+MIT License in LICENSE.
+
+Third-party prices, scores and names quoted in the cost file and research notes
+remain the property of their sources, which are cited there.

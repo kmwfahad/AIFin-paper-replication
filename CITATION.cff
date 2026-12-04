@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Cloud API or own machine? Replication files for the cost of AI at a fixed quality bar in Bangladesh"
+type: dataset
+version: "1.0"
+date-released: "2026-12-04"
+repository-code: "https://github.com/kmwfahad/AIFin-paper-replication"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - AI deployment cost
+  - on-premises inference
+  - cloud API
+  - Bangladesh
+  - willingness to pay
+authors:
+  - given-names: Nazmus Sakib
+    family-names: Ahmed
+    affiliation: "Department of Computer Science and Engineering, BRAC University, Dhaka, Bangladesh"
+    orcid: "https://orcid.org/0000-0003-1229-9794"
+  - given-names: K M Wahiduzzaman
+    family-names: Fahad
+    affiliation: "BRAC Business School, BRAC University, Dhaka, Bangladesh"
+    orcid: "https://orcid.org/0009-0008-9997-1320"
+  - given-names: Nabib Arafah
+    family-names: Tamim
+    affiliation: "Department of Finance, University of Dhaka, Dhaka, Bangladesh"
+    orcid: "https://orcid.org/0009-0006-3217-6563"
+  - given-names: MD
+    family-names: Toufiq
+    affiliation: "Department of Finance, University of Dhaka, Dhaka, Bangladesh"
+    orcid: "https://orcid.org/0009-0009-1892-1856"

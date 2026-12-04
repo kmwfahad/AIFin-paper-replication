@@ -61,4 +61,8 @@ Survey figures (Stata 17): copy `survey/data/Data Set AIFin.xlsx` into the worki
 - Nothing in `options_costs.csv` is simulated. Prices, power figures, speeds and quality scores come from the published sources listed in the cost file, and each cost per 1,000 tasks is deterministic arithmetic on those inputs (cost file, Section 3.3): machine price / 36 + electricity, one more machine each time a machine passes 70% busy, and the cheapest tier at each volume. `cost/cost_model` carries out that arithmetic. Its only change from the authors' working copy is that file paths are relative to the script folder instead of fixed paths.
 - The log shows that some `putdocx` caption lines, the `label define` continuation lines and one `intreg` line failed in the recorded run. The reported estimates come from the commands that ran; check these lines before re-running.
 - The survey was anonymous: no names, contact details or payment details were collected. Respondents consented to the use of their answers for research.
-- Licence: **to be decided by the authors** (for example CC BY 4.0 for data and MIT for code) before a release is archived with a DOI.
+- Licence: code under the MIT License (`LICENSE`); data, documents and figures under CC BY 4.0 (`LICENSE-data`).
+
+## Authors
+
+Nazmus Sakib Ahmed (BRAC University), K M Wahiduzzaman Fahad (BRAC University), Nabib Arafah Tamim (University of Dhaka) and MD Toufiq (University of Dhaka). To cite, use the "Cite this repository" button or `CITATION.cff`.
