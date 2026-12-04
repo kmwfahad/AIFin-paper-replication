@@ -1,5 +1,7 @@
 # Cloud API or own machine? Replication files
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24824629.svg)](https://doi.org/10.5281/zenodo.24824629)
+
 Data, scripts and outputs for the paper *"Cloud API or own machine? The cost of AI at a fixed quality bar in Bangladesh and a two-track subsidy framework"* (manuscript in preparation, December 2026).
 
 The model benchmark and the earlier four-option cost model are in a separate repository, [33sakib33/AI_FIN](https://github.com/33sakib33/AI_FIN) (`model_c_rtx3080ti_benchmark`). This repository holds what the paper's tables and figures are computed from.
@@ -65,4 +67,4 @@ Survey figures (Stata 17): copy `survey/data/Data Set AIFin.xlsx` into the worki
 
 ## Authors
 
-Nazmus Sakib Ahmed (BRAC University), K M Wahiduzzaman Fahad (BRAC University), Nabib Arafah Tamim (University of Dhaka) and MD Toufiq (University of Dhaka). To cite, use the "Cite this repository" button or `CITATION.cff`.
+Nazmus Sakib Ahmed (BRAC University), K M Wahiduzzaman Fahad (BRAC University), Nabib Arafah Tamim (University of Dhaka) and MD Toufiq (University of Dhaka). To cite, use the "Cite this repository" button, `CITATION.cff`, or the archived version: https://doi.org/10.5281/zenodo.24824629 (v1.0.1).
