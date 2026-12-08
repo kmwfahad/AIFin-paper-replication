@@ -1,0 +1,22 @@
+payers / answered                                  127 of 473 (26.8%)
+mean spend, all who answered (n)                   307 (492)
+paired sample n (spend and WTP both answered)      474
+mean spend vs WTP midpoint, paired sample          295.9 vs 732.6
+paired t, WTP midpoint minus spend                 10.95
+mean spend, payers                                 1044.0
+pays: daily vs not daily                           33.0% vs 22.7%
+WTP n                                              482
+WTP normal interval regression, mean = median      703.1
+WTP normal sigma                                   659.0
+WTP band lower-bound mean                          460.0
+WTP band midpoint mean                             738.0
+WTP share 'nothing'                                12.2%
+WTP lognormal: median among those willing          591.0
+WTP lognormal hurdle: unconditional mean           796.0
+WTP lognormal hurdle: unconditional median         502.0
+likelihood n                                       467
+mean likelihood baseline vs taka                   3.68 vs 4.08
+paired t                                           13.92
+likely or very likely, baseline vs taka            60.6% vs 75.4%
+McNemar chi2 (no continuity correction)            56.0
+raised / lowered likelihood                        197 / 19
