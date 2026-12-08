@@ -1,0 +1,23 @@
+task,outcome,Local_1000,LocalAB_1000,API_1000,Local_10000,LocalAB_10000,API_10000,Local_100000,LocalAB_100000,API_100000,Local_1000000,LocalAB_1000000,API_1000000,Local_10000000,LocalAB_10000000,API_10000000
+"Speech to text, English",both pass,26.72 (T1 x1),40.91,0.2,2.683 (T1 x1),4.102,0.2,0.2785 (T1 x1),0.4204,0.2,0.07454 (T2 x1),0.1094,0.2,0.0162 (T2 x2),0.02317,0.2
+"Speech to text, Bangla",nothing passes,,,,,,,,,,,,,,,
+"Image classification, general (ImageNet-1k, 1,000 classes)",only local passes,72.93 (T2 x1),107.8,,7.293 (T2 x1),10.78,,0.7296 (T2 x1),1.078,,0.07319 (T2 x1),0.1081,,0.00755 (T2 x1),0.01104,
+"Image classification, narrow and fine-tuned (crop-leaf disease, 62 classes)",only local passes,26.71 (T1 x1),40.9,,2.671 (T1 x1),4.09,,0.2672 (T1 x1),0.4091,,0.02683 (T1 x1),0.04102,,0.002785 (T1 x1),0.004204,
+"Object detection, general (COCO, 80 classes)",metric not a percentage,,,,,,,,,,,,,,,
+"Object detection, narrow and fine-tuned (RF100-VL, average of 100 domain datasets)",metric not a percentage,,,,,,,,,,,,,,,
+"Segmentation, general (COCO instance masks)",metric not a percentage,,,,,,,,,,,,,,,
+"Segmentation, narrow and fine-tuned (single object type)",only local passes,72.93 (T2 x1),107.8,,7.293 (T2 x1),10.78,,0.7294 (T2 x1),1.078,,0.07306 (T2 x1),0.1079,,0.007421 (T2 x1),0.01091,
+"Bank chat intent, 77 classes (Banking77)",only local passes,26.71 (T1 x1),40.9,,2.671 (T1 x1),4.09,,0.2672 (T1 x1),0.4091,,0.02681 (T1 x1),0.041,,0.002766 (T1 x1),0.004185,
+"Bangla sentiment, clean 2-class (Motamot political)",only API passes,,,0.37,,,0.37,,,0.37,,,0.37,,,0.37
+"Bangla sentiment, noisy 3-class social media (MUBASE)",nothing passes,,,,,,,,,,,,,,,
+"Bangla knowledge questions (Global-MMLU-Lite, Bengali)",both pass,102.6 (T4 x1),158.5,0.1,10.31 (T4 x1),15.89,0.1,1.079 (T4 x1),1.637,0.1004,0.1852 (T3 x1),0.2787,0.1004,0.09549 (T3 x5),0.1422,0.1004
+"Grounded answers from retrieved text, English (Vectara HHEM)",both pass,72.95 (T2 x1),107.8,0.27,7.309 (T2 x1),10.8,0.268,0.7456 (T2 x1),1.094,0.268,0.1621 (T2 x2),0.2319,0.268,0.1183 (T2 x14),0.1672,0.268
+"Receipts, clean scans, all fields (CORD F1; SROIE field accuracy)",both pass,26.71 (T1 x1),40.9,6,2.674 (T1 x1),4.093,6,0.27 (T1 x1),0.4119,6,0.02956 (T1 x1),0.04375,6,0.01651 (T2 x2),0.02349,6
+"Receipts, hard real-world photos with reasoning (ReceiptBench)",nothing passes,,,,,,,,,,,,,,,
+"Forms, printed (FormNLU printed set; FUNSD)",only local passes,26.71 (T1 x1),40.9,,2.674 (T1 x1),4.093,,0.27 (T1 x1),0.4119,,0.02956 (T1 x1),0.04375,,0.01651 (T2 x2),0.02349,
+"Document parsing, page to text and tables (OmniDocBench v1.5)",both pass,72.94 (T2 x1),107.8,1.59,7.299 (T2 x1),10.79,1.588,0.7357 (T2 x1),1.084,1.587,0.07934 (T2 x1),0.1142,1.587,0.05017 (T2 x6),0.0711,1.587
+Bangla handwriting OCR (BN-HTRd),only local passes,26.72 (T1 x1),40.91,,2.675 (T1 x1),4.094,,0.2709 (T1 x1),0.4128,,0.05722 (T1 x2),0.08561,,0.01651 (T2 x2),0.02349,
+Surface defect check (MVTec AD),metric not a percentage,,,,,,,,,,,,,,,
+Coding agent (SWE-bench Pro),only API passes,,,2170,,,2170,,,2170,,,2170,,,2170
+"Terminal agent (Terminal-Bench 4.1, official board)",nothing passes,,,,,,,,,,,,,,,
+Computer-use agent (OSWorld-Verified),nothing passes,,,,,,,,,,,,,,,

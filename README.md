@@ -10,7 +10,7 @@ The paper rests on two repositories. This one holds everything the paper's table
 
 ```
 cost/
-  options_costs.csv                         every option x task x monthly volume (prices of 9-10 Nov 2026)
+  options_costs.csv / options_costs.xlsx   every option x task x monthly volume (prices of 9-10 Nov 2026)
   Lowest-cost_model_above_a_quality_bar_API_or_own_machine.docx
                                             cost file: machine tiers, API prices, token sizes, scores,
                                             evidence grades and the source of every number
@@ -33,7 +33,8 @@ survey/
   data/Data Set AIFin.xlsx                  the 500 analysed responses, as read by the Stata do-file
   data/AIFin_survey_responses_n500.csv      the same 500 responses with a respondent_id and short column names
   data/AIFin_survey_codebook.csv            column names, full question text and answer options
-  stata/AIFin_analysis.do                   Stata 17 do-file
+  stata/AIFin_analysis.do                   Stata 17 do-file (run this one)
+  stata/STATA_DO_original.docx              the authors' original copy of the same code, as a Word file
   stata/AIFin_Analysis_Log.txt              log of the run behind the reported survey results
   outputs/                                  Word and RTF tables written by the do-file
   docs/Survey_sampling_methodology.docx     screening and stratified selection of the 500 responses
