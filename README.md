@@ -1,6 +1,6 @@
 # Cloud API or own machine? Replication files
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24824629.svg)](https://doi.org/10.5281/zenodo.24824629)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24980528.svg)](https://doi.org/10.5281/zenodo.24980528)
 
 Data, scripts and outputs for the paper *"Cloud API or own machine? The cost of AI at a fixed quality bar in Bangladesh and a two-track subsidy framework"* (manuscript in preparation, December 2026).
 
@@ -85,4 +85,4 @@ Without Stata, `python survey/python/check_survey_numbers.py` (needs `pandas`, `
 
 ## Authors
 
-Nazmus Sakib Ahmed (BRAC University), K M Wahiduzzaman Fahad (BRAC University), Nabib Arafah Tamim (University of Dhaka) and MD Toufiq (University of Dhaka). To cite, use the "Cite this repository" button, `CITATION.cff`, or the archived version: https://doi.org/10.5281/zenodo.24824629 (v1.0.1).
+Nazmus Sakib Ahmed (BRAC University), K M Wahiduzzaman Fahad (BRAC University), Nabib Arafah Tamim (University of Dhaka) and MD Toufiq (University of Dhaka). To cite, use the "Cite this repository" button, `CITATION.cff`, or the archived version: https://doi.org/10.5281/zenodo.24980528 (v1.1.0; v1.0.1 is https://doi.org/10.5281/zenodo.24824629).

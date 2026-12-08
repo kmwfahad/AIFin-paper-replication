@@ -4,7 +4,7 @@ title: "Cloud API or own machine? Replication files for the cost of AI at a fixe
 type: dataset
 version: "1.1.0"
 date-released: "2026-12-08"
-doi: 10.5281/zenodo.24824629
+doi: 10.5281/zenodo.24980528
 repository-code: "https://github.com/kmwfahad/AIFin-paper-replication"
 license: CC-BY-4.0
 keywords:
